@@ -8,7 +8,7 @@
 
 # load required packages
 if (!require("pacman", quietly = TRUE)) install.packages("pacman")
-  pacman::p_load(ggplot2, stringr, tidyverse, tidync, ncdf4, lubridate, here, sf, rnaturalearth, arrow, dplyr, terra, readxl, data.table, gstat, ggpubr, cowplot, patchwork, heatwaveR)
+  pacman::p_load(ggplot2, stringr, scales, tidyverse, tidync, ncdf4, lubridate, here, sf, rnaturalearth, arrow, dplyr, terra, readxl, data.table, gstat, grid, gridExtra, egg, ggpubr, cowplot, patchwork, heatwaveR)
     pacman::p_load_gh("ropensci/rnaturalearthhires")  # high-resolution coastline data
     
 # identify wd using here package
