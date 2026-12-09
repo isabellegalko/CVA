@@ -1,0 +1,58 @@
+"species","bootstrap_score","prop_low","prop_moderate","prop_high","prop_vh"
+"Alaska plaice",0.995,0,4,995,1
+"Alaska skate",0.994,0,6,994,0
+"Arrowtooth flounder",0.594,406,594,0,0
+"Atka mackerel",0.486,0,486,514,0
+"Big skate",0.891,0,109,891,0
+"Black rockfish",0.729,0,0,271,729
+"Capelin",0.729,0,271,729,0
+"Chinook salmon",0.58,0,420,580,0
+"Chum salmon",0.963,37,963,0,0
+"Coho salmon",0.998,1,998,1,0
+"Dover sole",0.806,187,806,7,0
+"Dungeness crab",0.795,164,795,41,0
+"Dusky rockfish",1,0,0,0,1000
+"Eulachon",0.95,0,0,950,50
+"Flathead sole",0.929,71,929,0,0
+"Geoduck clam",1,0,0,1000,0
+"Giant grenadier",1,0,0,0,1000
+"Giant Pacific octopus",0.939,8,939,53,0
+"Golden king crab",0.577,0,0,577,423
+"Harlequin rockfish",0.485,0,0,485,515
+"Lingcod",0.555,0,555,445,0
+"Littleneck clam",0.975,0,0,975,25
+"Longnose skate",0.892,0,108,892,0
+"Magistrate armhook squid",0.87,0,130,870,0
+"Northern rock sole",0.933,13,933,54,0
+"Northern rockfish",1,0,0,0,1000
+"Pacific cod",0.999,0,1,999,0
+"Pacific halibut",0.985,0,0,985,15
+"Pacific herring",0.643,0,643,357,0
+"Pacific ocean perch",0.999,0,0,1,999
+"Pacific sand lance",0.729,0,271,729,0
+"Pacific sandfish",0.797,203,797,0,0
+"Pacific spiny dogfish",0.622,622,378,0,0
+"Petrale sole",0.933,0,66,933,1
+"Pink salmon",0.978,9,978,13,0
+"Plain sculpin",0.884,0,116,884,0
+"Razor clam",0.861,0,0,139,861
+"Red king crab",0.706,0,0,706,294
+"Redbanded rockfish",0.755,0,0,755,245
+"Rex sole",0.981,981,19,0,0
+"Rougheye_blackspotted rockfish",0.762,0,238,762,0
+"Sablefish",0.773,0,0,227,773
+"Sharpchin rockfish",0.998,0,0,2,998
+"Shortraker rockfish",0.876,0,0,124,876
+"Shortspine thornyhead",1,0,0,0,1000
+"Sidestriped shrimp",0.405,0,405,595,0
+"Silvergray rockfish",0.878,0,95,878,27
+"Sockeye salmon",0.993,0,0,993,7
+"Southern rock sole",1,0,0,1000,0
+"Spot shrimp",0.867,0,867,133,0
+"Starry flounder",0.951,49,951,0,0
+"Steelhead",0.947,50,947,3,0
+"Tanner crab",0.787,0,787,213,0
+"Walleye pollock",0.478,0,478,522,0
+"Weathervane scallop",0.998,0,1,998,1
+"Yelloweye rockfish",0.893,0,0,893,107
+"Yellowfin sole",0.595,0,405,595,0
