@@ -202,7 +202,7 @@ create_exposure_plot <- function(data, exposure_factor_name) {
     geom_tile(data = get_coordinates, aes(x = x_coord, y = y_coord, fill = anomaly), width = w, height = h) +
     geom_sf(data = GOA, size = 0.2, fill = "gray85") +
     geom_sf(data = canada, size = 0.2, fill = "gray95") +
-    scale_y_continuous(expand = c(0,0)) +
+    scale_y_continuous(breaks = seq(52, 60, by = 4), expand = c(0,0)) +
     scale_x_continuous(expand = c(0,0)) +
     scale_fill_gradientn(rescaler = function (...) {scales::rescale_mid(..., mid = 0)},
                           colors = c("#d86ecc", "#30a4cf", "#b1dff0", "#d9f2d0", "#fffd78", "#ffca00", "#ff8884"), # set colors for scoring categories
@@ -210,11 +210,12 @@ create_exposure_plot <- function(data, exposure_factor_name) {
                           name = "Anomaly") +
     labs(x = "Longitude",
          y = "Latitude",
-         title = exposure_factor_name) +
+         # title = exposure_factor_name
+         ) +
     sf_plot_theme() 
     # guides(fill = guide_colorbar(frame.colour = "black", frame.linewidth = 1.5))
   
-   ggsave(paste(exposure_factor_name, "anomaly.png", sep = "_"), path = here("plots/Anomaly plots"), plot = plot1, device = "png", dpi = 300, width = 8.5, height = 4)
+   ggsave(paste(exposure_factor_name, "anomaly.png", sep = "_"), path = here("plots/Exposure factor plots"), plot = plot1, device = "png", dpi = 300, width = 8.5, height = 4)
    
    # plot variability
    plot2 <- ggplot() + 
@@ -230,10 +231,11 @@ create_exposure_plot <- function(data, exposure_factor_name) {
                            name = "Variability") +
      labs(x = "Longitude",
           y = "Latitude",
-          title = exposure_factor_name) +
+          # title = exposure_factor_name
+          ) +
      sf_plot_theme() 
    
-   ggsave(paste(exposure_factor_name, "variability.png", sep = "_"), path = here("plots/Variability plots"), plot = plot2, device = "png", dpi = 300, width = 8.5, height = 4)
+   ggsave(paste(exposure_factor_name, "variability.png", sep = "_"), path = here("plots/Exposure factor plots"), plot = plot2, device = "png", dpi = 300, width = 8.5, height = 4)
 }
 
 anomaly_plot_theme = function(){
