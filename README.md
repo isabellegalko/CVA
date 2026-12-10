@@ -37,6 +37,10 @@ This repository contains data and analyses for the Gulf of Alaska (GOA) Climate 
   
 ## Workflow
 
+`00_run_all.R` - Runs all scripts below.
+
+`00_setup.R` - Activates renv and ensures all required packages are installed.
+
 `00_functions.R` - Contains custom functions.
 
 `01_sensitivity_analysis.R` – Processes sensitivity scoring from CVA workshops. Calculates distribution change potential, directional effect, and data quality scores for each species and functional group. Saves sensitivity results to `results`.
