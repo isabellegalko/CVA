@@ -1,13 +1,24 @@
 .Rproj.user
 .Rhistory
 .RData
-.RDataTmp
+.RDataTmp*
 .Ruserdata
 .DS_Store
 plots/
 ~$*
 .positai
+
+# data files that are too large
 data/EFH_2018_Scallop.gdb
 data/GOA_groundfish_2023.gdb
 data/NEP_grid_5a.nc
 data/roms
+data/filtered_sdms
+
+# personal scratchpad scripts
+processing scripts/
+scratchpad scripts/
+
+# file repeats
+data/mhw/mhwi_spatial_annual_summary.RDS
+data/mhw/mhwi_spatial_annual_summary_ssp585.RDS
