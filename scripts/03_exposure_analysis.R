@@ -8,14 +8,16 @@
 
 # load required packages
 if (!require("pacman", quietly = TRUE)) install.packages("pacman")
-  pacman::p_load(ggplot2, stringr, scales, tidyverse, tidync, ncdf4, lubridate, here, sf, rnaturalearth, arrow, dplyr, terra, readxl, data.table, gstat, grid, gridExtra, egg, ggpubr, cowplot, patchwork, heatwaveR)
+  pacman::p_load(ggplot2, stringr, scales, tidyverse, tidync, ncdf4, lubridate, 
+                 here, sf, rnaturalearth, arrow, dplyr, terra, readxl, data.table, 
+                 gstat, grid, gridExtra, egg, ggpubr, cowplot, patchwork, heatwaveR)
     pacman::p_load_gh("ropensci/rnaturalearthhires")  # high-resolution coastline data
     
-# identify wd using here package
-here::i_am("03_exposure_analysis.R")
+# identify wd using here 
+here::i_am("scripts/03_exposure_analysis.R")
 
 # load custom analysis functions
-source(here("00_functions.R")) 
+source(here("scripts/00_functions.R")) 
 
 sf::sf_use_s2(FALSE) # necessary for sf plots - turns off spherical geometry
 
