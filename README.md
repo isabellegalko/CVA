@@ -11,10 +11,10 @@ This repository contains data and analyses for the Gulf of Alaska (GOA) Climate 
 
 ## Data  
 **Species list** 
-- `exposure_assignments.xlsx`: Full species list, distribution file paths, and exposure assignments.
+- `data/exposure_assignments.xlsx`: Full species list, distribution file paths, and exposure assignments.
 
 **Workshop scores**
-- `sensitivity_workshop_scores.xlsx`: scores produced during CVA workshops.
+- `data/sensitivity_workshop_scores.xlsx`: scores produced during CVA workshops.
 
 **Species distributions** 
 - Essential Fish Habitat (EFH) predictions for federally-managed species in the GOA. File geodatabases for species in the Groundfish and Scallop Fishery Management Plans (FMP) were downloaded from: https://www.fisheries.noaa.gov/resource/map/alaska-essential-fish-habitat-efh-species-shapefiles.
@@ -36,6 +36,8 @@ This repository contains data and analyses for the Gulf of Alaska (GOA) Climate 
   - `data/mhw`: Cumulative intensity of marine heatwaves (see https://github.com/somros/MHWI_GOACLIM; Rovellini et al. in prep)
   
 ## Workflow
+
+**All included in the `scripts` folder:** 
 
 `00_run_all.R` - Runs all scripts below.
 
