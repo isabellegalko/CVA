@@ -1,0 +1,44 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Toward comprehensive climate vulnerability assessments for
+  high latitude systems in a marine heatwave era
+message: >-
+  If you use this dataset, please cite it using the metadata
+  from this file.
+type: dataset
+authors:
+  - given-names: Isabelle
+    family-names: Galko
+    orcid: 'https://orcid.org/0009-0009-8998-7430'
+  - given-names: Cheryl L.
+    family-names: Barnes
+    orcid: 'https://orcid.org/0000-0002-2650-5299'
+  - given-names: Paul D.
+    family-names: Spencer
+    orcid: 'https://orcid.org/0000-0001-8985-8916'
+  - given-names: Alberto
+    family-names: Rovellini
+    orcid: 'https://orcid.org/0000-0002-1064-4737'
+  - given-names: Thomas P.
+    family-names: Hurst
+    name-suffix: 'https://orcid.org/0000-0002-1446-1540'
+  - given-names: Marysia
+    family-names: Szymkowiak
+    orcid: 'https://orcid.org/0000-0002-5795-4847'
+  - given-names: Albert J.
+    family-names: Hermann
+    orcid: 'https://orcid.org/0000-0002-0253-7464'
+  - given-names: Mason J.
+    family-names: Smith
+    orcid: 'https://orcid.org/0000-0002-3132-6869'
+  - given-names: Jodi L.
+    family-names: Pirtle
+    orcid: 'https://orcid.org/0000-0002-4421-8234'
+  - given-names: Benjamin C.
+    family-names: Williams
+    orcid: 'https://orcid.org/0000-0001-7295-2076'
+license: MIT
+date-released: '2026-12-10'
