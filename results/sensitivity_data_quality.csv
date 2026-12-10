@@ -1,0 +1,3264 @@
+"group","species","attribute_name","data_quality"
+"Forage fishes","Capelin","Habitat Specificity",3
+"Forage fishes","Capelin","Thermal Tolerance",2
+"Forage fishes","Capelin","Sensitivity to OA",1
+"Forage fishes","Capelin","Foraging Strategy",3
+"Forage fishes","Capelin","Adult Movement",3
+"Forage fishes","Capelin","Dispersal Capability",2
+"Forage fishes","Capelin","Parental Investment",3
+"Forage fishes","Capelin","Reproductive Plasticity",3
+"Forage fishes","Capelin","Spawning Duration",3
+"Forage fishes","Capelin","Life History Strategy",1
+"Forage fishes","Capelin","Stock Status",1
+"Forage fishes","Capelin","Genetic Diversity",0
+"Forage fishes","Eulachon","Habitat Specificity",3
+"Forage fishes","Eulachon","Thermal Tolerance",2
+"Forage fishes","Eulachon","Sensitivity to OA",1
+"Forage fishes","Eulachon","Foraging Strategy",3
+"Forage fishes","Eulachon","Adult Movement",2
+"Forage fishes","Eulachon","Dispersal Capability",3
+"Forage fishes","Eulachon","Parental Investment",2
+"Forage fishes","Eulachon","Reproductive Plasticity",2
+"Forage fishes","Eulachon","Spawning Duration",3
+"Forage fishes","Eulachon","Life History Strategy",2
+"Forage fishes","Eulachon","Stock Status",1
+"Forage fishes","Eulachon","Genetic Diversity",3
+"Forage fishes","Pacific sandfish","Habitat Specificity",3
+"Forage fishes","Pacific sandfish","Thermal Tolerance",1
+"Forage fishes","Pacific sandfish","Sensitivity to OA",1
+"Forage fishes","Pacific sandfish","Foraging Strategy",3
+"Forage fishes","Pacific sandfish","Adult Movement",2
+"Forage fishes","Pacific sandfish","Dispersal Capability",3
+"Forage fishes","Pacific sandfish","Parental Investment",2
+"Forage fishes","Pacific sandfish","Reproductive Plasticity",3
+"Forage fishes","Pacific sandfish","Spawning Duration",2
+"Forage fishes","Pacific sandfish","Life History Strategy",1
+"Forage fishes","Pacific sandfish","Stock Status",1
+"Forage fishes","Pacific sandfish","Genetic Diversity",0
+"Forage fishes","Pacific herring","Habitat Specificity",3
+"Forage fishes","Pacific herring","Thermal Tolerance",3
+"Forage fishes","Pacific herring","Sensitivity to OA",2
+"Forage fishes","Pacific herring","Foraging Strategy",3
+"Forage fishes","Pacific herring","Adult Movement",3
+"Forage fishes","Pacific herring","Dispersal Capability",3
+"Forage fishes","Pacific herring","Parental Investment",2
+"Forage fishes","Pacific herring","Reproductive Plasticity",2
+"Forage fishes","Pacific herring","Spawning Duration",3
+"Forage fishes","Pacific herring","Life History Strategy",3
+"Forage fishes","Pacific herring","Stock Status",3
+"Forage fishes","Pacific herring","Genetic Diversity",3
+"Forage fishes","Pacific sand lance","Habitat Specificity",3
+"Forage fishes","Pacific sand lance","Thermal Tolerance",2
+"Forage fishes","Pacific sand lance","Sensitivity to OA",2
+"Forage fishes","Pacific sand lance","Foraging Strategy",3
+"Forage fishes","Pacific sand lance","Adult Movement",3
+"Forage fishes","Pacific sand lance","Dispersal Capability",2
+"Forage fishes","Pacific sand lance","Parental Investment",2
+"Forage fishes","Pacific sand lance","Reproductive Plasticity",3
+"Forage fishes","Pacific sand lance","Spawning Duration",3
+"Forage fishes","Pacific sand lance","Life History Strategy",2
+"Forage fishes","Pacific sand lance","Stock Status",1
+"Forage fishes","Pacific sand lance","Genetic Diversity",2
+"Rockfishes","Pacific ocean perch","Habitat Specificity",2
+"Rockfishes","Pacific ocean perch","Thermal Tolerance",2
+"Rockfishes","Pacific ocean perch","Sensitivity to OA",1
+"Rockfishes","Pacific ocean perch","Foraging Strategy",2
+"Rockfishes","Pacific ocean perch","Adult Movement",2
+"Rockfishes","Pacific ocean perch","Dispersal Capability",1
+"Rockfishes","Pacific ocean perch","Parental Investment",2
+"Rockfishes","Pacific ocean perch","Reproductive Plasticity",1
+"Rockfishes","Pacific ocean perch","Spawning Duration",2
+"Rockfishes","Pacific ocean perch","Life History Strategy",2
+"Rockfishes","Pacific ocean perch","Stock Status",3
+"Rockfishes","Pacific ocean perch","Genetic Diversity",2
+"Rockfishes","Dusky rockfish","Habitat Specificity",2
+"Rockfishes","Dusky rockfish","Thermal Tolerance",2
+"Rockfishes","Dusky rockfish","Sensitivity to OA",1
+"Rockfishes","Dusky rockfish","Foraging Strategy",2
+"Rockfishes","Dusky rockfish","Adult Movement",2
+"Rockfishes","Dusky rockfish","Dispersal Capability",2
+"Rockfishes","Dusky rockfish","Parental Investment",2
+"Rockfishes","Dusky rockfish","Reproductive Plasticity",2
+"Rockfishes","Dusky rockfish","Spawning Duration",2
+"Rockfishes","Dusky rockfish","Life History Strategy",2
+"Rockfishes","Dusky rockfish","Stock Status",3
+"Rockfishes","Dusky rockfish","Genetic Diversity",2
+"Rockfishes","Northern rockfish","Habitat Specificity",2
+"Rockfishes","Northern rockfish","Thermal Tolerance",2
+"Rockfishes","Northern rockfish","Sensitivity to OA",2
+"Rockfishes","Northern rockfish","Foraging Strategy",2
+"Rockfishes","Northern rockfish","Adult Movement",2
+"Rockfishes","Northern rockfish","Dispersal Capability",0
+"Rockfishes","Northern rockfish","Parental Investment",1
+"Rockfishes","Northern rockfish","Reproductive Plasticity",1
+"Rockfishes","Northern rockfish","Spawning Duration",2
+"Rockfishes","Northern rockfish","Life History Strategy",2
+"Rockfishes","Northern rockfish","Stock Status",3
+"Rockfishes","Northern rockfish","Genetic Diversity",2
+"Rockfishes","Sharpchin rockfish","Habitat Specificity",2
+"Rockfishes","Sharpchin rockfish","Thermal Tolerance",2
+"Rockfishes","Sharpchin rockfish","Sensitivity to OA",3
+"Rockfishes","Sharpchin rockfish","Foraging Strategy",3
+"Rockfishes","Sharpchin rockfish","Adult Movement",0
+"Rockfishes","Sharpchin rockfish","Dispersal Capability",0
+"Rockfishes","Sharpchin rockfish","Parental Investment",2
+"Rockfishes","Sharpchin rockfish","Reproductive Plasticity",0
+"Rockfishes","Sharpchin rockfish","Spawning Duration",1
+"Rockfishes","Sharpchin rockfish","Life History Strategy",2
+"Rockfishes","Sharpchin rockfish","Stock Status",1
+"Rockfishes","Sharpchin rockfish","Genetic Diversity",0
+"Rockfishes","Black rockfish","Habitat Specificity",2
+"Rockfishes","Black rockfish","Thermal Tolerance",2
+"Rockfishes","Black rockfish","Sensitivity to OA",3
+"Rockfishes","Black rockfish","Foraging Strategy",3
+"Rockfishes","Black rockfish","Adult Movement",2
+"Rockfishes","Black rockfish","Dispersal Capability",2
+"Rockfishes","Black rockfish","Parental Investment",2
+"Rockfishes","Black rockfish","Reproductive Plasticity",1
+"Rockfishes","Black rockfish","Spawning Duration",1
+"Rockfishes","Black rockfish","Life History Strategy",2
+"Rockfishes","Black rockfish","Stock Status",1
+"Rockfishes","Black rockfish","Genetic Diversity",2
+"Rockfishes","Shortspine thornyhead","Habitat Specificity",2
+"Rockfishes","Shortspine thornyhead","Thermal Tolerance",2
+"Rockfishes","Shortspine thornyhead","Sensitivity to OA",2
+"Rockfishes","Shortspine thornyhead","Foraging Strategy",2
+"Rockfishes","Shortspine thornyhead","Adult Movement",2
+"Rockfishes","Shortspine thornyhead","Dispersal Capability",2
+"Rockfishes","Shortspine thornyhead","Parental Investment",2
+"Rockfishes","Shortspine thornyhead","Reproductive Plasticity",0
+"Rockfishes","Shortspine thornyhead","Spawning Duration",2
+"Rockfishes","Shortspine thornyhead","Life History Strategy",2
+"Rockfishes","Shortspine thornyhead","Stock Status",1
+"Rockfishes","Shortspine thornyhead","Genetic Diversity",1
+"Elasmobranchs","Big skate","Habitat Specificity",3
+"Elasmobranchs","Big skate","Thermal Tolerance",3
+"Elasmobranchs","Big skate","Sensitivity to OA",2
+"Elasmobranchs","Big skate","Foraging Strategy",3
+"Elasmobranchs","Big skate","Adult Movement",3
+"Elasmobranchs","Big skate","Dispersal Capability",2
+"Elasmobranchs","Big skate","Parental Investment",2
+"Elasmobranchs","Big skate","Reproductive Plasticity",2
+"Elasmobranchs","Big skate","Spawning Duration",2
+"Elasmobranchs","Big skate","Life History Strategy",3
+"Elasmobranchs","Big skate","Stock Status",2
+"Elasmobranchs","Big skate","Genetic Diversity",0
+"Elasmobranchs","Longnose skate","Habitat Specificity",3
+"Elasmobranchs","Longnose skate","Thermal Tolerance",3
+"Elasmobranchs","Longnose skate","Sensitivity to OA",2
+"Elasmobranchs","Longnose skate","Foraging Strategy",3
+"Elasmobranchs","Longnose skate","Adult Movement",2
+"Elasmobranchs","Longnose skate","Dispersal Capability",2
+"Elasmobranchs","Longnose skate","Parental Investment",2
+"Elasmobranchs","Longnose skate","Reproductive Plasticity",2
+"Elasmobranchs","Longnose skate","Spawning Duration",3
+"Elasmobranchs","Longnose skate","Life History Strategy",3
+"Elasmobranchs","Longnose skate","Stock Status",2
+"Elasmobranchs","Longnose skate","Genetic Diversity",0
+"Elasmobranchs","Alaska skate","Habitat Specificity",3
+"Elasmobranchs","Alaska skate","Thermal Tolerance",2
+"Elasmobranchs","Alaska skate","Sensitivity to OA",2
+"Elasmobranchs","Alaska skate","Foraging Strategy",3
+"Elasmobranchs","Alaska skate","Adult Movement",2
+"Elasmobranchs","Alaska skate","Dispersal Capability",2
+"Elasmobranchs","Alaska skate","Parental Investment",2
+"Elasmobranchs","Alaska skate","Reproductive Plasticity",2
+"Elasmobranchs","Alaska skate","Spawning Duration",2
+"Elasmobranchs","Alaska skate","Life History Strategy",2
+"Elasmobranchs","Alaska skate","Stock Status",2
+"Elasmobranchs","Alaska skate","Genetic Diversity",2
+"Elasmobranchs","Pacific spiny dogfish","Habitat Specificity",3
+"Elasmobranchs","Pacific spiny dogfish","Thermal Tolerance",3
+"Elasmobranchs","Pacific spiny dogfish","Sensitivity to OA",3
+"Elasmobranchs","Pacific spiny dogfish","Foraging Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Adult Movement",2
+"Elasmobranchs","Pacific spiny dogfish","Dispersal Capability",2
+"Elasmobranchs","Pacific spiny dogfish","Parental Investment",2
+"Elasmobranchs","Pacific spiny dogfish","Reproductive Plasticity",3
+"Elasmobranchs","Pacific spiny dogfish","Spawning Duration",3
+"Elasmobranchs","Pacific spiny dogfish","Life History Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Stock Status",3
+"Elasmobranchs","Pacific spiny dogfish","Genetic Diversity",2
+"Forage fishes","Capelin","Habitat Specificity",2
+"Forage fishes","Capelin","Thermal Tolerance",2
+"Forage fishes","Capelin","Sensitivity to OA",2
+"Forage fishes","Capelin","Foraging Strategy",2
+"Forage fishes","Capelin","Adult Movement",2
+"Forage fishes","Capelin","Dispersal Capability",2
+"Forage fishes","Capelin","Parental Investment",2
+"Forage fishes","Capelin","Reproductive Plasticity",2
+"Forage fishes","Capelin","Spawning Duration",2
+"Forage fishes","Capelin","Life History Strategy",2
+"Forage fishes","Capelin","Stock Status",1
+"Forage fishes","Capelin","Genetic Diversity",1
+"Forage fishes","Eulachon","Habitat Specificity",2
+"Forage fishes","Eulachon","Thermal Tolerance",2
+"Forage fishes","Eulachon","Sensitivity to OA",1
+"Forage fishes","Eulachon","Foraging Strategy",2
+"Forage fishes","Eulachon","Adult Movement",2
+"Forage fishes","Eulachon","Dispersal Capability",2
+"Forage fishes","Eulachon","Parental Investment",2
+"Forage fishes","Eulachon","Reproductive Plasticity",2
+"Forage fishes","Eulachon","Spawning Duration",2
+"Forage fishes","Eulachon","Life History Strategy",2
+"Forage fishes","Eulachon","Stock Status",1
+"Forage fishes","Eulachon","Genetic Diversity",2
+"Forage fishes","Pacific sandfish","Habitat Specificity",0
+"Forage fishes","Pacific sandfish","Thermal Tolerance",1
+"Forage fishes","Pacific sandfish","Sensitivity to OA",0
+"Forage fishes","Pacific sandfish","Foraging Strategy",2
+"Forage fishes","Pacific sandfish","Adult Movement",1
+"Forage fishes","Pacific sandfish","Dispersal Capability",2
+"Forage fishes","Pacific sandfish","Parental Investment",2
+"Forage fishes","Pacific sandfish","Reproductive Plasticity",2
+"Forage fishes","Pacific sandfish","Spawning Duration",2
+"Forage fishes","Pacific sandfish","Life History Strategy",1
+"Forage fishes","Pacific sandfish","Stock Status",0
+"Forage fishes","Pacific sandfish","Genetic Diversity",0
+"Forage fishes","Pacific herring","Habitat Specificity",2
+"Forage fishes","Pacific herring","Thermal Tolerance",3
+"Forage fishes","Pacific herring","Sensitivity to OA",2
+"Forage fishes","Pacific herring","Foraging Strategy",2
+"Forage fishes","Pacific herring","Adult Movement",2
+"Forage fishes","Pacific herring","Dispersal Capability",2
+"Forage fishes","Pacific herring","Parental Investment",2
+"Forage fishes","Pacific herring","Reproductive Plasticity",3
+"Forage fishes","Pacific herring","Spawning Duration",3
+"Forage fishes","Pacific herring","Life History Strategy",2
+"Forage fishes","Pacific herring","Stock Status",2
+"Forage fishes","Pacific herring","Genetic Diversity",2
+"Forage fishes","Pacific sand lance","Habitat Specificity",2
+"Forage fishes","Pacific sand lance","Thermal Tolerance",1
+"Forage fishes","Pacific sand lance","Sensitivity to OA",1
+"Forage fishes","Pacific sand lance","Foraging Strategy",2
+"Forage fishes","Pacific sand lance","Adult Movement",2
+"Forage fishes","Pacific sand lance","Dispersal Capability",2
+"Forage fishes","Pacific sand lance","Parental Investment",2
+"Forage fishes","Pacific sand lance","Reproductive Plasticity",2
+"Forage fishes","Pacific sand lance","Spawning Duration",2
+"Forage fishes","Pacific sand lance","Life History Strategy",2
+"Forage fishes","Pacific sand lance","Stock Status",1
+"Forage fishes","Pacific sand lance","Genetic Diversity",2
+"Molluscs","Geoduck clam","Habitat Specificity",3
+"Molluscs","Geoduck clam","Thermal Tolerance",3
+"Molluscs","Geoduck clam","Sensitivity to OA",3
+"Molluscs","Geoduck clam","Foraging Strategy",3
+"Molluscs","Geoduck clam","Adult Movement",3
+"Molluscs","Geoduck clam","Dispersal Capability",3
+"Molluscs","Geoduck clam","Parental Investment",3
+"Molluscs","Geoduck clam","Reproductive Plasticity",2
+"Molluscs","Geoduck clam","Spawning Duration",2
+"Molluscs","Geoduck clam","Life History Strategy",2
+"Molluscs","Geoduck clam","Stock Status",1
+"Molluscs","Geoduck clam","Genetic Diversity",1
+"Molluscs","Razor clam","Habitat Specificity",3
+"Molluscs","Razor clam","Thermal Tolerance",3
+"Molluscs","Razor clam","Sensitivity to OA",3
+"Molluscs","Razor clam","Foraging Strategy",3
+"Molluscs","Razor clam","Adult Movement",3
+"Molluscs","Razor clam","Dispersal Capability",3
+"Molluscs","Razor clam","Parental Investment",3
+"Molluscs","Razor clam","Reproductive Plasticity",3
+"Molluscs","Razor clam","Spawning Duration",3
+"Molluscs","Razor clam","Life History Strategy",3
+"Molluscs","Razor clam","Stock Status",1
+"Molluscs","Razor clam","Genetic Diversity",2
+"Molluscs","Weathervane scallop","Habitat Specificity",3
+"Molluscs","Weathervane scallop","Thermal Tolerance",2
+"Molluscs","Weathervane scallop","Sensitivity to OA",2
+"Molluscs","Weathervane scallop","Foraging Strategy",3
+"Molluscs","Weathervane scallop","Adult Movement",3
+"Molluscs","Weathervane scallop","Dispersal Capability",3
+"Molluscs","Weathervane scallop","Parental Investment",3
+"Molluscs","Weathervane scallop","Reproductive Plasticity",2
+"Molluscs","Weathervane scallop","Spawning Duration",3
+"Molluscs","Weathervane scallop","Life History Strategy",3
+"Molluscs","Weathervane scallop","Stock Status",3
+"Molluscs","Weathervane scallop","Genetic Diversity",3
+"Molluscs","Littleneck clam","Habitat Specificity",3
+"Molluscs","Littleneck clam","Thermal Tolerance",3
+"Molluscs","Littleneck clam","Sensitivity to OA",2
+"Molluscs","Littleneck clam","Foraging Strategy",3
+"Molluscs","Littleneck clam","Adult Movement",3
+"Molluscs","Littleneck clam","Dispersal Capability",3
+"Molluscs","Littleneck clam","Parental Investment",3
+"Molluscs","Littleneck clam","Reproductive Plasticity",2
+"Molluscs","Littleneck clam","Spawning Duration",3
+"Molluscs","Littleneck clam","Life History Strategy",2
+"Molluscs","Littleneck clam","Stock Status",0
+"Molluscs","Littleneck clam","Genetic Diversity",2
+"Molluscs","Giant Pacific octopus","Habitat Specificity",3
+"Molluscs","Giant Pacific octopus","Thermal Tolerance",2
+"Molluscs","Giant Pacific octopus","Sensitivity to OA",2
+"Molluscs","Giant Pacific octopus","Foraging Strategy",3
+"Molluscs","Giant Pacific octopus","Adult Movement",3
+"Molluscs","Giant Pacific octopus","Dispersal Capability",2
+"Molluscs","Giant Pacific octopus","Parental Investment",3
+"Molluscs","Giant Pacific octopus","Reproductive Plasticity",1
+"Molluscs","Giant Pacific octopus","Spawning Duration",3
+"Molluscs","Giant Pacific octopus","Life History Strategy",2
+"Molluscs","Giant Pacific octopus","Stock Status",0
+"Molluscs","Giant Pacific octopus","Genetic Diversity",3
+"Molluscs","Magistrate armhook squid","Habitat Specificity",3
+"Molluscs","Magistrate armhook squid","Thermal Tolerance",2
+"Molluscs","Magistrate armhook squid","Sensitivity to OA",1
+"Molluscs","Magistrate armhook squid","Foraging Strategy",1
+"Molluscs","Magistrate armhook squid","Adult Movement",2
+"Molluscs","Magistrate armhook squid","Dispersal Capability",3
+"Molluscs","Magistrate armhook squid","Parental Investment",3
+"Molluscs","Magistrate armhook squid","Reproductive Plasticity",2
+"Molluscs","Magistrate armhook squid","Spawning Duration",3
+"Molluscs","Magistrate armhook squid","Life History Strategy",2
+"Molluscs","Magistrate armhook squid","Stock Status",1
+"Molluscs","Magistrate armhook squid","Genetic Diversity",2
+"Flatfishes","Alaska plaice","Habitat Specificity",3
+"Flatfishes","Alaska plaice","Thermal Tolerance",3
+"Flatfishes","Alaska plaice","Sensitivity to OA",2
+"Flatfishes","Alaska plaice","Foraging Strategy",2
+"Flatfishes","Alaska plaice","Adult Movement",2
+"Flatfishes","Alaska plaice","Dispersal Capability",2
+"Flatfishes","Alaska plaice","Parental Investment",3
+"Flatfishes","Alaska plaice","Reproductive Plasticity",2
+"Flatfishes","Alaska plaice","Spawning Duration",2
+"Flatfishes","Alaska plaice","Life History Strategy",2
+"Flatfishes","Alaska plaice","Stock Status",2
+"Flatfishes","Alaska plaice","Genetic Diversity",1
+"Flatfishes","Starry flounder","Habitat Specificity",3
+"Flatfishes","Starry flounder","Thermal Tolerance",3
+"Flatfishes","Starry flounder","Sensitivity to OA",3
+"Flatfishes","Starry flounder","Foraging Strategy",3
+"Flatfishes","Starry flounder","Adult Movement",2
+"Flatfishes","Starry flounder","Dispersal Capability",2
+"Flatfishes","Starry flounder","Parental Investment",3
+"Flatfishes","Starry flounder","Reproductive Plasticity",2
+"Flatfishes","Starry flounder","Spawning Duration",2
+"Flatfishes","Starry flounder","Life History Strategy",2
+"Flatfishes","Starry flounder","Stock Status",2
+"Flatfishes","Starry flounder","Genetic Diversity",1
+"Flatfishes","Northern rock sole","Habitat Specificity",3
+"Flatfishes","Northern rock sole","Thermal Tolerance",3
+"Flatfishes","Northern rock sole","Sensitivity to OA",3
+"Flatfishes","Northern rock sole","Foraging Strategy",3
+"Flatfishes","Northern rock sole","Adult Movement",3
+"Flatfishes","Northern rock sole","Dispersal Capability",3
+"Flatfishes","Northern rock sole","Parental Investment",3
+"Flatfishes","Northern rock sole","Reproductive Plasticity",3
+"Flatfishes","Northern rock sole","Spawning Duration",2
+"Flatfishes","Northern rock sole","Life History Strategy",3
+"Flatfishes","Northern rock sole","Stock Status",2
+"Flatfishes","Northern rock sole","Genetic Diversity",1
+"Flatfishes","Southern rock sole","Habitat Specificity",3
+"Flatfishes","Southern rock sole","Thermal Tolerance",3
+"Flatfishes","Southern rock sole","Sensitivity to OA",3
+"Flatfishes","Southern rock sole","Foraging Strategy",3
+"Flatfishes","Southern rock sole","Adult Movement",3
+"Flatfishes","Southern rock sole","Dispersal Capability",3
+"Flatfishes","Southern rock sole","Parental Investment",3
+"Flatfishes","Southern rock sole","Reproductive Plasticity",3
+"Flatfishes","Southern rock sole","Spawning Duration",2
+"Flatfishes","Southern rock sole","Life History Strategy",3
+"Flatfishes","Southern rock sole","Stock Status",1
+"Flatfishes","Southern rock sole","Genetic Diversity",1
+"Flatfishes","Yellowfin sole","Habitat Specificity",3
+"Flatfishes","Yellowfin sole","Thermal Tolerance",2
+"Flatfishes","Yellowfin sole","Sensitivity to OA",3
+"Flatfishes","Yellowfin sole","Foraging Strategy",3
+"Flatfishes","Yellowfin sole","Adult Movement",2
+"Flatfishes","Yellowfin sole","Dispersal Capability",3
+"Flatfishes","Yellowfin sole","Parental Investment",3
+"Flatfishes","Yellowfin sole","Reproductive Plasticity",2
+"Flatfishes","Yellowfin sole","Spawning Duration",3
+"Flatfishes","Yellowfin sole","Life History Strategy",3
+"Flatfishes","Yellowfin sole","Stock Status",3
+"Flatfishes","Yellowfin sole","Genetic Diversity",1
+"Rockfishes","Pacific ocean perch","Habitat Specificity",2
+"Rockfishes","Pacific ocean perch","Thermal Tolerance",0
+"Rockfishes","Pacific ocean perch","Sensitivity to OA",2
+"Rockfishes","Pacific ocean perch","Foraging Strategy",3
+"Rockfishes","Pacific ocean perch","Adult Movement",2
+"Rockfishes","Pacific ocean perch","Dispersal Capability",1
+"Rockfishes","Pacific ocean perch","Parental Investment",3
+"Rockfishes","Pacific ocean perch","Reproductive Plasticity",1
+"Rockfishes","Pacific ocean perch","Spawning Duration",3
+"Rockfishes","Pacific ocean perch","Life History Strategy",2
+"Rockfishes","Pacific ocean perch","Stock Status",3
+"Rockfishes","Pacific ocean perch","Genetic Diversity",1
+"Rockfishes","Dusky rockfish","Habitat Specificity",2
+"Rockfishes","Dusky rockfish","Thermal Tolerance",0
+"Rockfishes","Dusky rockfish","Sensitivity to OA",2
+"Rockfishes","Dusky rockfish","Foraging Strategy",3
+"Rockfishes","Dusky rockfish","Adult Movement",2
+"Rockfishes","Dusky rockfish","Dispersal Capability",1
+"Rockfishes","Dusky rockfish","Parental Investment",3
+"Rockfishes","Dusky rockfish","Reproductive Plasticity",1
+"Rockfishes","Dusky rockfish","Spawning Duration",3
+"Rockfishes","Dusky rockfish","Life History Strategy",3
+"Rockfishes","Dusky rockfish","Stock Status",3
+"Rockfishes","Dusky rockfish","Genetic Diversity",1
+"Rockfishes","Northern rockfish","Habitat Specificity",2
+"Rockfishes","Northern rockfish","Thermal Tolerance",2
+"Rockfishes","Northern rockfish","Sensitivity to OA",1
+"Rockfishes","Northern rockfish","Foraging Strategy",2
+"Rockfishes","Northern rockfish","Adult Movement",1
+"Rockfishes","Northern rockfish","Dispersal Capability",0
+"Rockfishes","Northern rockfish","Parental Investment",3
+"Rockfishes","Northern rockfish","Reproductive Plasticity",1
+"Rockfishes","Northern rockfish","Spawning Duration",3
+"Rockfishes","Northern rockfish","Life History Strategy",3
+"Rockfishes","Northern rockfish","Stock Status",3
+"Rockfishes","Northern rockfish","Genetic Diversity",0
+"Rockfishes","Sharpchin rockfish","Habitat Specificity",1
+"Rockfishes","Sharpchin rockfish","Thermal Tolerance",2
+"Rockfishes","Sharpchin rockfish","Sensitivity to OA",2
+"Rockfishes","Sharpchin rockfish","Foraging Strategy",2
+"Rockfishes","Sharpchin rockfish","Adult Movement",1
+"Rockfishes","Sharpchin rockfish","Dispersal Capability",0
+"Rockfishes","Sharpchin rockfish","Parental Investment",2
+"Rockfishes","Sharpchin rockfish","Reproductive Plasticity",0
+"Rockfishes","Sharpchin rockfish","Spawning Duration",2
+"Rockfishes","Sharpchin rockfish","Life History Strategy",2
+"Rockfishes","Sharpchin rockfish","Stock Status",2
+"Rockfishes","Sharpchin rockfish","Genetic Diversity",0
+"Rockfishes","Black rockfish","Habitat Specificity",2
+"Rockfishes","Black rockfish","Thermal Tolerance",1
+"Rockfishes","Black rockfish","Sensitivity to OA",2
+"Rockfishes","Black rockfish","Foraging Strategy",2
+"Rockfishes","Black rockfish","Adult Movement",2
+"Rockfishes","Black rockfish","Dispersal Capability",1
+"Rockfishes","Black rockfish","Parental Investment",3
+"Rockfishes","Black rockfish","Reproductive Plasticity",0
+"Rockfishes","Black rockfish","Spawning Duration",2
+"Rockfishes","Black rockfish","Life History Strategy",2
+"Rockfishes","Black rockfish","Stock Status",0
+"Rockfishes","Black rockfish","Genetic Diversity",1
+"Rockfishes","Shortspine thornyhead","Habitat Specificity",2
+"Rockfishes","Shortspine thornyhead","Thermal Tolerance",2
+"Rockfishes","Shortspine thornyhead","Sensitivity to OA",2
+"Rockfishes","Shortspine thornyhead","Foraging Strategy",3
+"Rockfishes","Shortspine thornyhead","Adult Movement",3
+"Rockfishes","Shortspine thornyhead","Dispersal Capability",3
+"Rockfishes","Shortspine thornyhead","Parental Investment",3
+"Rockfishes","Shortspine thornyhead","Reproductive Plasticity",0
+"Rockfishes","Shortspine thornyhead","Spawning Duration",2
+"Rockfishes","Shortspine thornyhead","Life History Strategy",2
+"Rockfishes","Shortspine thornyhead","Stock Status",0
+"Rockfishes","Shortspine thornyhead","Genetic Diversity",0
+"Flatfishes","Alaska plaice","Habitat Specificity",3
+"Flatfishes","Alaska plaice","Thermal Tolerance",2
+"Flatfishes","Alaska plaice","Sensitivity to OA",1
+"Flatfishes","Alaska plaice","Foraging Strategy",2
+"Flatfishes","Alaska plaice","Adult Movement",2
+"Flatfishes","Alaska plaice","Dispersal Capability",3
+"Flatfishes","Alaska plaice","Parental Investment",3
+"Flatfishes","Alaska plaice","Reproductive Plasticity",2
+"Flatfishes","Alaska plaice","Spawning Duration",2
+"Flatfishes","Alaska plaice","Life History Strategy",2
+"Flatfishes","Alaska plaice","Stock Status",2
+"Flatfishes","Alaska plaice","Genetic Diversity",0
+"Flatfishes","Starry flounder","Habitat Specificity",3
+"Flatfishes","Starry flounder","Thermal Tolerance",1
+"Flatfishes","Starry flounder","Sensitivity to OA",1
+"Flatfishes","Starry flounder","Foraging Strategy",3
+"Flatfishes","Starry flounder","Adult Movement",3
+"Flatfishes","Starry flounder","Dispersal Capability",3
+"Flatfishes","Starry flounder","Parental Investment",3
+"Flatfishes","Starry flounder","Reproductive Plasticity",2
+"Flatfishes","Starry flounder","Spawning Duration",3
+"Flatfishes","Starry flounder","Life History Strategy",2
+"Flatfishes","Starry flounder","Stock Status",2
+"Flatfishes","Starry flounder","Genetic Diversity",0
+"Flatfishes","Northern rock sole","Habitat Specificity",3
+"Flatfishes","Northern rock sole","Thermal Tolerance",3
+"Flatfishes","Northern rock sole","Sensitivity to OA",2
+"Flatfishes","Northern rock sole","Foraging Strategy",3
+"Flatfishes","Northern rock sole","Adult Movement",3
+"Flatfishes","Northern rock sole","Dispersal Capability",3
+"Flatfishes","Northern rock sole","Parental Investment",3
+"Flatfishes","Northern rock sole","Reproductive Plasticity",3
+"Flatfishes","Northern rock sole","Spawning Duration",3
+"Flatfishes","Northern rock sole","Life History Strategy",3
+"Flatfishes","Northern rock sole","Stock Status",0
+"Flatfishes","Northern rock sole","Genetic Diversity",0
+"Flatfishes","Southern rock sole","Habitat Specificity",3
+"Flatfishes","Southern rock sole","Thermal Tolerance",2
+"Flatfishes","Southern rock sole","Sensitivity to OA",2
+"Flatfishes","Southern rock sole","Foraging Strategy",3
+"Flatfishes","Southern rock sole","Adult Movement",3
+"Flatfishes","Southern rock sole","Dispersal Capability",2
+"Flatfishes","Southern rock sole","Parental Investment",2
+"Flatfishes","Southern rock sole","Reproductive Plasticity",3
+"Flatfishes","Southern rock sole","Spawning Duration",3
+"Flatfishes","Southern rock sole","Life History Strategy",3
+"Flatfishes","Southern rock sole","Stock Status",0
+"Flatfishes","Southern rock sole","Genetic Diversity",0
+"Flatfishes","Yellowfin sole","Habitat Specificity",3
+"Flatfishes","Yellowfin sole","Thermal Tolerance",3
+"Flatfishes","Yellowfin sole","Sensitivity to OA",2
+"Flatfishes","Yellowfin sole","Foraging Strategy",3
+"Flatfishes","Yellowfin sole","Adult Movement",3
+"Flatfishes","Yellowfin sole","Dispersal Capability",2
+"Flatfishes","Yellowfin sole","Parental Investment",3
+"Flatfishes","Yellowfin sole","Reproductive Plasticity",2
+"Flatfishes","Yellowfin sole","Spawning Duration",3
+"Flatfishes","Yellowfin sole","Life History Strategy",2
+"Flatfishes","Yellowfin sole","Stock Status",0
+"Flatfishes","Yellowfin sole","Genetic Diversity",0
+"Elasmobranchs","Big skate","Habitat Specificity",2
+"Elasmobranchs","Big skate","Thermal Tolerance",3
+"Elasmobranchs","Big skate","Sensitivity to OA",1
+"Elasmobranchs","Big skate","Foraging Strategy",3
+"Elasmobranchs","Big skate","Adult Movement",3
+"Elasmobranchs","Big skate","Dispersal Capability",3
+"Elasmobranchs","Big skate","Parental Investment",3
+"Elasmobranchs","Big skate","Reproductive Plasticity",1
+"Elasmobranchs","Big skate","Spawning Duration",2
+"Elasmobranchs","Big skate","Life History Strategy",3
+"Elasmobranchs","Big skate","Stock Status",1
+"Elasmobranchs","Big skate","Genetic Diversity",1
+"Elasmobranchs","Longnose skate","Habitat Specificity",2
+"Elasmobranchs","Longnose skate","Thermal Tolerance",2
+"Elasmobranchs","Longnose skate","Sensitivity to OA",1
+"Elasmobranchs","Longnose skate","Foraging Strategy",3
+"Elasmobranchs","Longnose skate","Adult Movement",1
+"Elasmobranchs","Longnose skate","Dispersal Capability",1
+"Elasmobranchs","Longnose skate","Parental Investment",3
+"Elasmobranchs","Longnose skate","Reproductive Plasticity",1
+"Elasmobranchs","Longnose skate","Spawning Duration",2
+"Elasmobranchs","Longnose skate","Life History Strategy",3
+"Elasmobranchs","Longnose skate","Stock Status",0
+"Elasmobranchs","Longnose skate","Genetic Diversity",1
+"Elasmobranchs","Alaska skate","Habitat Specificity",2
+"Elasmobranchs","Alaska skate","Thermal Tolerance",2
+"Elasmobranchs","Alaska skate","Sensitivity to OA",1
+"Elasmobranchs","Alaska skate","Foraging Strategy",2
+"Elasmobranchs","Alaska skate","Adult Movement",2
+"Elasmobranchs","Alaska skate","Dispersal Capability",2
+"Elasmobranchs","Alaska skate","Parental Investment",2
+"Elasmobranchs","Alaska skate","Reproductive Plasticity",2
+"Elasmobranchs","Alaska skate","Spawning Duration",2
+"Elasmobranchs","Alaska skate","Life History Strategy",2
+"Elasmobranchs","Alaska skate","Stock Status",0
+"Elasmobranchs","Alaska skate","Genetic Diversity",2
+"Elasmobranchs","Pacific spiny dogfish","Habitat Specificity",2
+"Elasmobranchs","Pacific spiny dogfish","Thermal Tolerance",3
+"Elasmobranchs","Pacific spiny dogfish","Sensitivity to OA",1
+"Elasmobranchs","Pacific spiny dogfish","Foraging Strategy",2
+"Elasmobranchs","Pacific spiny dogfish","Adult Movement",2
+"Elasmobranchs","Pacific spiny dogfish","Dispersal Capability",1
+"Elasmobranchs","Pacific spiny dogfish","Parental Investment",3
+"Elasmobranchs","Pacific spiny dogfish","Reproductive Plasticity",2
+"Elasmobranchs","Pacific spiny dogfish","Spawning Duration",2
+"Elasmobranchs","Pacific spiny dogfish","Life History Strategy",2
+"Elasmobranchs","Pacific spiny dogfish","Stock Status",0
+"Elasmobranchs","Pacific spiny dogfish","Genetic Diversity",0
+"Flatfishes","Alaska plaice","Habitat Specificity",1
+"Flatfishes","Alaska plaice","Thermal Tolerance",2
+"Flatfishes","Alaska plaice","Sensitivity to OA",1
+"Flatfishes","Alaska plaice","Foraging Strategy",2
+"Flatfishes","Alaska plaice","Adult Movement",2
+"Flatfishes","Alaska plaice","Dispersal Capability",2
+"Flatfishes","Alaska plaice","Parental Investment",3
+"Flatfishes","Alaska plaice","Reproductive Plasticity",2
+"Flatfishes","Alaska plaice","Spawning Duration",3
+"Flatfishes","Alaska plaice","Life History Strategy",2
+"Flatfishes","Alaska plaice","Stock Status",2
+"Flatfishes","Alaska plaice","Genetic Diversity",1
+"Flatfishes","Starry flounder","Habitat Specificity",3
+"Flatfishes","Starry flounder","Thermal Tolerance",2
+"Flatfishes","Starry flounder","Sensitivity to OA",1
+"Flatfishes","Starry flounder","Foraging Strategy",2
+"Flatfishes","Starry flounder","Adult Movement",2
+"Flatfishes","Starry flounder","Dispersal Capability",3
+"Flatfishes","Starry flounder","Parental Investment",3
+"Flatfishes","Starry flounder","Reproductive Plasticity",2
+"Flatfishes","Starry flounder","Spawning Duration",2
+"Flatfishes","Starry flounder","Life History Strategy",1
+"Flatfishes","Starry flounder","Stock Status",2
+"Flatfishes","Starry flounder","Genetic Diversity",0
+"Flatfishes","Northern rock sole","Habitat Specificity",3
+"Flatfishes","Northern rock sole","Thermal Tolerance",2
+"Flatfishes","Northern rock sole","Sensitivity to OA",3
+"Flatfishes","Northern rock sole","Foraging Strategy",3
+"Flatfishes","Northern rock sole","Adult Movement",3
+"Flatfishes","Northern rock sole","Dispersal Capability",3
+"Flatfishes","Northern rock sole","Parental Investment",3
+"Flatfishes","Northern rock sole","Reproductive Plasticity",3
+"Flatfishes","Northern rock sole","Spawning Duration",3
+"Flatfishes","Northern rock sole","Life History Strategy",2
+"Flatfishes","Northern rock sole","Stock Status",2
+"Flatfishes","Northern rock sole","Genetic Diversity",0
+"Flatfishes","Southern rock sole","Habitat Specificity",2
+"Flatfishes","Southern rock sole","Thermal Tolerance",1
+"Flatfishes","Southern rock sole","Sensitivity to OA",1
+"Flatfishes","Southern rock sole","Foraging Strategy",3
+"Flatfishes","Southern rock sole","Adult Movement",2
+"Flatfishes","Southern rock sole","Dispersal Capability",2
+"Flatfishes","Southern rock sole","Parental Investment",3
+"Flatfishes","Southern rock sole","Reproductive Plasticity",2
+"Flatfishes","Southern rock sole","Spawning Duration",2
+"Flatfishes","Southern rock sole","Life History Strategy",2
+"Flatfishes","Southern rock sole","Stock Status",1
+"Flatfishes","Southern rock sole","Genetic Diversity",0
+"Flatfishes","Yellowfin sole","Habitat Specificity",3
+"Flatfishes","Yellowfin sole","Thermal Tolerance",1
+"Flatfishes","Yellowfin sole","Sensitivity to OA",2
+"Flatfishes","Yellowfin sole","Foraging Strategy",2
+"Flatfishes","Yellowfin sole","Adult Movement",2
+"Flatfishes","Yellowfin sole","Dispersal Capability",1
+"Flatfishes","Yellowfin sole","Parental Investment",3
+"Flatfishes","Yellowfin sole","Reproductive Plasticity",2
+"Flatfishes","Yellowfin sole","Spawning Duration",2
+"Flatfishes","Yellowfin sole","Life History Strategy",2
+"Flatfishes","Yellowfin sole","Stock Status",1
+"Flatfishes","Yellowfin sole","Genetic Diversity",0
+"Elasmobranchs","Big skate","Habitat Specificity",2
+"Elasmobranchs","Big skate","Thermal Tolerance",3
+"Elasmobranchs","Big skate","Sensitivity to OA",2
+"Elasmobranchs","Big skate","Foraging Strategy",3
+"Elasmobranchs","Big skate","Adult Movement",3
+"Elasmobranchs","Big skate","Dispersal Capability",2
+"Elasmobranchs","Big skate","Parental Investment",3
+"Elasmobranchs","Big skate","Reproductive Plasticity",2
+"Elasmobranchs","Big skate","Spawning Duration",3
+"Elasmobranchs","Big skate","Life History Strategy",3
+"Elasmobranchs","Big skate","Stock Status",2
+"Elasmobranchs","Big skate","Genetic Diversity",1
+"Elasmobranchs","Longnose skate","Habitat Specificity",3
+"Elasmobranchs","Longnose skate","Thermal Tolerance",3
+"Elasmobranchs","Longnose skate","Sensitivity to OA",2
+"Elasmobranchs","Longnose skate","Foraging Strategy",3
+"Elasmobranchs","Longnose skate","Adult Movement",1
+"Elasmobranchs","Longnose skate","Dispersal Capability",2
+"Elasmobranchs","Longnose skate","Parental Investment",3
+"Elasmobranchs","Longnose skate","Reproductive Plasticity",2
+"Elasmobranchs","Longnose skate","Spawning Duration",3
+"Elasmobranchs","Longnose skate","Life History Strategy",3
+"Elasmobranchs","Longnose skate","Stock Status",2
+"Elasmobranchs","Longnose skate","Genetic Diversity",2
+"Elasmobranchs","Alaska skate","Habitat Specificity",3
+"Elasmobranchs","Alaska skate","Thermal Tolerance",3
+"Elasmobranchs","Alaska skate","Sensitivity to OA",3
+"Elasmobranchs","Alaska skate","Foraging Strategy",3
+"Elasmobranchs","Alaska skate","Adult Movement",2
+"Elasmobranchs","Alaska skate","Dispersal Capability",2
+"Elasmobranchs","Alaska skate","Parental Investment",3
+"Elasmobranchs","Alaska skate","Reproductive Plasticity",2
+"Elasmobranchs","Alaska skate","Spawning Duration",3
+"Elasmobranchs","Alaska skate","Life History Strategy",3
+"Elasmobranchs","Alaska skate","Stock Status",2
+"Elasmobranchs","Alaska skate","Genetic Diversity",3
+"Elasmobranchs","Pacific spiny dogfish","Habitat Specificity",3
+"Elasmobranchs","Pacific spiny dogfish","Thermal Tolerance",3
+"Elasmobranchs","Pacific spiny dogfish","Sensitivity to OA",2
+"Elasmobranchs","Pacific spiny dogfish","Foraging Strategy",2
+"Elasmobranchs","Pacific spiny dogfish","Adult Movement",3
+"Elasmobranchs","Pacific spiny dogfish","Dispersal Capability",3
+"Elasmobranchs","Pacific spiny dogfish","Parental Investment",3
+"Elasmobranchs","Pacific spiny dogfish","Reproductive Plasticity",3
+"Elasmobranchs","Pacific spiny dogfish","Spawning Duration",3
+"Elasmobranchs","Pacific spiny dogfish","Life History Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Stock Status",2
+"Elasmobranchs","Pacific spiny dogfish","Genetic Diversity",2
+"Molluscs","Geoduck clam","Habitat Specificity",3
+"Molluscs","Geoduck clam","Thermal Tolerance",2
+"Molluscs","Geoduck clam","Sensitivity to OA",3
+"Molluscs","Geoduck clam","Foraging Strategy",2
+"Molluscs","Geoduck clam","Adult Movement",3
+"Molluscs","Geoduck clam","Dispersal Capability",3
+"Molluscs","Geoduck clam","Parental Investment",3
+"Molluscs","Geoduck clam","Reproductive Plasticity",2
+"Molluscs","Geoduck clam","Spawning Duration",2
+"Molluscs","Geoduck clam","Life History Strategy",3
+"Molluscs","Geoduck clam","Stock Status",2
+"Molluscs","Geoduck clam","Genetic Diversity",1
+"Molluscs","Razor clam","Habitat Specificity",3
+"Molluscs","Razor clam","Thermal Tolerance",3
+"Molluscs","Razor clam","Sensitivity to OA",3
+"Molluscs","Razor clam","Foraging Strategy",1
+"Molluscs","Razor clam","Adult Movement",3
+"Molluscs","Razor clam","Dispersal Capability",2
+"Molluscs","Razor clam","Parental Investment",3
+"Molluscs","Razor clam","Reproductive Plasticity",3
+"Molluscs","Razor clam","Spawning Duration",3
+"Molluscs","Razor clam","Life History Strategy",3
+"Molluscs","Razor clam","Stock Status",2
+"Molluscs","Razor clam","Genetic Diversity",3
+"Molluscs","Weathervane scallop","Habitat Specificity",3
+"Molluscs","Weathervane scallop","Thermal Tolerance",2
+"Molluscs","Weathervane scallop","Sensitivity to OA",2
+"Molluscs","Weathervane scallop","Foraging Strategy",3
+"Molluscs","Weathervane scallop","Adult Movement",3
+"Molluscs","Weathervane scallop","Dispersal Capability",2
+"Molluscs","Weathervane scallop","Parental Investment",3
+"Molluscs","Weathervane scallop","Reproductive Plasticity",2
+"Molluscs","Weathervane scallop","Spawning Duration",3
+"Molluscs","Weathervane scallop","Life History Strategy",3
+"Molluscs","Weathervane scallop","Stock Status",3
+"Molluscs","Weathervane scallop","Genetic Diversity",3
+"Molluscs","Littleneck clam","Habitat Specificity",3
+"Molluscs","Littleneck clam","Thermal Tolerance",3
+"Molluscs","Littleneck clam","Sensitivity to OA",2
+"Molluscs","Littleneck clam","Foraging Strategy",3
+"Molluscs","Littleneck clam","Adult Movement",3
+"Molluscs","Littleneck clam","Dispersal Capability",3
+"Molluscs","Littleneck clam","Parental Investment",3
+"Molluscs","Littleneck clam","Reproductive Plasticity",3
+"Molluscs","Littleneck clam","Spawning Duration",3
+"Molluscs","Littleneck clam","Life History Strategy",2
+"Molluscs","Littleneck clam","Stock Status",1
+"Molluscs","Littleneck clam","Genetic Diversity",1
+"Molluscs","Giant Pacific octopus","Habitat Specificity",3
+"Molluscs","Giant Pacific octopus","Thermal Tolerance",2
+"Molluscs","Giant Pacific octopus","Sensitivity to OA",2
+"Molluscs","Giant Pacific octopus","Foraging Strategy",3
+"Molluscs","Giant Pacific octopus","Adult Movement",3
+"Molluscs","Giant Pacific octopus","Dispersal Capability",2
+"Molluscs","Giant Pacific octopus","Parental Investment",3
+"Molluscs","Giant Pacific octopus","Reproductive Plasticity",2
+"Molluscs","Giant Pacific octopus","Spawning Duration",3
+"Molluscs","Giant Pacific octopus","Life History Strategy",3
+"Molluscs","Giant Pacific octopus","Stock Status",1
+"Molluscs","Giant Pacific octopus","Genetic Diversity",3
+"Molluscs","Magistrate armhook squid","Habitat Specificity",3
+"Molluscs","Magistrate armhook squid","Thermal Tolerance",2
+"Molluscs","Magistrate armhook squid","Sensitivity to OA",3
+"Molluscs","Magistrate armhook squid","Foraging Strategy",2
+"Molluscs","Magistrate armhook squid","Adult Movement",3
+"Molluscs","Magistrate armhook squid","Dispersal Capability",3
+"Molluscs","Magistrate armhook squid","Parental Investment",3
+"Molluscs","Magistrate armhook squid","Reproductive Plasticity",1
+"Molluscs","Magistrate armhook squid","Spawning Duration",2
+"Molluscs","Magistrate armhook squid","Life History Strategy",2
+"Molluscs","Magistrate armhook squid","Stock Status",3
+"Molluscs","Magistrate armhook squid","Genetic Diversity",2
+"Rockfishes","Pacific ocean perch","Habitat Specificity",3
+"Rockfishes","Pacific ocean perch","Thermal Tolerance",3
+"Rockfishes","Pacific ocean perch","Sensitivity to OA",2
+"Rockfishes","Pacific ocean perch","Foraging Strategy",3
+"Rockfishes","Pacific ocean perch","Adult Movement",3
+"Rockfishes","Pacific ocean perch","Dispersal Capability",3
+"Rockfishes","Pacific ocean perch","Parental Investment",3
+"Rockfishes","Pacific ocean perch","Reproductive Plasticity",3
+"Rockfishes","Pacific ocean perch","Spawning Duration",3
+"Rockfishes","Pacific ocean perch","Life History Strategy",3
+"Rockfishes","Pacific ocean perch","Stock Status",3
+"Rockfishes","Pacific ocean perch","Genetic Diversity",3
+"Rockfishes","Dusky rockfish","Habitat Specificity",3
+"Rockfishes","Dusky rockfish","Thermal Tolerance",3
+"Rockfishes","Dusky rockfish","Sensitivity to OA",2
+"Rockfishes","Dusky rockfish","Foraging Strategy",3
+"Rockfishes","Dusky rockfish","Adult Movement",3
+"Rockfishes","Dusky rockfish","Dispersal Capability",2
+"Rockfishes","Dusky rockfish","Parental Investment",3
+"Rockfishes","Dusky rockfish","Reproductive Plasticity",2
+"Rockfishes","Dusky rockfish","Spawning Duration",2
+"Rockfishes","Dusky rockfish","Life History Strategy",3
+"Rockfishes","Dusky rockfish","Stock Status",3
+"Rockfishes","Dusky rockfish","Genetic Diversity",3
+"Rockfishes","Northern rockfish","Habitat Specificity",3
+"Rockfishes","Northern rockfish","Thermal Tolerance",3
+"Rockfishes","Northern rockfish","Sensitivity to OA",3
+"Rockfishes","Northern rockfish","Foraging Strategy",3
+"Rockfishes","Northern rockfish","Adult Movement",2
+"Rockfishes","Northern rockfish","Dispersal Capability",2
+"Rockfishes","Northern rockfish","Parental Investment",2
+"Rockfishes","Northern rockfish","Reproductive Plasticity",3
+"Rockfishes","Northern rockfish","Spawning Duration",2
+"Rockfishes","Northern rockfish","Life History Strategy",3
+"Rockfishes","Northern rockfish","Stock Status",3
+"Rockfishes","Northern rockfish","Genetic Diversity",3
+"Rockfishes","Sharpchin rockfish","Habitat Specificity",3
+"Rockfishes","Sharpchin rockfish","Thermal Tolerance",3
+"Rockfishes","Sharpchin rockfish","Sensitivity to OA",3
+"Rockfishes","Sharpchin rockfish","Foraging Strategy",3
+"Rockfishes","Sharpchin rockfish","Adult Movement",0
+"Rockfishes","Sharpchin rockfish","Dispersal Capability",1
+"Rockfishes","Sharpchin rockfish","Parental Investment",3
+"Rockfishes","Sharpchin rockfish","Reproductive Plasticity",0
+"Rockfishes","Sharpchin rockfish","Spawning Duration",2
+"Rockfishes","Sharpchin rockfish","Life History Strategy",3
+"Rockfishes","Sharpchin rockfish","Stock Status",2
+"Rockfishes","Sharpchin rockfish","Genetic Diversity",0
+"Rockfishes","Black rockfish","Habitat Specificity",2
+"Rockfishes","Black rockfish","Thermal Tolerance",3
+"Rockfishes","Black rockfish","Sensitivity to OA",3
+"Rockfishes","Black rockfish","Foraging Strategy",3
+"Rockfishes","Black rockfish","Adult Movement",2
+"Rockfishes","Black rockfish","Dispersal Capability",2
+"Rockfishes","Black rockfish","Parental Investment",2
+"Rockfishes","Black rockfish","Reproductive Plasticity",2
+"Rockfishes","Black rockfish","Spawning Duration",2
+"Rockfishes","Black rockfish","Life History Strategy",2
+"Rockfishes","Black rockfish","Stock Status",1
+"Rockfishes","Black rockfish","Genetic Diversity",3
+"Rockfishes","Shortspine thornyhead","Habitat Specificity",3
+"Rockfishes","Shortspine thornyhead","Thermal Tolerance",1
+"Rockfishes","Shortspine thornyhead","Sensitivity to OA",2
+"Rockfishes","Shortspine thornyhead","Foraging Strategy",3
+"Rockfishes","Shortspine thornyhead","Adult Movement",3
+"Rockfishes","Shortspine thornyhead","Dispersal Capability",2
+"Rockfishes","Shortspine thornyhead","Parental Investment",2
+"Rockfishes","Shortspine thornyhead","Reproductive Plasticity",2
+"Rockfishes","Shortspine thornyhead","Spawning Duration",3
+"Rockfishes","Shortspine thornyhead","Life History Strategy",2
+"Rockfishes","Shortspine thornyhead","Stock Status",2
+"Rockfishes","Shortspine thornyhead","Genetic Diversity",2
+"Rockfishes","Pacific ocean perch","Habitat Specificity",3
+"Rockfishes","Pacific ocean perch","Thermal Tolerance",3
+"Rockfishes","Pacific ocean perch","Sensitivity to OA",2
+"Rockfishes","Pacific ocean perch","Foraging Strategy",3
+"Rockfishes","Pacific ocean perch","Adult Movement",2
+"Rockfishes","Pacific ocean perch","Dispersal Capability",1
+"Rockfishes","Pacific ocean perch","Parental Investment",3
+"Rockfishes","Pacific ocean perch","Reproductive Plasticity",1
+"Rockfishes","Pacific ocean perch","Spawning Duration",3
+"Rockfishes","Pacific ocean perch","Life History Strategy",3
+"Rockfishes","Pacific ocean perch","Stock Status",3
+"Rockfishes","Pacific ocean perch","Genetic Diversity",3
+"Rockfishes","Dusky rockfish","Habitat Specificity",3
+"Rockfishes","Dusky rockfish","Thermal Tolerance",3
+"Rockfishes","Dusky rockfish","Sensitivity to OA",2
+"Rockfishes","Dusky rockfish","Foraging Strategy",3
+"Rockfishes","Dusky rockfish","Adult Movement",2
+"Rockfishes","Dusky rockfish","Dispersal Capability",1
+"Rockfishes","Dusky rockfish","Parental Investment",3
+"Rockfishes","Dusky rockfish","Reproductive Plasticity",1
+"Rockfishes","Dusky rockfish","Spawning Duration",3
+"Rockfishes","Dusky rockfish","Life History Strategy",3
+"Rockfishes","Dusky rockfish","Stock Status",3
+"Rockfishes","Dusky rockfish","Genetic Diversity",1
+"Rockfishes","Northern rockfish","Habitat Specificity",3
+"Rockfishes","Northern rockfish","Thermal Tolerance",3
+"Rockfishes","Northern rockfish","Sensitivity to OA",2
+"Rockfishes","Northern rockfish","Foraging Strategy",3
+"Rockfishes","Northern rockfish","Adult Movement",2
+"Rockfishes","Northern rockfish","Dispersal Capability",1
+"Rockfishes","Northern rockfish","Parental Investment",3
+"Rockfishes","Northern rockfish","Reproductive Plasticity",1
+"Rockfishes","Northern rockfish","Spawning Duration",3
+"Rockfishes","Northern rockfish","Life History Strategy",3
+"Rockfishes","Northern rockfish","Stock Status",3
+"Rockfishes","Northern rockfish","Genetic Diversity",2
+"Rockfishes","Sharpchin rockfish","Habitat Specificity",3
+"Rockfishes","Sharpchin rockfish","Thermal Tolerance",3
+"Rockfishes","Sharpchin rockfish","Sensitivity to OA",2
+"Rockfishes","Sharpchin rockfish","Foraging Strategy",3
+"Rockfishes","Sharpchin rockfish","Adult Movement",1
+"Rockfishes","Sharpchin rockfish","Dispersal Capability",1
+"Rockfishes","Sharpchin rockfish","Parental Investment",3
+"Rockfishes","Sharpchin rockfish","Reproductive Plasticity",1
+"Rockfishes","Sharpchin rockfish","Spawning Duration",1
+"Rockfishes","Sharpchin rockfish","Life History Strategy",3
+"Rockfishes","Sharpchin rockfish","Stock Status",2
+"Rockfishes","Sharpchin rockfish","Genetic Diversity",0
+"Rockfishes","Black rockfish","Habitat Specificity",3
+"Rockfishes","Black rockfish","Thermal Tolerance",3
+"Rockfishes","Black rockfish","Sensitivity to OA",3
+"Rockfishes","Black rockfish","Foraging Strategy",3
+"Rockfishes","Black rockfish","Adult Movement",3
+"Rockfishes","Black rockfish","Dispersal Capability",2
+"Rockfishes","Black rockfish","Parental Investment",3
+"Rockfishes","Black rockfish","Reproductive Plasticity",1
+"Rockfishes","Black rockfish","Spawning Duration",2
+"Rockfishes","Black rockfish","Life History Strategy",3
+"Rockfishes","Black rockfish","Stock Status",0
+"Rockfishes","Black rockfish","Genetic Diversity",0
+"Rockfishes","Shortspine thornyhead","Habitat Specificity",3
+"Rockfishes","Shortspine thornyhead","Thermal Tolerance",3
+"Rockfishes","Shortspine thornyhead","Sensitivity to OA",3
+"Rockfishes","Shortspine thornyhead","Foraging Strategy",3
+"Rockfishes","Shortspine thornyhead","Adult Movement",3
+"Rockfishes","Shortspine thornyhead","Dispersal Capability",2
+"Rockfishes","Shortspine thornyhead","Parental Investment",3
+"Rockfishes","Shortspine thornyhead","Reproductive Plasticity",0
+"Rockfishes","Shortspine thornyhead","Spawning Duration",3
+"Rockfishes","Shortspine thornyhead","Life History Strategy",3
+"Rockfishes","Shortspine thornyhead","Stock Status",2
+"Rockfishes","Shortspine thornyhead","Genetic Diversity",3
+"Flatfishes","Alaska plaice","Habitat Specificity",2
+"Flatfishes","Alaska plaice","Thermal Tolerance",2
+"Flatfishes","Alaska plaice","Sensitivity to OA",2
+"Flatfishes","Alaska plaice","Foraging Strategy",2
+"Flatfishes","Alaska plaice","Adult Movement",2
+"Flatfishes","Alaska plaice","Dispersal Capability",0
+"Flatfishes","Alaska plaice","Parental Investment",2
+"Flatfishes","Alaska plaice","Reproductive Plasticity",2
+"Flatfishes","Alaska plaice","Spawning Duration",2
+"Flatfishes","Alaska plaice","Life History Strategy",2
+"Flatfishes","Alaska plaice","Stock Status",1
+"Flatfishes","Alaska plaice","Genetic Diversity",1
+"Flatfishes","Starry flounder","Habitat Specificity",2
+"Flatfishes","Starry flounder","Thermal Tolerance",2
+"Flatfishes","Starry flounder","Sensitivity to OA",2
+"Flatfishes","Starry flounder","Foraging Strategy",2
+"Flatfishes","Starry flounder","Adult Movement",2
+"Flatfishes","Starry flounder","Dispersal Capability",2
+"Flatfishes","Starry flounder","Parental Investment",2
+"Flatfishes","Starry flounder","Reproductive Plasticity",1
+"Flatfishes","Starry flounder","Spawning Duration",2
+"Flatfishes","Starry flounder","Life History Strategy",2
+"Flatfishes","Starry flounder","Stock Status",1
+"Flatfishes","Starry flounder","Genetic Diversity",1
+"Flatfishes","Northern rock sole","Habitat Specificity",3
+"Flatfishes","Northern rock sole","Thermal Tolerance",3
+"Flatfishes","Northern rock sole","Sensitivity to OA",2
+"Flatfishes","Northern rock sole","Foraging Strategy",3
+"Flatfishes","Northern rock sole","Adult Movement",2
+"Flatfishes","Northern rock sole","Dispersal Capability",3
+"Flatfishes","Northern rock sole","Parental Investment",3
+"Flatfishes","Northern rock sole","Reproductive Plasticity",3
+"Flatfishes","Northern rock sole","Spawning Duration",2
+"Flatfishes","Northern rock sole","Life History Strategy",3
+"Flatfishes","Northern rock sole","Stock Status",3
+"Flatfishes","Northern rock sole","Genetic Diversity",1
+"Flatfishes","Southern rock sole","Habitat Specificity",3
+"Flatfishes","Southern rock sole","Thermal Tolerance",3
+"Flatfishes","Southern rock sole","Sensitivity to OA",2
+"Flatfishes","Southern rock sole","Foraging Strategy",3
+"Flatfishes","Southern rock sole","Adult Movement",3
+"Flatfishes","Southern rock sole","Dispersal Capability",2
+"Flatfishes","Southern rock sole","Parental Investment",2
+"Flatfishes","Southern rock sole","Reproductive Plasticity",3
+"Flatfishes","Southern rock sole","Spawning Duration",3
+"Flatfishes","Southern rock sole","Life History Strategy",3
+"Flatfishes","Southern rock sole","Stock Status",3
+"Flatfishes","Southern rock sole","Genetic Diversity",1
+"Flatfishes","Yellowfin sole","Habitat Specificity",2
+"Flatfishes","Yellowfin sole","Thermal Tolerance",2
+"Flatfishes","Yellowfin sole","Sensitivity to OA",2
+"Flatfishes","Yellowfin sole","Foraging Strategy",2
+"Flatfishes","Yellowfin sole","Adult Movement",2
+"Flatfishes","Yellowfin sole","Dispersal Capability",2
+"Flatfishes","Yellowfin sole","Parental Investment",2
+"Flatfishes","Yellowfin sole","Reproductive Plasticity",2
+"Flatfishes","Yellowfin sole","Spawning Duration",2
+"Flatfishes","Yellowfin sole","Life History Strategy",2
+"Flatfishes","Yellowfin sole","Stock Status",1
+"Flatfishes","Yellowfin sole","Genetic Diversity",2
+"Forage fishes","Capelin","Habitat Specificity",3
+"Forage fishes","Capelin","Thermal Tolerance",3
+"Forage fishes","Capelin","Sensitivity to OA",2
+"Forage fishes","Capelin","Foraging Strategy",2
+"Forage fishes","Capelin","Adult Movement",2
+"Forage fishes","Capelin","Dispersal Capability",2
+"Forage fishes","Capelin","Parental Investment",1
+"Forage fishes","Capelin","Reproductive Plasticity",1
+"Forage fishes","Capelin","Spawning Duration",2
+"Forage fishes","Capelin","Life History Strategy",1
+"Forage fishes","Capelin","Stock Status",3
+"Forage fishes","Capelin","Genetic Diversity",0
+"Forage fishes","Eulachon","Habitat Specificity",3
+"Forage fishes","Eulachon","Thermal Tolerance",2
+"Forage fishes","Eulachon","Sensitivity to OA",2
+"Forage fishes","Eulachon","Foraging Strategy",1
+"Forage fishes","Eulachon","Adult Movement",3
+"Forage fishes","Eulachon","Dispersal Capability",1
+"Forage fishes","Eulachon","Parental Investment",1
+"Forage fishes","Eulachon","Reproductive Plasticity",1
+"Forage fishes","Eulachon","Spawning Duration",1
+"Forage fishes","Eulachon","Life History Strategy",1
+"Forage fishes","Eulachon","Stock Status",2
+"Forage fishes","Eulachon","Genetic Diversity",1
+"Forage fishes","Pacific sandfish","Habitat Specificity",1
+"Forage fishes","Pacific sandfish","Thermal Tolerance",1
+"Forage fishes","Pacific sandfish","Sensitivity to OA",1
+"Forage fishes","Pacific sandfish","Foraging Strategy",2
+"Forage fishes","Pacific sandfish","Adult Movement",0
+"Forage fishes","Pacific sandfish","Dispersal Capability",1
+"Forage fishes","Pacific sandfish","Parental Investment",1
+"Forage fishes","Pacific sandfish","Reproductive Plasticity",0
+"Forage fishes","Pacific sandfish","Spawning Duration",0
+"Forage fishes","Pacific sandfish","Life History Strategy",1
+"Forage fishes","Pacific sandfish","Stock Status",0
+"Forage fishes","Pacific sandfish","Genetic Diversity",0
+"Forage fishes","Pacific herring","Habitat Specificity",3
+"Forage fishes","Pacific herring","Thermal Tolerance",3
+"Forage fishes","Pacific herring","Sensitivity to OA",3
+"Forage fishes","Pacific herring","Foraging Strategy",3
+"Forage fishes","Pacific herring","Adult Movement",2
+"Forage fishes","Pacific herring","Dispersal Capability",2
+"Forage fishes","Pacific herring","Parental Investment",3
+"Forage fishes","Pacific herring","Reproductive Plasticity",3
+"Forage fishes","Pacific herring","Spawning Duration",2
+"Forage fishes","Pacific herring","Life History Strategy",3
+"Forage fishes","Pacific herring","Stock Status",3
+"Forage fishes","Pacific herring","Genetic Diversity",3
+"Forage fishes","Pacific sand lance","Habitat Specificity",3
+"Forage fishes","Pacific sand lance","Thermal Tolerance",3
+"Forage fishes","Pacific sand lance","Sensitivity to OA",1
+"Forage fishes","Pacific sand lance","Foraging Strategy",1
+"Forage fishes","Pacific sand lance","Adult Movement",1
+"Forage fishes","Pacific sand lance","Dispersal Capability",1
+"Forage fishes","Pacific sand lance","Parental Investment",2
+"Forage fishes","Pacific sand lance","Reproductive Plasticity",2
+"Forage fishes","Pacific sand lance","Spawning Duration",2
+"Forage fishes","Pacific sand lance","Life History Strategy",2
+"Forage fishes","Pacific sand lance","Stock Status",2
+"Forage fishes","Pacific sand lance","Genetic Diversity",1
+"Molluscs","Geoduck clam","Habitat Specificity",3
+"Molluscs","Geoduck clam","Thermal Tolerance",3
+"Molluscs","Geoduck clam","Sensitivity to OA",2
+"Molluscs","Geoduck clam","Foraging Strategy",2
+"Molluscs","Geoduck clam","Adult Movement",3
+"Molluscs","Geoduck clam","Dispersal Capability",1
+"Molluscs","Geoduck clam","Parental Investment",2
+"Molluscs","Geoduck clam","Reproductive Plasticity",2
+"Molluscs","Geoduck clam","Spawning Duration",2
+"Molluscs","Geoduck clam","Life History Strategy",2
+"Molluscs","Geoduck clam","Stock Status",0
+"Molluscs","Geoduck clam","Genetic Diversity",0
+"Molluscs","Razor clam","Habitat Specificity",2
+"Molluscs","Razor clam","Thermal Tolerance",2
+"Molluscs","Razor clam","Sensitivity to OA",1
+"Molluscs","Razor clam","Foraging Strategy",1
+"Molluscs","Razor clam","Adult Movement",3
+"Molluscs","Razor clam","Dispersal Capability",1
+"Molluscs","Razor clam","Parental Investment",2
+"Molluscs","Razor clam","Reproductive Plasticity",2
+"Molluscs","Razor clam","Spawning Duration",2
+"Molluscs","Razor clam","Life History Strategy",1
+"Molluscs","Razor clam","Stock Status",1
+"Molluscs","Razor clam","Genetic Diversity",1
+"Molluscs","Weathervane scallop","Habitat Specificity",2
+"Molluscs","Weathervane scallop","Thermal Tolerance",0
+"Molluscs","Weathervane scallop","Sensitivity to OA",1
+"Molluscs","Weathervane scallop","Foraging Strategy",1
+"Molluscs","Weathervane scallop","Adult Movement",2
+"Molluscs","Weathervane scallop","Dispersal Capability",2
+"Molluscs","Weathervane scallop","Parental Investment",2
+"Molluscs","Weathervane scallop","Reproductive Plasticity",1
+"Molluscs","Weathervane scallop","Spawning Duration",2
+"Molluscs","Weathervane scallop","Life History Strategy",1
+"Molluscs","Weathervane scallop","Stock Status",0
+"Molluscs","Weathervane scallop","Genetic Diversity",2
+"Molluscs","Littleneck clam","Habitat Specificity",2
+"Molluscs","Littleneck clam","Thermal Tolerance",2
+"Molluscs","Littleneck clam","Sensitivity to OA",2
+"Molluscs","Littleneck clam","Foraging Strategy",1
+"Molluscs","Littleneck clam","Adult Movement",3
+"Molluscs","Littleneck clam","Dispersal Capability",1
+"Molluscs","Littleneck clam","Parental Investment",3
+"Molluscs","Littleneck clam","Reproductive Plasticity",2
+"Molluscs","Littleneck clam","Spawning Duration",2
+"Molluscs","Littleneck clam","Life History Strategy",2
+"Molluscs","Littleneck clam","Stock Status",0
+"Molluscs","Littleneck clam","Genetic Diversity",0
+"Molluscs","Giant Pacific octopus","Habitat Specificity",1
+"Molluscs","Giant Pacific octopus","Thermal Tolerance",0
+"Molluscs","Giant Pacific octopus","Sensitivity to OA",2
+"Molluscs","Giant Pacific octopus","Foraging Strategy",2
+"Molluscs","Giant Pacific octopus","Adult Movement",0
+"Molluscs","Giant Pacific octopus","Dispersal Capability",1
+"Molluscs","Giant Pacific octopus","Parental Investment",1
+"Molluscs","Giant Pacific octopus","Reproductive Plasticity",1
+"Molluscs","Giant Pacific octopus","Spawning Duration",2
+"Molluscs","Giant Pacific octopus","Life History Strategy",0
+"Molluscs","Giant Pacific octopus","Stock Status",0
+"Molluscs","Giant Pacific octopus","Genetic Diversity",2
+"Molluscs","Magistrate armhook squid","Habitat Specificity",2
+"Molluscs","Magistrate armhook squid","Thermal Tolerance",3
+"Molluscs","Magistrate armhook squid","Sensitivity to OA",1
+"Molluscs","Magistrate armhook squid","Foraging Strategy",1
+"Molluscs","Magistrate armhook squid","Adult Movement",2
+"Molluscs","Magistrate armhook squid","Dispersal Capability",2
+"Molluscs","Magistrate armhook squid","Parental Investment",3
+"Molluscs","Magistrate armhook squid","Reproductive Plasticity",1
+"Molluscs","Magistrate armhook squid","Spawning Duration",3
+"Molluscs","Magistrate armhook squid","Life History Strategy",1
+"Molluscs","Magistrate armhook squid","Stock Status",1
+"Molluscs","Magistrate armhook squid","Genetic Diversity",1
+"Molluscs","Geoduck clam","Habitat Specificity",3
+"Molluscs","Geoduck clam","Thermal Tolerance",2
+"Molluscs","Geoduck clam","Sensitivity to OA",3
+"Molluscs","Geoduck clam","Foraging Strategy",3
+"Molluscs","Geoduck clam","Adult Movement",3
+"Molluscs","Geoduck clam","Dispersal Capability",3
+"Molluscs","Geoduck clam","Parental Investment",3
+"Molluscs","Geoduck clam","Reproductive Plasticity",2
+"Molluscs","Geoduck clam","Spawning Duration",3
+"Molluscs","Geoduck clam","Life History Strategy",3
+"Molluscs","Geoduck clam","Stock Status",2
+"Molluscs","Geoduck clam","Genetic Diversity",2
+"Molluscs","Razor clam","Habitat Specificity",3
+"Molluscs","Razor clam","Thermal Tolerance",3
+"Molluscs","Razor clam","Sensitivity to OA",3
+"Molluscs","Razor clam","Foraging Strategy",3
+"Molluscs","Razor clam","Adult Movement",3
+"Molluscs","Razor clam","Dispersal Capability",3
+"Molluscs","Razor clam","Parental Investment",3
+"Molluscs","Razor clam","Reproductive Plasticity",3
+"Molluscs","Razor clam","Spawning Duration",3
+"Molluscs","Razor clam","Life History Strategy",3
+"Molluscs","Razor clam","Stock Status",3
+"Molluscs","Razor clam","Genetic Diversity",3
+"Molluscs","Weathervane scallop","Habitat Specificity",3
+"Molluscs","Weathervane scallop","Thermal Tolerance",3
+"Molluscs","Weathervane scallop","Sensitivity to OA",3
+"Molluscs","Weathervane scallop","Foraging Strategy",2
+"Molluscs","Weathervane scallop","Adult Movement",3
+"Molluscs","Weathervane scallop","Dispersal Capability",3
+"Molluscs","Weathervane scallop","Parental Investment",3
+"Molluscs","Weathervane scallop","Reproductive Plasticity",3
+"Molluscs","Weathervane scallop","Spawning Duration",3
+"Molluscs","Weathervane scallop","Life History Strategy",3
+"Molluscs","Weathervane scallop","Stock Status",3
+"Molluscs","Weathervane scallop","Genetic Diversity",2
+"Molluscs","Littleneck clam","Habitat Specificity",3
+"Molluscs","Littleneck clam","Thermal Tolerance",3
+"Molluscs","Littleneck clam","Sensitivity to OA",2
+"Molluscs","Littleneck clam","Foraging Strategy",3
+"Molluscs","Littleneck clam","Adult Movement",3
+"Molluscs","Littleneck clam","Dispersal Capability",3
+"Molluscs","Littleneck clam","Parental Investment",3
+"Molluscs","Littleneck clam","Reproductive Plasticity",3
+"Molluscs","Littleneck clam","Spawning Duration",3
+"Molluscs","Littleneck clam","Life History Strategy",2
+"Molluscs","Littleneck clam","Stock Status",2
+"Molluscs","Littleneck clam","Genetic Diversity",2
+"Molluscs","Giant Pacific octopus","Habitat Specificity",3
+"Molluscs","Giant Pacific octopus","Thermal Tolerance",2
+"Molluscs","Giant Pacific octopus","Sensitivity to OA",2
+"Molluscs","Giant Pacific octopus","Foraging Strategy",2
+"Molluscs","Giant Pacific octopus","Adult Movement",2
+"Molluscs","Giant Pacific octopus","Dispersal Capability",3
+"Molluscs","Giant Pacific octopus","Parental Investment",2
+"Molluscs","Giant Pacific octopus","Reproductive Plasticity",2
+"Molluscs","Giant Pacific octopus","Spawning Duration",2
+"Molluscs","Giant Pacific octopus","Life History Strategy",2
+"Molluscs","Giant Pacific octopus","Stock Status",2
+"Molluscs","Giant Pacific octopus","Genetic Diversity",2
+"Molluscs","Magistrate armhook squid","Habitat Specificity",3
+"Molluscs","Magistrate armhook squid","Thermal Tolerance",2
+"Molluscs","Magistrate armhook squid","Sensitivity to OA",2
+"Molluscs","Magistrate armhook squid","Foraging Strategy",3
+"Molluscs","Magistrate armhook squid","Adult Movement",3
+"Molluscs","Magistrate armhook squid","Dispersal Capability",2
+"Molluscs","Magistrate armhook squid","Parental Investment",2
+"Molluscs","Magistrate armhook squid","Reproductive Plasticity",2
+"Molluscs","Magistrate armhook squid","Spawning Duration",3
+"Molluscs","Magistrate armhook squid","Life History Strategy",3
+"Molluscs","Magistrate armhook squid","Stock Status",2
+"Molluscs","Magistrate armhook squid","Genetic Diversity",2
+"Forage fishes","Capelin","Habitat Specificity",3
+"Forage fishes","Capelin","Thermal Tolerance",3
+"Forage fishes","Capelin","Sensitivity to OA",2
+"Forage fishes","Capelin","Foraging Strategy",3
+"Forage fishes","Capelin","Adult Movement",2
+"Forage fishes","Capelin","Dispersal Capability",3
+"Forage fishes","Capelin","Parental Investment",3
+"Forage fishes","Capelin","Reproductive Plasticity",1
+"Forage fishes","Capelin","Spawning Duration",3
+"Forage fishes","Capelin","Life History Strategy",3
+"Forage fishes","Capelin","Stock Status",3
+"Forage fishes","Capelin","Genetic Diversity",3
+"Forage fishes","Eulachon","Habitat Specificity",3
+"Forage fishes","Eulachon","Thermal Tolerance",2
+"Forage fishes","Eulachon","Sensitivity to OA",2
+"Forage fishes","Eulachon","Foraging Strategy",2
+"Forage fishes","Eulachon","Adult Movement",2
+"Forage fishes","Eulachon","Dispersal Capability",2
+"Forage fishes","Eulachon","Parental Investment",2
+"Forage fishes","Eulachon","Reproductive Plasticity",3
+"Forage fishes","Eulachon","Spawning Duration",3
+"Forage fishes","Eulachon","Life History Strategy",2
+"Forage fishes","Eulachon","Stock Status",3
+"Forage fishes","Eulachon","Genetic Diversity",3
+"Forage fishes","Pacific sandfish","Habitat Specificity",3
+"Forage fishes","Pacific sandfish","Thermal Tolerance",3
+"Forage fishes","Pacific sandfish","Sensitivity to OA",2
+"Forage fishes","Pacific sandfish","Foraging Strategy",3
+"Forage fishes","Pacific sandfish","Adult Movement",3
+"Forage fishes","Pacific sandfish","Dispersal Capability",3
+"Forage fishes","Pacific sandfish","Parental Investment",3
+"Forage fishes","Pacific sandfish","Reproductive Plasticity",1
+"Forage fishes","Pacific sandfish","Spawning Duration",3
+"Forage fishes","Pacific sandfish","Life History Strategy",2
+"Forage fishes","Pacific sandfish","Stock Status",2
+"Forage fishes","Pacific sandfish","Genetic Diversity",0
+"Forage fishes","Pacific herring","Habitat Specificity",3
+"Forage fishes","Pacific herring","Thermal Tolerance",3
+"Forage fishes","Pacific herring","Sensitivity to OA",2
+"Forage fishes","Pacific herring","Foraging Strategy",3
+"Forage fishes","Pacific herring","Adult Movement",3
+"Forage fishes","Pacific herring","Dispersal Capability",3
+"Forage fishes","Pacific herring","Parental Investment",2
+"Forage fishes","Pacific herring","Reproductive Plasticity",3
+"Forage fishes","Pacific herring","Spawning Duration",3
+"Forage fishes","Pacific herring","Life History Strategy",3
+"Forage fishes","Pacific herring","Stock Status",3
+"Forage fishes","Pacific herring","Genetic Diversity",3
+"Forage fishes","Pacific sand lance","Habitat Specificity",3
+"Forage fishes","Pacific sand lance","Thermal Tolerance",3
+"Forage fishes","Pacific sand lance","Sensitivity to OA",2
+"Forage fishes","Pacific sand lance","Foraging Strategy",3
+"Forage fishes","Pacific sand lance","Adult Movement",3
+"Forage fishes","Pacific sand lance","Dispersal Capability",3
+"Forage fishes","Pacific sand lance","Parental Investment",3
+"Forage fishes","Pacific sand lance","Reproductive Plasticity",3
+"Forage fishes","Pacific sand lance","Spawning Duration",3
+"Forage fishes","Pacific sand lance","Life History Strategy",3
+"Forage fishes","Pacific sand lance","Stock Status",1
+"Forage fishes","Pacific sand lance","Genetic Diversity",2
+"Elasmobranchs","Big skate","Habitat Specificity",3
+"Elasmobranchs","Big skate","Thermal Tolerance",2
+"Elasmobranchs","Big skate","Sensitivity to OA",2
+"Elasmobranchs","Big skate","Foraging Strategy",2
+"Elasmobranchs","Big skate","Adult Movement",3
+"Elasmobranchs","Big skate","Dispersal Capability",3
+"Elasmobranchs","Big skate","Parental Investment",3
+"Elasmobranchs","Big skate","Reproductive Plasticity",2
+"Elasmobranchs","Big skate","Spawning Duration",2
+"Elasmobranchs","Big skate","Life History Strategy",3
+"Elasmobranchs","Big skate","Stock Status",2
+"Elasmobranchs","Big skate","Genetic Diversity",2
+"Elasmobranchs","Longnose skate","Habitat Specificity",3
+"Elasmobranchs","Longnose skate","Thermal Tolerance",2
+"Elasmobranchs","Longnose skate","Sensitivity to OA",3
+"Elasmobranchs","Longnose skate","Foraging Strategy",3
+"Elasmobranchs","Longnose skate","Adult Movement",0
+"Elasmobranchs","Longnose skate","Dispersal Capability",2
+"Elasmobranchs","Longnose skate","Parental Investment",3
+"Elasmobranchs","Longnose skate","Reproductive Plasticity",2
+"Elasmobranchs","Longnose skate","Spawning Duration",2
+"Elasmobranchs","Longnose skate","Life History Strategy",3
+"Elasmobranchs","Longnose skate","Stock Status",2
+"Elasmobranchs","Longnose skate","Genetic Diversity",2
+"Elasmobranchs","Alaska skate","Habitat Specificity",3
+"Elasmobranchs","Alaska skate","Thermal Tolerance",2
+"Elasmobranchs","Alaska skate","Sensitivity to OA",3
+"Elasmobranchs","Alaska skate","Foraging Strategy",3
+"Elasmobranchs","Alaska skate","Adult Movement",2
+"Elasmobranchs","Alaska skate","Dispersal Capability",3
+"Elasmobranchs","Alaska skate","Parental Investment",3
+"Elasmobranchs","Alaska skate","Reproductive Plasticity",3
+"Elasmobranchs","Alaska skate","Spawning Duration",3
+"Elasmobranchs","Alaska skate","Life History Strategy",3
+"Elasmobranchs","Alaska skate","Stock Status",2
+"Elasmobranchs","Alaska skate","Genetic Diversity",3
+"Elasmobranchs","Pacific spiny dogfish","Habitat Specificity",3
+"Elasmobranchs","Pacific spiny dogfish","Thermal Tolerance",2
+"Elasmobranchs","Pacific spiny dogfish","Sensitivity to OA",3
+"Elasmobranchs","Pacific spiny dogfish","Foraging Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Adult Movement",3
+"Elasmobranchs","Pacific spiny dogfish","Dispersal Capability",2
+"Elasmobranchs","Pacific spiny dogfish","Parental Investment",3
+"Elasmobranchs","Pacific spiny dogfish","Reproductive Plasticity",2
+"Elasmobranchs","Pacific spiny dogfish","Spawning Duration",2
+"Elasmobranchs","Pacific spiny dogfish","Life History Strategy",2
+"Elasmobranchs","Pacific spiny dogfish","Stock Status",1
+"Elasmobranchs","Pacific spiny dogfish","Genetic Diversity",2
+"Elasmobranchs","Big skate","Habitat Specificity",3
+"Elasmobranchs","Big skate","Thermal Tolerance",3
+"Elasmobranchs","Big skate","Sensitivity to OA",2
+"Elasmobranchs","Big skate","Foraging Strategy",3
+"Elasmobranchs","Big skate","Adult Movement",3
+"Elasmobranchs","Big skate","Dispersal Capability",2
+"Elasmobranchs","Big skate","Parental Investment",3
+"Elasmobranchs","Big skate","Reproductive Plasticity",1
+"Elasmobranchs","Big skate","Spawning Duration",2
+"Elasmobranchs","Big skate","Life History Strategy",3
+"Elasmobranchs","Big skate","Stock Status",1
+"Elasmobranchs","Big skate","Genetic Diversity",0
+"Elasmobranchs","Longnose skate","Habitat Specificity",3
+"Elasmobranchs","Longnose skate","Thermal Tolerance",3
+"Elasmobranchs","Longnose skate","Sensitivity to OA",2
+"Elasmobranchs","Longnose skate","Foraging Strategy",3
+"Elasmobranchs","Longnose skate","Adult Movement",2
+"Elasmobranchs","Longnose skate","Dispersal Capability",2
+"Elasmobranchs","Longnose skate","Parental Investment",3
+"Elasmobranchs","Longnose skate","Reproductive Plasticity",1
+"Elasmobranchs","Longnose skate","Spawning Duration",2
+"Elasmobranchs","Longnose skate","Life History Strategy",3
+"Elasmobranchs","Longnose skate","Stock Status",1
+"Elasmobranchs","Longnose skate","Genetic Diversity",0
+"Elasmobranchs","Alaska skate","Habitat Specificity",3
+"Elasmobranchs","Alaska skate","Thermal Tolerance",3
+"Elasmobranchs","Alaska skate","Sensitivity to OA",2
+"Elasmobranchs","Alaska skate","Foraging Strategy",3
+"Elasmobranchs","Alaska skate","Adult Movement",3
+"Elasmobranchs","Alaska skate","Dispersal Capability",3
+"Elasmobranchs","Alaska skate","Parental Investment",3
+"Elasmobranchs","Alaska skate","Reproductive Plasticity",1
+"Elasmobranchs","Alaska skate","Spawning Duration",3
+"Elasmobranchs","Alaska skate","Life History Strategy",3
+"Elasmobranchs","Alaska skate","Stock Status",3
+"Elasmobranchs","Alaska skate","Genetic Diversity",3
+"Elasmobranchs","Pacific spiny dogfish","Habitat Specificity",3
+"Elasmobranchs","Pacific spiny dogfish","Thermal Tolerance",2
+"Elasmobranchs","Pacific spiny dogfish","Sensitivity to OA",2
+"Elasmobranchs","Pacific spiny dogfish","Foraging Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Adult Movement",3
+"Elasmobranchs","Pacific spiny dogfish","Dispersal Capability",1
+"Elasmobranchs","Pacific spiny dogfish","Parental Investment",3
+"Elasmobranchs","Pacific spiny dogfish","Reproductive Plasticity",1
+"Elasmobranchs","Pacific spiny dogfish","Spawning Duration",3
+"Elasmobranchs","Pacific spiny dogfish","Life History Strategy",3
+"Elasmobranchs","Pacific spiny dogfish","Stock Status",2
+"Elasmobranchs","Pacific spiny dogfish","Genetic Diversity",2
+"Crustaceans","Dungeness crab","Habitat Specificity",3
+"Crustaceans","Dungeness crab","Thermal Tolerance",3
+"Crustaceans","Dungeness crab","Sensitivity to OA",2
+"Crustaceans","Dungeness crab","Foraging Strategy",2
+"Crustaceans","Dungeness crab","Adult Movement",3
+"Crustaceans","Dungeness crab","Dispersal Capability",3
+"Crustaceans","Dungeness crab","Parental Investment",2
+"Crustaceans","Dungeness crab","Reproductive Plasticity",2
+"Crustaceans","Dungeness crab","Spawning Duration",3
+"Crustaceans","Dungeness crab","Life History Strategy",3
+"Crustaceans","Dungeness crab","Stock Status",2
+"Crustaceans","Dungeness crab","Genetic Diversity",1
+"Crustaceans","Red king crab","Habitat Specificity",3
+"Crustaceans","Red king crab","Thermal Tolerance",3
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",3
+"Crustaceans","Red king crab","Adult Movement",3
+"Crustaceans","Red king crab","Dispersal Capability",3
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",3
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",3
+"Crustaceans","Red king crab","Genetic Diversity",3
+"Crustaceans","Tanner crab","Habitat Specificity",3
+"Crustaceans","Tanner crab","Thermal Tolerance",2
+"Crustaceans","Tanner crab","Sensitivity to OA",2
+"Crustaceans","Tanner crab","Foraging Strategy",3
+"Crustaceans","Tanner crab","Adult Movement",3
+"Crustaceans","Tanner crab","Dispersal Capability",3
+"Crustaceans","Tanner crab","Parental Investment",2
+"Crustaceans","Tanner crab","Reproductive Plasticity",2
+"Crustaceans","Tanner crab","Spawning Duration",3
+"Crustaceans","Tanner crab","Life History Strategy",2
+"Crustaceans","Tanner crab","Stock Status",3
+"Crustaceans","Tanner crab","Genetic Diversity",3
+"Crustaceans","Golden king crab","Habitat Specificity",2
+"Crustaceans","Golden king crab","Thermal Tolerance",2
+"Crustaceans","Golden king crab","Sensitivity to OA",2
+"Crustaceans","Golden king crab","Foraging Strategy",2
+"Crustaceans","Golden king crab","Adult Movement",2
+"Crustaceans","Golden king crab","Dispersal Capability",3
+"Crustaceans","Golden king crab","Parental Investment",2
+"Crustaceans","Golden king crab","Reproductive Plasticity",2
+"Crustaceans","Golden king crab","Spawning Duration",3
+"Crustaceans","Golden king crab","Life History Strategy",2
+"Crustaceans","Golden king crab","Stock Status",3
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Crustaceans","Spot shrimp","Habitat Specificity",3
+"Crustaceans","Spot shrimp","Thermal Tolerance",3
+"Crustaceans","Spot shrimp","Sensitivity to OA",2
+"Crustaceans","Spot shrimp","Foraging Strategy",3
+"Crustaceans","Spot shrimp","Adult Movement",3
+"Crustaceans","Spot shrimp","Dispersal Capability",3
+"Crustaceans","Spot shrimp","Parental Investment",3
+"Crustaceans","Spot shrimp","Reproductive Plasticity",2
+"Crustaceans","Spot shrimp","Spawning Duration",3
+"Crustaceans","Spot shrimp","Life History Strategy",3
+"Crustaceans","Spot shrimp","Stock Status",3
+"Crustaceans","Spot shrimp","Genetic Diversity",1
+"Crustaceans","Sidestriped shrimp","Habitat Specificity",3
+"Crustaceans","Sidestriped shrimp","Thermal Tolerance",2
+"Crustaceans","Sidestriped shrimp","Sensitivity to OA",3
+"Crustaceans","Sidestriped shrimp","Foraging Strategy",3
+"Crustaceans","Sidestriped shrimp","Adult Movement",2
+"Crustaceans","Sidestriped shrimp","Dispersal Capability",2
+"Crustaceans","Sidestriped shrimp","Parental Investment",2
+"Crustaceans","Sidestriped shrimp","Reproductive Plasticity",2
+"Crustaceans","Sidestriped shrimp","Spawning Duration",2
+"Crustaceans","Sidestriped shrimp","Life History Strategy",2
+"Crustaceans","Sidestriped shrimp","Stock Status",3
+"Crustaceans","Sidestriped shrimp","Genetic Diversity",1
+"Crustaceans","Dungeness crab","Habitat Specificity",3
+"Crustaceans","Dungeness crab","Thermal Tolerance",3
+"Crustaceans","Dungeness crab","Sensitivity to OA",3
+"Crustaceans","Dungeness crab","Foraging Strategy",3
+"Crustaceans","Dungeness crab","Adult Movement",3
+"Crustaceans","Dungeness crab","Dispersal Capability",3
+"Crustaceans","Dungeness crab","Parental Investment",3
+"Crustaceans","Dungeness crab","Reproductive Plasticity",3
+"Crustaceans","Dungeness crab","Spawning Duration",3
+"Crustaceans","Dungeness crab","Life History Strategy",3
+"Crustaceans","Dungeness crab","Stock Status",3
+"Crustaceans","Dungeness crab","Genetic Diversity",1
+"Crustaceans","Red king crab","Habitat Specificity",3
+"Crustaceans","Red king crab","Thermal Tolerance",2
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",3
+"Crustaceans","Red king crab","Adult Movement",3
+"Crustaceans","Red king crab","Dispersal Capability",2
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",3
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",3
+"Crustaceans","Red king crab","Genetic Diversity",3
+"Crustaceans","Tanner crab","Habitat Specificity",3
+"Crustaceans","Tanner crab","Thermal Tolerance",1
+"Crustaceans","Tanner crab","Sensitivity to OA",3
+"Crustaceans","Tanner crab","Foraging Strategy",3
+"Crustaceans","Tanner crab","Adult Movement",3
+"Crustaceans","Tanner crab","Dispersal Capability",3
+"Crustaceans","Tanner crab","Parental Investment",3
+"Crustaceans","Tanner crab","Reproductive Plasticity",2
+"Crustaceans","Tanner crab","Spawning Duration",3
+"Crustaceans","Tanner crab","Life History Strategy",2
+"Crustaceans","Tanner crab","Stock Status",3
+"Crustaceans","Tanner crab","Genetic Diversity",3
+"Crustaceans","Golden king crab","Habitat Specificity",2
+"Crustaceans","Golden king crab","Thermal Tolerance",3
+"Crustaceans","Golden king crab","Sensitivity to OA",3
+"Crustaceans","Golden king crab","Foraging Strategy",3
+"Crustaceans","Golden king crab","Adult Movement",2
+"Crustaceans","Golden king crab","Dispersal Capability",3
+"Crustaceans","Golden king crab","Parental Investment",3
+"Crustaceans","Golden king crab","Reproductive Plasticity",1
+"Crustaceans","Golden king crab","Spawning Duration",2
+"Crustaceans","Golden king crab","Life History Strategy",3
+"Crustaceans","Golden king crab","Stock Status",3
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Crustaceans","Spot shrimp","Habitat Specificity",3
+"Crustaceans","Spot shrimp","Thermal Tolerance",3
+"Crustaceans","Spot shrimp","Sensitivity to OA",3
+"Crustaceans","Spot shrimp","Foraging Strategy",3
+"Crustaceans","Spot shrimp","Adult Movement",3
+"Crustaceans","Spot shrimp","Dispersal Capability",3
+"Crustaceans","Spot shrimp","Parental Investment",3
+"Crustaceans","Spot shrimp","Reproductive Plasticity",3
+"Crustaceans","Spot shrimp","Spawning Duration",3
+"Crustaceans","Spot shrimp","Life History Strategy",3
+"Crustaceans","Spot shrimp","Stock Status",3
+"Crustaceans","Spot shrimp","Genetic Diversity",0
+"Crustaceans","Sidestriped shrimp","Habitat Specificity",3
+"Crustaceans","Sidestriped shrimp","Thermal Tolerance",3
+"Crustaceans","Sidestriped shrimp","Sensitivity to OA",3
+"Crustaceans","Sidestriped shrimp","Foraging Strategy",3
+"Crustaceans","Sidestriped shrimp","Adult Movement",2
+"Crustaceans","Sidestriped shrimp","Dispersal Capability",2
+"Crustaceans","Sidestriped shrimp","Parental Investment",2
+"Crustaceans","Sidestriped shrimp","Reproductive Plasticity",2
+"Crustaceans","Sidestriped shrimp","Spawning Duration",2
+"Crustaceans","Sidestriped shrimp","Life History Strategy",3
+"Crustaceans","Sidestriped shrimp","Stock Status",3
+"Crustaceans","Sidestriped shrimp","Genetic Diversity",0
+"Crustaceans","Dungeness crab","Habitat Specificity",3
+"Crustaceans","Dungeness crab","Thermal Tolerance",3
+"Crustaceans","Dungeness crab","Sensitivity to OA",2
+"Crustaceans","Dungeness crab","Foraging Strategy",2
+"Crustaceans","Dungeness crab","Adult Movement",3
+"Crustaceans","Dungeness crab","Dispersal Capability",3
+"Crustaceans","Dungeness crab","Parental Investment",2
+"Crustaceans","Dungeness crab","Reproductive Plasticity",3
+"Crustaceans","Dungeness crab","Spawning Duration",3
+"Crustaceans","Dungeness crab","Life History Strategy",2
+"Crustaceans","Dungeness crab","Stock Status",3
+"Crustaceans","Dungeness crab","Genetic Diversity",0
+"Crustaceans","Red king crab","Habitat Specificity",3
+"Crustaceans","Red king crab","Thermal Tolerance",3
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",3
+"Crustaceans","Red king crab","Adult Movement",3
+"Crustaceans","Red king crab","Dispersal Capability",3
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",2
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",3
+"Crustaceans","Red king crab","Genetic Diversity",3
+"Crustaceans","Tanner crab","Habitat Specificity",3
+"Crustaceans","Tanner crab","Thermal Tolerance",2
+"Crustaceans","Tanner crab","Sensitivity to OA",3
+"Crustaceans","Tanner crab","Foraging Strategy",3
+"Crustaceans","Tanner crab","Adult Movement",3
+"Crustaceans","Tanner crab","Dispersal Capability",3
+"Crustaceans","Tanner crab","Parental Investment",3
+"Crustaceans","Tanner crab","Reproductive Plasticity",3
+"Crustaceans","Tanner crab","Spawning Duration",3
+"Crustaceans","Tanner crab","Life History Strategy",3
+"Crustaceans","Tanner crab","Stock Status",3
+"Crustaceans","Tanner crab","Genetic Diversity",3
+"Crustaceans","Golden king crab","Habitat Specificity",3
+"Crustaceans","Golden king crab","Thermal Tolerance",3
+"Crustaceans","Golden king crab","Sensitivity to OA",3
+"Crustaceans","Golden king crab","Foraging Strategy",2
+"Crustaceans","Golden king crab","Adult Movement",3
+"Crustaceans","Golden king crab","Dispersal Capability",2
+"Crustaceans","Golden king crab","Parental Investment",3
+"Crustaceans","Golden king crab","Reproductive Plasticity",1
+"Crustaceans","Golden king crab","Spawning Duration",3
+"Crustaceans","Golden king crab","Life History Strategy",2
+"Crustaceans","Golden king crab","Stock Status",3
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Crustaceans","Spot shrimp","Habitat Specificity",3
+"Crustaceans","Spot shrimp","Thermal Tolerance",3
+"Crustaceans","Spot shrimp","Sensitivity to OA",2
+"Crustaceans","Spot shrimp","Foraging Strategy",3
+"Crustaceans","Spot shrimp","Adult Movement",3
+"Crustaceans","Spot shrimp","Dispersal Capability",3
+"Crustaceans","Spot shrimp","Parental Investment",3
+"Crustaceans","Spot shrimp","Reproductive Plasticity",2
+"Crustaceans","Spot shrimp","Spawning Duration",3
+"Crustaceans","Spot shrimp","Life History Strategy",3
+"Crustaceans","Spot shrimp","Stock Status",3
+"Crustaceans","Spot shrimp","Genetic Diversity",0
+"Crustaceans","Sidestriped shrimp","Habitat Specificity",3
+"Crustaceans","Sidestriped shrimp","Thermal Tolerance",2
+"Crustaceans","Sidestriped shrimp","Sensitivity to OA",1
+"Crustaceans","Sidestriped shrimp","Foraging Strategy",3
+"Crustaceans","Sidestriped shrimp","Adult Movement",1
+"Crustaceans","Sidestriped shrimp","Dispersal Capability",3
+"Crustaceans","Sidestriped shrimp","Parental Investment",3
+"Crustaceans","Sidestriped shrimp","Reproductive Plasticity",2
+"Crustaceans","Sidestriped shrimp","Spawning Duration",2
+"Crustaceans","Sidestriped shrimp","Life History Strategy",2
+"Crustaceans","Sidestriped shrimp","Stock Status",3
+"Crustaceans","Sidestriped shrimp","Genetic Diversity",0
+"Crustaceans","Dungeness crab","Habitat Specificity",3
+"Crustaceans","Dungeness crab","Thermal Tolerance",3
+"Crustaceans","Dungeness crab","Sensitivity to OA",3
+"Crustaceans","Dungeness crab","Foraging Strategy",3
+"Crustaceans","Dungeness crab","Adult Movement",2
+"Crustaceans","Dungeness crab","Dispersal Capability",3
+"Crustaceans","Dungeness crab","Parental Investment",3
+"Crustaceans","Dungeness crab","Reproductive Plasticity",3
+"Crustaceans","Dungeness crab","Spawning Duration",2
+"Crustaceans","Dungeness crab","Life History Strategy",3
+"Crustaceans","Dungeness crab","Stock Status",1
+"Crustaceans","Dungeness crab","Genetic Diversity",0
+"Crustaceans","Red king crab","Habitat Specificity",3
+"Crustaceans","Red king crab","Thermal Tolerance",3
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",3
+"Crustaceans","Red king crab","Adult Movement",2
+"Crustaceans","Red king crab","Dispersal Capability",3
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",2
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",3
+"Crustaceans","Red king crab","Genetic Diversity",3
+"Crustaceans","Tanner crab","Habitat Specificity",3
+"Crustaceans","Tanner crab","Thermal Tolerance",3
+"Crustaceans","Tanner crab","Sensitivity to OA",3
+"Crustaceans","Tanner crab","Foraging Strategy",3
+"Crustaceans","Tanner crab","Adult Movement",3
+"Crustaceans","Tanner crab","Dispersal Capability",3
+"Crustaceans","Tanner crab","Parental Investment",3
+"Crustaceans","Tanner crab","Reproductive Plasticity",3
+"Crustaceans","Tanner crab","Spawning Duration",3
+"Crustaceans","Tanner crab","Life History Strategy",3
+"Crustaceans","Tanner crab","Stock Status",3
+"Crustaceans","Tanner crab","Genetic Diversity",3
+"Crustaceans","Golden king crab","Habitat Specificity",1
+"Crustaceans","Golden king crab","Thermal Tolerance",3
+"Crustaceans","Golden king crab","Sensitivity to OA",0
+"Crustaceans","Golden king crab","Foraging Strategy",1
+"Crustaceans","Golden king crab","Adult Movement",1
+"Crustaceans","Golden king crab","Dispersal Capability",0
+"Crustaceans","Golden king crab","Parental Investment",3
+"Crustaceans","Golden king crab","Reproductive Plasticity",3
+"Crustaceans","Golden king crab","Spawning Duration",3
+"Crustaceans","Golden king crab","Life History Strategy",3
+"Crustaceans","Golden king crab","Stock Status",1
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Crustaceans","Spot shrimp","Habitat Specificity",3
+"Crustaceans","Spot shrimp","Thermal Tolerance",3
+"Crustaceans","Spot shrimp","Sensitivity to OA",3
+"Crustaceans","Spot shrimp","Foraging Strategy",3
+"Crustaceans","Spot shrimp","Adult Movement",3
+"Crustaceans","Spot shrimp","Dispersal Capability",3
+"Crustaceans","Spot shrimp","Parental Investment",3
+"Crustaceans","Spot shrimp","Reproductive Plasticity",2
+"Crustaceans","Spot shrimp","Spawning Duration",3
+"Crustaceans","Spot shrimp","Life History Strategy",3
+"Crustaceans","Spot shrimp","Stock Status",1
+"Crustaceans","Spot shrimp","Genetic Diversity",0
+"Crustaceans","Sidestriped shrimp","Habitat Specificity",3
+"Crustaceans","Sidestriped shrimp","Thermal Tolerance",3
+"Crustaceans","Sidestriped shrimp","Sensitivity to OA",2
+"Crustaceans","Sidestriped shrimp","Foraging Strategy",2
+"Crustaceans","Sidestriped shrimp","Adult Movement",2
+"Crustaceans","Sidestriped shrimp","Dispersal Capability",2
+"Crustaceans","Sidestriped shrimp","Parental Investment",2
+"Crustaceans","Sidestriped shrimp","Reproductive Plasticity",2
+"Crustaceans","Sidestriped shrimp","Spawning Duration",2
+"Crustaceans","Sidestriped shrimp","Life History Strategy",3
+"Crustaceans","Sidestriped shrimp","Stock Status",3
+"Crustaceans","Sidestriped shrimp","Genetic Diversity",0
+"Crustaceans","Dungeness crab","Habitat Specificity",2
+"Crustaceans","Dungeness crab","Thermal Tolerance",2
+"Crustaceans","Dungeness crab","Sensitivity to OA",2
+"Crustaceans","Dungeness crab","Foraging Strategy",2
+"Crustaceans","Dungeness crab","Adult Movement",2
+"Crustaceans","Dungeness crab","Dispersal Capability",2
+"Crustaceans","Dungeness crab","Parental Investment",2
+"Crustaceans","Dungeness crab","Reproductive Plasticity",2
+"Crustaceans","Dungeness crab","Spawning Duration",2
+"Crustaceans","Dungeness crab","Life History Strategy",0
+"Crustaceans","Dungeness crab","Stock Status",2
+"Crustaceans","Dungeness crab","Genetic Diversity",0
+"Crustaceans","Red king crab","Habitat Specificity",1
+"Crustaceans","Red king crab","Thermal Tolerance",3
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",1
+"Crustaceans","Red king crab","Adult Movement",1
+"Crustaceans","Red king crab","Dispersal Capability",3
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",3
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",3
+"Crustaceans","Red king crab","Genetic Diversity",0
+"Crustaceans","Tanner crab","Habitat Specificity",2
+"Crustaceans","Tanner crab","Thermal Tolerance",2
+"Crustaceans","Tanner crab","Sensitivity to OA",2
+"Crustaceans","Tanner crab","Foraging Strategy",2
+"Crustaceans","Tanner crab","Adult Movement",2
+"Crustaceans","Tanner crab","Dispersal Capability",2
+"Crustaceans","Tanner crab","Parental Investment",2
+"Crustaceans","Tanner crab","Reproductive Plasticity",2
+"Crustaceans","Tanner crab","Spawning Duration",2
+"Crustaceans","Tanner crab","Life History Strategy",0
+"Crustaceans","Tanner crab","Stock Status",2
+"Crustaceans","Tanner crab","Genetic Diversity",0
+"Crustaceans","Golden king crab","Habitat Specificity",2
+"Crustaceans","Golden king crab","Thermal Tolerance",2
+"Crustaceans","Golden king crab","Sensitivity to OA",3
+"Crustaceans","Golden king crab","Foraging Strategy",0
+"Crustaceans","Golden king crab","Adult Movement",0
+"Crustaceans","Golden king crab","Dispersal Capability",0
+"Crustaceans","Golden king crab","Parental Investment",0
+"Crustaceans","Golden king crab","Reproductive Plasticity",3
+"Crustaceans","Golden king crab","Spawning Duration",3
+"Crustaceans","Golden king crab","Life History Strategy",3
+"Crustaceans","Golden king crab","Stock Status",0
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Salmonids","Pink salmon","Habitat Specificity",3
+"Salmonids","Pink salmon","Thermal Tolerance",2
+"Salmonids","Pink salmon","Sensitivity to OA",2
+"Salmonids","Pink salmon","Foraging Strategy",3
+"Salmonids","Pink salmon","Adult Movement",3
+"Salmonids","Pink salmon","Dispersal Capability",3
+"Salmonids","Pink salmon","Parental Investment",3
+"Salmonids","Pink salmon","Reproductive Plasticity",3
+"Salmonids","Pink salmon","Spawning Duration",2
+"Salmonids","Pink salmon","Life History Strategy",2
+"Salmonids","Pink salmon","Stock Status",2
+"Salmonids","Pink salmon","Genetic Diversity",3
+"Salmonids","Sockeye salmon","Habitat Specificity",3
+"Salmonids","Sockeye salmon","Thermal Tolerance",3
+"Salmonids","Sockeye salmon","Sensitivity to OA",2
+"Salmonids","Sockeye salmon","Foraging Strategy",2
+"Salmonids","Sockeye salmon","Adult Movement",3
+"Salmonids","Sockeye salmon","Dispersal Capability",3
+"Salmonids","Sockeye salmon","Parental Investment",3
+"Salmonids","Sockeye salmon","Reproductive Plasticity",3
+"Salmonids","Sockeye salmon","Spawning Duration",2
+"Salmonids","Sockeye salmon","Life History Strategy",2
+"Salmonids","Sockeye salmon","Stock Status",2
+"Salmonids","Sockeye salmon","Genetic Diversity",2
+"Salmonids","Chum salmon","Habitat Specificity",3
+"Salmonids","Chum salmon","Thermal Tolerance",2
+"Salmonids","Chum salmon","Sensitivity to OA",3
+"Salmonids","Chum salmon","Foraging Strategy",3
+"Salmonids","Chum salmon","Adult Movement",2
+"Salmonids","Chum salmon","Dispersal Capability",3
+"Salmonids","Chum salmon","Parental Investment",3
+"Salmonids","Chum salmon","Reproductive Plasticity",3
+"Salmonids","Chum salmon","Spawning Duration",2
+"Salmonids","Chum salmon","Life History Strategy",2
+"Salmonids","Chum salmon","Stock Status",2
+"Salmonids","Chum salmon","Genetic Diversity",2
+"Salmonids","Coho salmon","Habitat Specificity",3
+"Salmonids","Coho salmon","Thermal Tolerance",3
+"Salmonids","Coho salmon","Sensitivity to OA",3
+"Salmonids","Coho salmon","Foraging Strategy",3
+"Salmonids","Coho salmon","Adult Movement",2
+"Salmonids","Coho salmon","Dispersal Capability",3
+"Salmonids","Coho salmon","Parental Investment",2
+"Salmonids","Coho salmon","Reproductive Plasticity",3
+"Salmonids","Coho salmon","Spawning Duration",2
+"Salmonids","Coho salmon","Life History Strategy",2
+"Salmonids","Coho salmon","Stock Status",2
+"Salmonids","Coho salmon","Genetic Diversity",3
+"Salmonids","Chinook salmon","Habitat Specificity",3
+"Salmonids","Chinook salmon","Thermal Tolerance",3
+"Salmonids","Chinook salmon","Sensitivity to OA",3
+"Salmonids","Chinook salmon","Foraging Strategy",3
+"Salmonids","Chinook salmon","Adult Movement",3
+"Salmonids","Chinook salmon","Dispersal Capability",2
+"Salmonids","Chinook salmon","Parental Investment",3
+"Salmonids","Chinook salmon","Reproductive Plasticity",3
+"Salmonids","Chinook salmon","Spawning Duration",3
+"Salmonids","Chinook salmon","Life History Strategy",2
+"Salmonids","Chinook salmon","Stock Status",2
+"Salmonids","Chinook salmon","Genetic Diversity",3
+"Salmonids","Steelhead trout","Habitat Specificity",2
+"Salmonids","Steelhead trout","Thermal Tolerance",2
+"Salmonids","Steelhead trout","Sensitivity to OA",3
+"Salmonids","Steelhead trout","Foraging Strategy",3
+"Salmonids","Steelhead trout","Adult Movement",3
+"Salmonids","Steelhead trout","Dispersal Capability",3
+"Salmonids","Steelhead trout","Parental Investment",3
+"Salmonids","Steelhead trout","Reproductive Plasticity",3
+"Salmonids","Steelhead trout","Spawning Duration",2
+"Salmonids","Steelhead trout","Life History Strategy",2
+"Salmonids","Steelhead trout","Stock Status",2
+"Salmonids","Steelhead trout","Genetic Diversity",0
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",3
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",3
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",3
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",3
+"Flatfishes","Arrowtooth flounder","Adult Movement",3
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",3
+"Flatfishes","Arrowtooth flounder","Parental Investment",3
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",3
+"Flatfishes","Arrowtooth flounder","Spawning Duration",3
+"Flatfishes","Arrowtooth flounder","Life History Strategy",3
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",3
+"Flatfishes","Petrale sole","Habitat Specificity",3
+"Flatfishes","Petrale sole","Thermal Tolerance",3
+"Flatfishes","Petrale sole","Sensitivity to OA",3
+"Flatfishes","Petrale sole","Foraging Strategy",2
+"Flatfishes","Petrale sole","Adult Movement",2
+"Flatfishes","Petrale sole","Dispersal Capability",2
+"Flatfishes","Petrale sole","Parental Investment",2
+"Flatfishes","Petrale sole","Reproductive Plasticity",2
+"Flatfishes","Petrale sole","Spawning Duration",2
+"Flatfishes","Petrale sole","Life History Strategy",2
+"Flatfishes","Petrale sole","Stock Status",0
+"Flatfishes","Petrale sole","Genetic Diversity",2
+"Flatfishes","Dover sole","Habitat Specificity",3
+"Flatfishes","Dover sole","Thermal Tolerance",3
+"Flatfishes","Dover sole","Sensitivity to OA",3
+"Flatfishes","Dover sole","Foraging Strategy",3
+"Flatfishes","Dover sole","Adult Movement",3
+"Flatfishes","Dover sole","Dispersal Capability",3
+"Flatfishes","Dover sole","Parental Investment",3
+"Flatfishes","Dover sole","Reproductive Plasticity",3
+"Flatfishes","Dover sole","Spawning Duration",3
+"Flatfishes","Dover sole","Life History Strategy",3
+"Flatfishes","Dover sole","Stock Status",3
+"Flatfishes","Dover sole","Genetic Diversity",3
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",3
+"Flatfishes","Flathead sole","Sensitivity to OA",3
+"Flatfishes","Flathead sole","Foraging Strategy",3
+"Flatfishes","Flathead sole","Adult Movement",3
+"Flatfishes","Flathead sole","Dispersal Capability",3
+"Flatfishes","Flathead sole","Parental Investment",3
+"Flatfishes","Flathead sole","Reproductive Plasticity",2
+"Flatfishes","Flathead sole","Spawning Duration",3
+"Flatfishes","Flathead sole","Life History Strategy",3
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",0
+"Flatfishes","Rex sole","Habitat Specificity",3
+"Flatfishes","Rex sole","Thermal Tolerance",3
+"Flatfishes","Rex sole","Sensitivity to OA",3
+"Flatfishes","Rex sole","Foraging Strategy",3
+"Flatfishes","Rex sole","Adult Movement",3
+"Flatfishes","Rex sole","Dispersal Capability",3
+"Flatfishes","Rex sole","Parental Investment",3
+"Flatfishes","Rex sole","Reproductive Plasticity",3
+"Flatfishes","Rex sole","Spawning Duration",3
+"Flatfishes","Rex sole","Life History Strategy",3
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",0
+"Flatfishes","Pacific halibut","Habitat Specificity",3
+"Flatfishes","Pacific halibut","Thermal Tolerance",3
+"Flatfishes","Pacific halibut","Sensitivity to OA",3
+"Flatfishes","Pacific halibut","Foraging Strategy",3
+"Flatfishes","Pacific halibut","Adult Movement",3
+"Flatfishes","Pacific halibut","Dispersal Capability",3
+"Flatfishes","Pacific halibut","Parental Investment",3
+"Flatfishes","Pacific halibut","Reproductive Plasticity",3
+"Flatfishes","Pacific halibut","Spawning Duration",3
+"Flatfishes","Pacific halibut","Life History Strategy",3
+"Flatfishes","Pacific halibut","Stock Status",3
+"Flatfishes","Pacific halibut","Genetic Diversity",3
+"Salmonids","Pink salmon","Habitat Specificity",3
+"Salmonids","Pink salmon","Thermal Tolerance",2
+"Salmonids","Pink salmon","Sensitivity to OA",2
+"Salmonids","Pink salmon","Foraging Strategy",3
+"Salmonids","Pink salmon","Adult Movement",3
+"Salmonids","Pink salmon","Dispersal Capability",3
+"Salmonids","Pink salmon","Parental Investment",3
+"Salmonids","Pink salmon","Reproductive Plasticity",3
+"Salmonids","Pink salmon","Spawning Duration",3
+"Salmonids","Pink salmon","Life History Strategy",2
+"Salmonids","Pink salmon","Stock Status",2
+"Salmonids","Pink salmon","Genetic Diversity",3
+"Salmonids","Sockeye salmon","Habitat Specificity",3
+"Salmonids","Sockeye salmon","Thermal Tolerance",2
+"Salmonids","Sockeye salmon","Sensitivity to OA",2
+"Salmonids","Sockeye salmon","Foraging Strategy",3
+"Salmonids","Sockeye salmon","Adult Movement",3
+"Salmonids","Sockeye salmon","Dispersal Capability",3
+"Salmonids","Sockeye salmon","Parental Investment",3
+"Salmonids","Sockeye salmon","Reproductive Plasticity",3
+"Salmonids","Sockeye salmon","Spawning Duration",3
+"Salmonids","Sockeye salmon","Life History Strategy",2
+"Salmonids","Sockeye salmon","Stock Status",2
+"Salmonids","Sockeye salmon","Genetic Diversity",3
+"Salmonids","Chum salmon","Habitat Specificity",3
+"Salmonids","Chum salmon","Thermal Tolerance",3
+"Salmonids","Chum salmon","Sensitivity to OA",2
+"Salmonids","Chum salmon","Foraging Strategy",3
+"Salmonids","Chum salmon","Adult Movement",3
+"Salmonids","Chum salmon","Dispersal Capability",3
+"Salmonids","Chum salmon","Parental Investment",3
+"Salmonids","Chum salmon","Reproductive Plasticity",3
+"Salmonids","Chum salmon","Spawning Duration",3
+"Salmonids","Chum salmon","Life History Strategy",2
+"Salmonids","Chum salmon","Stock Status",2
+"Salmonids","Chum salmon","Genetic Diversity",3
+"Salmonids","Coho salmon","Habitat Specificity",3
+"Salmonids","Coho salmon","Thermal Tolerance",3
+"Salmonids","Coho salmon","Sensitivity to OA",3
+"Salmonids","Coho salmon","Foraging Strategy",3
+"Salmonids","Coho salmon","Adult Movement",3
+"Salmonids","Coho salmon","Dispersal Capability",3
+"Salmonids","Coho salmon","Parental Investment",3
+"Salmonids","Coho salmon","Reproductive Plasticity",3
+"Salmonids","Coho salmon","Spawning Duration",3
+"Salmonids","Coho salmon","Life History Strategy",2
+"Salmonids","Coho salmon","Stock Status",2
+"Salmonids","Coho salmon","Genetic Diversity",3
+"Salmonids","Chinook salmon","Habitat Specificity",3
+"Salmonids","Chinook salmon","Thermal Tolerance",3
+"Salmonids","Chinook salmon","Sensitivity to OA",3
+"Salmonids","Chinook salmon","Foraging Strategy",3
+"Salmonids","Chinook salmon","Adult Movement",3
+"Salmonids","Chinook salmon","Dispersal Capability",3
+"Salmonids","Chinook salmon","Parental Investment",3
+"Salmonids","Chinook salmon","Reproductive Plasticity",3
+"Salmonids","Chinook salmon","Spawning Duration",3
+"Salmonids","Chinook salmon","Life History Strategy",2
+"Salmonids","Chinook salmon","Stock Status",2
+"Salmonids","Chinook salmon","Genetic Diversity",3
+"Salmonids","Steelhead trout","Habitat Specificity",3
+"Salmonids","Steelhead trout","Thermal Tolerance",3
+"Salmonids","Steelhead trout","Sensitivity to OA",2
+"Salmonids","Steelhead trout","Foraging Strategy",3
+"Salmonids","Steelhead trout","Adult Movement",3
+"Salmonids","Steelhead trout","Dispersal Capability",3
+"Salmonids","Steelhead trout","Parental Investment",3
+"Salmonids","Steelhead trout","Reproductive Plasticity",3
+"Salmonids","Steelhead trout","Spawning Duration",2
+"Salmonids","Steelhead trout","Life History Strategy",2
+"Salmonids","Steelhead trout","Stock Status",2
+"Salmonids","Steelhead trout","Genetic Diversity",1
+"Forage fishes","Capelin","Habitat Specificity",3
+"Forage fishes","Capelin","Thermal Tolerance",2
+"Forage fishes","Capelin","Sensitivity to OA",2
+"Forage fishes","Capelin","Foraging Strategy",3
+"Forage fishes","Capelin","Adult Movement",3
+"Forage fishes","Capelin","Dispersal Capability",2
+"Forage fishes","Capelin","Parental Investment",2
+"Forage fishes","Capelin","Reproductive Plasticity",3
+"Forage fishes","Capelin","Spawning Duration",3
+"Forage fishes","Capelin","Life History Strategy",2
+"Forage fishes","Capelin","Stock Status",2
+"Forage fishes","Capelin","Genetic Diversity",1
+"Forage fishes","Eulachon","Habitat Specificity",3
+"Forage fishes","Eulachon","Thermal Tolerance",2
+"Forage fishes","Eulachon","Sensitivity to OA",2
+"Forage fishes","Eulachon","Foraging Strategy",2
+"Forage fishes","Eulachon","Adult Movement",2
+"Forage fishes","Eulachon","Dispersal Capability",2
+"Forage fishes","Eulachon","Parental Investment",2
+"Forage fishes","Eulachon","Reproductive Plasticity",2
+"Forage fishes","Eulachon","Spawning Duration",3
+"Forage fishes","Eulachon","Life History Strategy",2
+"Forage fishes","Eulachon","Stock Status",1
+"Forage fishes","Eulachon","Genetic Diversity",1
+"Forage fishes","Pacific sandfish","Habitat Specificity",2
+"Forage fishes","Pacific sandfish","Thermal Tolerance",2
+"Forage fishes","Pacific sandfish","Sensitivity to OA",2
+"Forage fishes","Pacific sandfish","Foraging Strategy",2
+"Forage fishes","Pacific sandfish","Adult Movement",2
+"Forage fishes","Pacific sandfish","Dispersal Capability",2
+"Forage fishes","Pacific sandfish","Parental Investment",2
+"Forage fishes","Pacific sandfish","Reproductive Plasticity",2
+"Forage fishes","Pacific sandfish","Spawning Duration",2
+"Forage fishes","Pacific sandfish","Life History Strategy",2
+"Forage fishes","Pacific sandfish","Stock Status",0
+"Forage fishes","Pacific sandfish","Genetic Diversity",0
+"Forage fishes","Pacific herring","Habitat Specificity",3
+"Forage fishes","Pacific herring","Thermal Tolerance",2
+"Forage fishes","Pacific herring","Sensitivity to OA",2
+"Forage fishes","Pacific herring","Foraging Strategy",3
+"Forage fishes","Pacific herring","Adult Movement",3
+"Forage fishes","Pacific herring","Dispersal Capability",3
+"Forage fishes","Pacific herring","Parental Investment",2
+"Forage fishes","Pacific herring","Reproductive Plasticity",2
+"Forage fishes","Pacific herring","Spawning Duration",3
+"Forage fishes","Pacific herring","Life History Strategy",3
+"Forage fishes","Pacific herring","Stock Status",2
+"Forage fishes","Pacific herring","Genetic Diversity",3
+"Forage fishes","Pacific sand lance","Habitat Specificity",3
+"Forage fishes","Pacific sand lance","Thermal Tolerance",2
+"Forage fishes","Pacific sand lance","Sensitivity to OA",2
+"Forage fishes","Pacific sand lance","Foraging Strategy",2
+"Forage fishes","Pacific sand lance","Adult Movement",2
+"Forage fishes","Pacific sand lance","Dispersal Capability",2
+"Forage fishes","Pacific sand lance","Parental Investment",2
+"Forage fishes","Pacific sand lance","Reproductive Plasticity",2
+"Forage fishes","Pacific sand lance","Spawning Duration",2
+"Forage fishes","Pacific sand lance","Life History Strategy",3
+"Forage fishes","Pacific sand lance","Stock Status",0
+"Forage fishes","Pacific sand lance","Genetic Diversity",1
+"Crustaceans","Dungeness crab","Habitat Specificity",3
+"Crustaceans","Dungeness crab","Thermal Tolerance",3
+"Crustaceans","Dungeness crab","Sensitivity to OA",3
+"Crustaceans","Dungeness crab","Foraging Strategy",3
+"Crustaceans","Dungeness crab","Adult Movement",3
+"Crustaceans","Dungeness crab","Dispersal Capability",3
+"Crustaceans","Dungeness crab","Parental Investment",3
+"Crustaceans","Dungeness crab","Reproductive Plasticity",3
+"Crustaceans","Dungeness crab","Spawning Duration",3
+"Crustaceans","Dungeness crab","Life History Strategy",3
+"Crustaceans","Dungeness crab","Stock Status",3
+"Crustaceans","Dungeness crab","Genetic Diversity",0
+"Crustaceans","Red king crab","Habitat Specificity",3
+"Crustaceans","Red king crab","Thermal Tolerance",3
+"Crustaceans","Red king crab","Sensitivity to OA",3
+"Crustaceans","Red king crab","Foraging Strategy",3
+"Crustaceans","Red king crab","Adult Movement",3
+"Crustaceans","Red king crab","Dispersal Capability",3
+"Crustaceans","Red king crab","Parental Investment",3
+"Crustaceans","Red king crab","Reproductive Plasticity",3
+"Crustaceans","Red king crab","Spawning Duration",3
+"Crustaceans","Red king crab","Life History Strategy",3
+"Crustaceans","Red king crab","Stock Status",2
+"Crustaceans","Red king crab","Genetic Diversity",3
+"Crustaceans","Tanner crab","Habitat Specificity",3
+"Crustaceans","Tanner crab","Thermal Tolerance",3
+"Crustaceans","Tanner crab","Sensitivity to OA",3
+"Crustaceans","Tanner crab","Foraging Strategy",3
+"Crustaceans","Tanner crab","Adult Movement",3
+"Crustaceans","Tanner crab","Dispersal Capability",3
+"Crustaceans","Tanner crab","Parental Investment",3
+"Crustaceans","Tanner crab","Reproductive Plasticity",2
+"Crustaceans","Tanner crab","Spawning Duration",3
+"Crustaceans","Tanner crab","Life History Strategy",3
+"Crustaceans","Tanner crab","Stock Status",2
+"Crustaceans","Tanner crab","Genetic Diversity",3
+"Crustaceans","Golden king crab","Habitat Specificity",3
+"Crustaceans","Golden king crab","Thermal Tolerance",2
+"Crustaceans","Golden king crab","Sensitivity to OA",2
+"Crustaceans","Golden king crab","Foraging Strategy",2
+"Crustaceans","Golden king crab","Adult Movement",1
+"Crustaceans","Golden king crab","Dispersal Capability",3
+"Crustaceans","Golden king crab","Parental Investment",3
+"Crustaceans","Golden king crab","Reproductive Plasticity",2
+"Crustaceans","Golden king crab","Spawning Duration",3
+"Crustaceans","Golden king crab","Life History Strategy",3
+"Crustaceans","Golden king crab","Stock Status",2
+"Crustaceans","Golden king crab","Genetic Diversity",3
+"Crustaceans","Spot shrimp","Habitat Specificity",3
+"Crustaceans","Spot shrimp","Thermal Tolerance",3
+"Crustaceans","Spot shrimp","Sensitivity to OA",2
+"Crustaceans","Spot shrimp","Foraging Strategy",3
+"Crustaceans","Spot shrimp","Adult Movement",3
+"Crustaceans","Spot shrimp","Dispersal Capability",3
+"Crustaceans","Spot shrimp","Parental Investment",3
+"Crustaceans","Spot shrimp","Reproductive Plasticity",2
+"Crustaceans","Spot shrimp","Spawning Duration",3
+"Crustaceans","Spot shrimp","Life History Strategy",3
+"Crustaceans","Spot shrimp","Stock Status",2
+"Crustaceans","Spot shrimp","Genetic Diversity",0
+"Crustaceans","Sidestriped shrimp","Habitat Specificity",3
+"Crustaceans","Sidestriped shrimp","Thermal Tolerance",2
+"Crustaceans","Sidestriped shrimp","Sensitivity to OA",2
+"Crustaceans","Sidestriped shrimp","Foraging Strategy",3
+"Crustaceans","Sidestriped shrimp","Adult Movement",2
+"Crustaceans","Sidestriped shrimp","Dispersal Capability",3
+"Crustaceans","Sidestriped shrimp","Parental Investment",3
+"Crustaceans","Sidestriped shrimp","Reproductive Plasticity",2
+"Crustaceans","Sidestriped shrimp","Spawning Duration",3
+"Crustaceans","Sidestriped shrimp","Life History Strategy",3
+"Crustaceans","Sidestriped shrimp","Stock Status",2
+"Crustaceans","Sidestriped shrimp","Genetic Diversity",0
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",3
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",2
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",3
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",3
+"Flatfishes","Arrowtooth flounder","Adult Movement",2
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",3
+"Flatfishes","Arrowtooth flounder","Parental Investment",3
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",2
+"Flatfishes","Arrowtooth flounder","Spawning Duration",3
+"Flatfishes","Arrowtooth flounder","Life History Strategy",3
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",1
+"Flatfishes","Petrale sole","Habitat Specificity",2
+"Flatfishes","Petrale sole","Thermal Tolerance",3
+"Flatfishes","Petrale sole","Sensitivity to OA",2
+"Flatfishes","Petrale sole","Foraging Strategy",2
+"Flatfishes","Petrale sole","Adult Movement",2
+"Flatfishes","Petrale sole","Dispersal Capability",2
+"Flatfishes","Petrale sole","Parental Investment",3
+"Flatfishes","Petrale sole","Reproductive Plasticity",2
+"Flatfishes","Petrale sole","Spawning Duration",2
+"Flatfishes","Petrale sole","Life History Strategy",2
+"Flatfishes","Petrale sole","Stock Status",1
+"Flatfishes","Petrale sole","Genetic Diversity",2
+"Flatfishes","Dover sole","Habitat Specificity",3
+"Flatfishes","Dover sole","Thermal Tolerance",2
+"Flatfishes","Dover sole","Sensitivity to OA",2
+"Flatfishes","Dover sole","Foraging Strategy",3
+"Flatfishes","Dover sole","Adult Movement",3
+"Flatfishes","Dover sole","Dispersal Capability",3
+"Flatfishes","Dover sole","Parental Investment",3
+"Flatfishes","Dover sole","Reproductive Plasticity",2
+"Flatfishes","Dover sole","Spawning Duration",2
+"Flatfishes","Dover sole","Life History Strategy",3
+"Flatfishes","Dover sole","Stock Status",3
+"Flatfishes","Dover sole","Genetic Diversity",3
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",3
+"Flatfishes","Flathead sole","Sensitivity to OA",3
+"Flatfishes","Flathead sole","Foraging Strategy",3
+"Flatfishes","Flathead sole","Adult Movement",3
+"Flatfishes","Flathead sole","Dispersal Capability",3
+"Flatfishes","Flathead sole","Parental Investment",3
+"Flatfishes","Flathead sole","Reproductive Plasticity",2
+"Flatfishes","Flathead sole","Spawning Duration",3
+"Flatfishes","Flathead sole","Life History Strategy",3
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",1
+"Flatfishes","Rex sole","Habitat Specificity",3
+"Flatfishes","Rex sole","Thermal Tolerance",2
+"Flatfishes","Rex sole","Sensitivity to OA",3
+"Flatfishes","Rex sole","Foraging Strategy",2
+"Flatfishes","Rex sole","Adult Movement",3
+"Flatfishes","Rex sole","Dispersal Capability",3
+"Flatfishes","Rex sole","Parental Investment",3
+"Flatfishes","Rex sole","Reproductive Plasticity",1
+"Flatfishes","Rex sole","Spawning Duration",3
+"Flatfishes","Rex sole","Life History Strategy",3
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",2
+"Flatfishes","Pacific halibut","Habitat Specificity",3
+"Flatfishes","Pacific halibut","Thermal Tolerance",3
+"Flatfishes","Pacific halibut","Sensitivity to OA",3
+"Flatfishes","Pacific halibut","Foraging Strategy",3
+"Flatfishes","Pacific halibut","Adult Movement",3
+"Flatfishes","Pacific halibut","Dispersal Capability",3
+"Flatfishes","Pacific halibut","Parental Investment",3
+"Flatfishes","Pacific halibut","Reproductive Plasticity",3
+"Flatfishes","Pacific halibut","Spawning Duration",3
+"Flatfishes","Pacific halibut","Life History Strategy",3
+"Flatfishes","Pacific halibut","Stock Status",3
+"Flatfishes","Pacific halibut","Genetic Diversity",3
+"Salmonids","Pink salmon","Habitat Specificity",3
+"Salmonids","Pink salmon","Thermal Tolerance",2
+"Salmonids","Pink salmon","Sensitivity to OA",2
+"Salmonids","Pink salmon","Foraging Strategy",3
+"Salmonids","Pink salmon","Adult Movement",3
+"Salmonids","Pink salmon","Dispersal Capability",3
+"Salmonids","Pink salmon","Parental Investment",3
+"Salmonids","Pink salmon","Reproductive Plasticity",2
+"Salmonids","Pink salmon","Spawning Duration",2
+"Salmonids","Pink salmon","Life History Strategy",3
+"Salmonids","Pink salmon","Stock Status",2
+"Salmonids","Pink salmon","Genetic Diversity",2
+"Salmonids","Sockeye salmon","Habitat Specificity",3
+"Salmonids","Sockeye salmon","Thermal Tolerance",2
+"Salmonids","Sockeye salmon","Sensitivity to OA",2
+"Salmonids","Sockeye salmon","Foraging Strategy",3
+"Salmonids","Sockeye salmon","Adult Movement",3
+"Salmonids","Sockeye salmon","Dispersal Capability",3
+"Salmonids","Sockeye salmon","Parental Investment",3
+"Salmonids","Sockeye salmon","Reproductive Plasticity",2
+"Salmonids","Sockeye salmon","Spawning Duration",2
+"Salmonids","Sockeye salmon","Life History Strategy",3
+"Salmonids","Sockeye salmon","Stock Status",2
+"Salmonids","Sockeye salmon","Genetic Diversity",2
+"Salmonids","Chum salmon","Habitat Specificity",3
+"Salmonids","Chum salmon","Thermal Tolerance",2
+"Salmonids","Chum salmon","Sensitivity to OA",2
+"Salmonids","Chum salmon","Foraging Strategy",3
+"Salmonids","Chum salmon","Adult Movement",3
+"Salmonids","Chum salmon","Dispersal Capability",3
+"Salmonids","Chum salmon","Parental Investment",3
+"Salmonids","Chum salmon","Reproductive Plasticity",2
+"Salmonids","Chum salmon","Spawning Duration",2
+"Salmonids","Chum salmon","Life History Strategy",3
+"Salmonids","Chum salmon","Stock Status",2
+"Salmonids","Chum salmon","Genetic Diversity",2
+"Salmonids","Coho salmon","Habitat Specificity",3
+"Salmonids","Coho salmon","Thermal Tolerance",2
+"Salmonids","Coho salmon","Sensitivity to OA",2
+"Salmonids","Coho salmon","Foraging Strategy",3
+"Salmonids","Coho salmon","Adult Movement",3
+"Salmonids","Coho salmon","Dispersal Capability",3
+"Salmonids","Coho salmon","Parental Investment",3
+"Salmonids","Coho salmon","Reproductive Plasticity",2
+"Salmonids","Coho salmon","Spawning Duration",2
+"Salmonids","Coho salmon","Life History Strategy",3
+"Salmonids","Coho salmon","Stock Status",2
+"Salmonids","Coho salmon","Genetic Diversity",3
+"Salmonids","Chinook salmon","Habitat Specificity",3
+"Salmonids","Chinook salmon","Thermal Tolerance",2
+"Salmonids","Chinook salmon","Sensitivity to OA",2
+"Salmonids","Chinook salmon","Foraging Strategy",3
+"Salmonids","Chinook salmon","Adult Movement",3
+"Salmonids","Chinook salmon","Dispersal Capability",3
+"Salmonids","Chinook salmon","Parental Investment",3
+"Salmonids","Chinook salmon","Reproductive Plasticity",2
+"Salmonids","Chinook salmon","Spawning Duration",2
+"Salmonids","Chinook salmon","Life History Strategy",3
+"Salmonids","Chinook salmon","Stock Status",2
+"Salmonids","Chinook salmon","Genetic Diversity",3
+"Salmonids","Steelhead trout","Habitat Specificity",3
+"Salmonids","Steelhead trout","Thermal Tolerance",2
+"Salmonids","Steelhead trout","Sensitivity to OA",2
+"Salmonids","Steelhead trout","Foraging Strategy",2
+"Salmonids","Steelhead trout","Adult Movement",3
+"Salmonids","Steelhead trout","Dispersal Capability",3
+"Salmonids","Steelhead trout","Parental Investment",3
+"Salmonids","Steelhead trout","Reproductive Plasticity",2
+"Salmonids","Steelhead trout","Spawning Duration",2
+"Salmonids","Steelhead trout","Life History Strategy",3
+"Salmonids","Steelhead trout","Stock Status",2
+"Salmonids","Steelhead trout","Genetic Diversity",2
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",3
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",2
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",3
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",3
+"Flatfishes","Arrowtooth flounder","Adult Movement",2
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",1
+"Flatfishes","Arrowtooth flounder","Parental Investment",3
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",1
+"Flatfishes","Arrowtooth flounder","Spawning Duration",2
+"Flatfishes","Arrowtooth flounder","Life History Strategy",3
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",1
+"Flatfishes","Petrale sole","Habitat Specificity",3
+"Flatfishes","Petrale sole","Thermal Tolerance",1
+"Flatfishes","Petrale sole","Sensitivity to OA",2
+"Flatfishes","Petrale sole","Foraging Strategy",2
+"Flatfishes","Petrale sole","Adult Movement",2
+"Flatfishes","Petrale sole","Dispersal Capability",2
+"Flatfishes","Petrale sole","Parental Investment",2
+"Flatfishes","Petrale sole","Reproductive Plasticity",2
+"Flatfishes","Petrale sole","Spawning Duration",1
+"Flatfishes","Petrale sole","Life History Strategy",2
+"Flatfishes","Petrale sole","Stock Status",1
+"Flatfishes","Petrale sole","Genetic Diversity",1
+"Flatfishes","Dover sole","Habitat Specificity",3
+"Flatfishes","Dover sole","Thermal Tolerance",1
+"Flatfishes","Dover sole","Sensitivity to OA",2
+"Flatfishes","Dover sole","Foraging Strategy",3
+"Flatfishes","Dover sole","Adult Movement",2
+"Flatfishes","Dover sole","Dispersal Capability",2
+"Flatfishes","Dover sole","Parental Investment",3
+"Flatfishes","Dover sole","Reproductive Plasticity",1
+"Flatfishes","Dover sole","Spawning Duration",2
+"Flatfishes","Dover sole","Life History Strategy",3
+"Flatfishes","Dover sole","Stock Status",3
+"Flatfishes","Dover sole","Genetic Diversity",2
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",2
+"Flatfishes","Flathead sole","Sensitivity to OA",2
+"Flatfishes","Flathead sole","Foraging Strategy",3
+"Flatfishes","Flathead sole","Adult Movement",2
+"Flatfishes","Flathead sole","Dispersal Capability",1
+"Flatfishes","Flathead sole","Parental Investment",3
+"Flatfishes","Flathead sole","Reproductive Plasticity",1
+"Flatfishes","Flathead sole","Spawning Duration",2
+"Flatfishes","Flathead sole","Life History Strategy",3
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",1
+"Flatfishes","Rex sole","Habitat Specificity",2
+"Flatfishes","Rex sole","Thermal Tolerance",2
+"Flatfishes","Rex sole","Sensitivity to OA",2
+"Flatfishes","Rex sole","Foraging Strategy",3
+"Flatfishes","Rex sole","Adult Movement",2
+"Flatfishes","Rex sole","Dispersal Capability",2
+"Flatfishes","Rex sole","Parental Investment",3
+"Flatfishes","Rex sole","Reproductive Plasticity",1
+"Flatfishes","Rex sole","Spawning Duration",2
+"Flatfishes","Rex sole","Life History Strategy",2
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",2
+"Flatfishes","Pacific halibut","Habitat Specificity",3
+"Flatfishes","Pacific halibut","Thermal Tolerance",2
+"Flatfishes","Pacific halibut","Sensitivity to OA",3
+"Flatfishes","Pacific halibut","Foraging Strategy",3
+"Flatfishes","Pacific halibut","Adult Movement",3
+"Flatfishes","Pacific halibut","Dispersal Capability",3
+"Flatfishes","Pacific halibut","Parental Investment",3
+"Flatfishes","Pacific halibut","Reproductive Plasticity",2
+"Flatfishes","Pacific halibut","Spawning Duration",2
+"Flatfishes","Pacific halibut","Life History Strategy",3
+"Flatfishes","Pacific halibut","Stock Status",3
+"Flatfishes","Pacific halibut","Genetic Diversity",2
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",3
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",3
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",0
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",3
+"Flatfishes","Arrowtooth flounder","Adult Movement",0
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",3
+"Flatfishes","Arrowtooth flounder","Parental Investment",1
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",0
+"Flatfishes","Arrowtooth flounder","Spawning Duration",3
+"Flatfishes","Arrowtooth flounder","Life History Strategy",3
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",0
+"Flatfishes","Petrale sole","Habitat Specificity",2
+"Flatfishes","Petrale sole","Thermal Tolerance",2
+"Flatfishes","Petrale sole","Sensitivity to OA",0
+"Flatfishes","Petrale sole","Foraging Strategy",2
+"Flatfishes","Petrale sole","Adult Movement",2
+"Flatfishes","Petrale sole","Dispersal Capability",2
+"Flatfishes","Petrale sole","Parental Investment",1
+"Flatfishes","Petrale sole","Reproductive Plasticity",2
+"Flatfishes","Petrale sole","Spawning Duration",2
+"Flatfishes","Petrale sole","Life History Strategy",2
+"Flatfishes","Petrale sole","Stock Status",2
+"Flatfishes","Petrale sole","Genetic Diversity",0
+"Flatfishes","Dover sole","Habitat Specificity",3
+"Flatfishes","Dover sole","Thermal Tolerance",0
+"Flatfishes","Dover sole","Sensitivity to OA",0
+"Flatfishes","Dover sole","Foraging Strategy",3
+"Flatfishes","Dover sole","Adult Movement",3
+"Flatfishes","Dover sole","Dispersal Capability",3
+"Flatfishes","Dover sole","Parental Investment",1
+"Flatfishes","Dover sole","Reproductive Plasticity",3
+"Flatfishes","Dover sole","Spawning Duration",3
+"Flatfishes","Dover sole","Life History Strategy",3
+"Flatfishes","Dover sole","Stock Status",2
+"Flatfishes","Dover sole","Genetic Diversity",3
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",3
+"Flatfishes","Flathead sole","Sensitivity to OA",0
+"Flatfishes","Flathead sole","Foraging Strategy",3
+"Flatfishes","Flathead sole","Adult Movement",3
+"Flatfishes","Flathead sole","Dispersal Capability",3
+"Flatfishes","Flathead sole","Parental Investment",1
+"Flatfishes","Flathead sole","Reproductive Plasticity",0
+"Flatfishes","Flathead sole","Spawning Duration",3
+"Flatfishes","Flathead sole","Life History Strategy",3
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",0
+"Flatfishes","Rex sole","Habitat Specificity",3
+"Flatfishes","Rex sole","Thermal Tolerance",2
+"Flatfishes","Rex sole","Sensitivity to OA",0
+"Flatfishes","Rex sole","Foraging Strategy",3
+"Flatfishes","Rex sole","Adult Movement",3
+"Flatfishes","Rex sole","Dispersal Capability",3
+"Flatfishes","Rex sole","Parental Investment",1
+"Flatfishes","Rex sole","Reproductive Plasticity",0
+"Flatfishes","Rex sole","Spawning Duration",3
+"Flatfishes","Rex sole","Life History Strategy",3
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",0
+"Flatfishes","Pacific halibut","Habitat Specificity",3
+"Flatfishes","Pacific halibut","Thermal Tolerance",3
+"Flatfishes","Pacific halibut","Sensitivity to OA",0
+"Flatfishes","Pacific halibut","Foraging Strategy",3
+"Flatfishes","Pacific halibut","Adult Movement",3
+"Flatfishes","Pacific halibut","Dispersal Capability",3
+"Flatfishes","Pacific halibut","Parental Investment",0
+"Flatfishes","Pacific halibut","Reproductive Plasticity",3
+"Flatfishes","Pacific halibut","Spawning Duration",3
+"Flatfishes","Pacific halibut","Life History Strategy",3
+"Flatfishes","Pacific halibut","Stock Status",3
+"Flatfishes","Pacific halibut","Genetic Diversity",3
+"Rockfishes","Yelloweye rockfish","Habitat Specificity",3
+"Rockfishes","Yelloweye rockfish","Thermal Tolerance",3
+"Rockfishes","Yelloweye rockfish","Sensitivity to OA",1
+"Rockfishes","Yelloweye rockfish","Foraging Strategy",3
+"Rockfishes","Yelloweye rockfish","Adult Movement",3
+"Rockfishes","Yelloweye rockfish","Dispersal Capability",3
+"Rockfishes","Yelloweye rockfish","Parental Investment",3
+"Rockfishes","Yelloweye rockfish","Reproductive Plasticity",2
+"Rockfishes","Yelloweye rockfish","Spawning Duration",3
+"Rockfishes","Yelloweye rockfish","Life History Strategy",3
+"Rockfishes","Yelloweye rockfish","Stock Status",1
+"Rockfishes","Yelloweye rockfish","Genetic Diversity",2
+"Rockfishes","Redbanded rockfish","Habitat Specificity",3
+"Rockfishes","Redbanded rockfish","Thermal Tolerance",3
+"Rockfishes","Redbanded rockfish","Sensitivity to OA",1
+"Rockfishes","Redbanded rockfish","Foraging Strategy",3
+"Rockfishes","Redbanded rockfish","Adult Movement",1
+"Rockfishes","Redbanded rockfish","Dispersal Capability",1
+"Rockfishes","Redbanded rockfish","Parental Investment",2
+"Rockfishes","Redbanded rockfish","Reproductive Plasticity",2
+"Rockfishes","Redbanded rockfish","Spawning Duration",2
+"Rockfishes","Redbanded rockfish","Life History Strategy",3
+"Rockfishes","Redbanded rockfish","Stock Status",1
+"Rockfishes","Redbanded rockfish","Genetic Diversity",0
+"Rockfishes","Harlequin rockfish","Habitat Specificity",3
+"Rockfishes","Harlequin rockfish","Thermal Tolerance",2
+"Rockfishes","Harlequin rockfish","Sensitivity to OA",1
+"Rockfishes","Harlequin rockfish","Foraging Strategy",3
+"Rockfishes","Harlequin rockfish","Adult Movement",1
+"Rockfishes","Harlequin rockfish","Dispersal Capability",1
+"Rockfishes","Harlequin rockfish","Parental Investment",1
+"Rockfishes","Harlequin rockfish","Reproductive Plasticity",1
+"Rockfishes","Harlequin rockfish","Spawning Duration",3
+"Rockfishes","Harlequin rockfish","Life History Strategy",3
+"Rockfishes","Harlequin rockfish","Stock Status",0
+"Rockfishes","Harlequin rockfish","Genetic Diversity",0
+"Rockfishes","Rougheye_blackspotted rockfish","Habitat Specificity",3
+"Rockfishes","Rougheye_blackspotted rockfish","Thermal Tolerance",3
+"Rockfishes","Rougheye_blackspotted rockfish","Sensitivity to OA",1
+"Rockfishes","Rougheye_blackspotted rockfish","Foraging Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Adult Movement",0
+"Rockfishes","Rougheye_blackspotted rockfish","Dispersal Capability",3
+"Rockfishes","Rougheye_blackspotted rockfish","Parental Investment",3
+"Rockfishes","Rougheye_blackspotted rockfish","Reproductive Plasticity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Spawning Duration",3
+"Rockfishes","Rougheye_blackspotted rockfish","Life History Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Stock Status",3
+"Rockfishes","Rougheye_blackspotted rockfish","Genetic Diversity",2
+"Rockfishes","Shortraker rockfish","Habitat Specificity",3
+"Rockfishes","Shortraker rockfish","Thermal Tolerance",3
+"Rockfishes","Shortraker rockfish","Sensitivity to OA",3
+"Rockfishes","Shortraker rockfish","Foraging Strategy",3
+"Rockfishes","Shortraker rockfish","Adult Movement",3
+"Rockfishes","Shortraker rockfish","Dispersal Capability",1
+"Rockfishes","Shortraker rockfish","Parental Investment",1
+"Rockfishes","Shortraker rockfish","Reproductive Plasticity",1
+"Rockfishes","Shortraker rockfish","Spawning Duration",3
+"Rockfishes","Shortraker rockfish","Life History Strategy",3
+"Rockfishes","Shortraker rockfish","Stock Status",0
+"Rockfishes","Shortraker rockfish","Genetic Diversity",0
+"Rockfishes","Silvergray rockfish","Habitat Specificity",3
+"Rockfishes","Silvergray rockfish","Thermal Tolerance",3
+"Rockfishes","Silvergray rockfish","Sensitivity to OA",1
+"Rockfishes","Silvergray rockfish","Foraging Strategy",3
+"Rockfishes","Silvergray rockfish","Adult Movement",1
+"Rockfishes","Silvergray rockfish","Dispersal Capability",1
+"Rockfishes","Silvergray rockfish","Parental Investment",1
+"Rockfishes","Silvergray rockfish","Reproductive Plasticity",1
+"Rockfishes","Silvergray rockfish","Spawning Duration",3
+"Rockfishes","Silvergray rockfish","Life History Strategy",3
+"Rockfishes","Silvergray rockfish","Stock Status",0
+"Rockfishes","Silvergray rockfish","Genetic Diversity",0
+"Rockfishes","Yelloweye rockfish","Habitat Specificity",3
+"Rockfishes","Yelloweye rockfish","Thermal Tolerance",1
+"Rockfishes","Yelloweye rockfish","Sensitivity to OA",1
+"Rockfishes","Yelloweye rockfish","Foraging Strategy",2
+"Rockfishes","Yelloweye rockfish","Adult Movement",2
+"Rockfishes","Yelloweye rockfish","Dispersal Capability",1
+"Rockfishes","Yelloweye rockfish","Parental Investment",3
+"Rockfishes","Yelloweye rockfish","Reproductive Plasticity",1
+"Rockfishes","Yelloweye rockfish","Spawning Duration",2
+"Rockfishes","Yelloweye rockfish","Life History Strategy",3
+"Rockfishes","Yelloweye rockfish","Stock Status",1
+"Rockfishes","Yelloweye rockfish","Genetic Diversity",2
+"Rockfishes","Redbanded rockfish","Habitat Specificity",2
+"Rockfishes","Redbanded rockfish","Thermal Tolerance",1
+"Rockfishes","Redbanded rockfish","Sensitivity to OA",2
+"Rockfishes","Redbanded rockfish","Foraging Strategy",2
+"Rockfishes","Redbanded rockfish","Adult Movement",0
+"Rockfishes","Redbanded rockfish","Dispersal Capability",1
+"Rockfishes","Redbanded rockfish","Parental Investment",2
+"Rockfishes","Redbanded rockfish","Reproductive Plasticity",2
+"Rockfishes","Redbanded rockfish","Spawning Duration",1
+"Rockfishes","Redbanded rockfish","Life History Strategy",3
+"Rockfishes","Redbanded rockfish","Stock Status",1
+"Rockfishes","Redbanded rockfish","Genetic Diversity",0
+"Rockfishes","Harlequin rockfish","Habitat Specificity",1
+"Rockfishes","Harlequin rockfish","Thermal Tolerance",2
+"Rockfishes","Harlequin rockfish","Sensitivity to OA",1
+"Rockfishes","Harlequin rockfish","Foraging Strategy",2
+"Rockfishes","Harlequin rockfish","Adult Movement",1
+"Rockfishes","Harlequin rockfish","Dispersal Capability",1
+"Rockfishes","Harlequin rockfish","Parental Investment",2
+"Rockfishes","Harlequin rockfish","Reproductive Plasticity",2
+"Rockfishes","Harlequin rockfish","Spawning Duration",1
+"Rockfishes","Harlequin rockfish","Life History Strategy",3
+"Rockfishes","Harlequin rockfish","Stock Status",0
+"Rockfishes","Harlequin rockfish","Genetic Diversity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Habitat Specificity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Thermal Tolerance",2
+"Rockfishes","Rougheye_blackspotted rockfish","Sensitivity to OA",1
+"Rockfishes","Rougheye_blackspotted rockfish","Foraging Strategy",1
+"Rockfishes","Rougheye_blackspotted rockfish","Adult Movement",1
+"Rockfishes","Rougheye_blackspotted rockfish","Dispersal Capability",1
+"Rockfishes","Rougheye_blackspotted rockfish","Parental Investment",1
+"Rockfishes","Rougheye_blackspotted rockfish","Reproductive Plasticity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Spawning Duration",2
+"Rockfishes","Rougheye_blackspotted rockfish","Life History Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Stock Status",2
+"Rockfishes","Rougheye_blackspotted rockfish","Genetic Diversity",2
+"Rockfishes","Shortraker rockfish","Habitat Specificity",2
+"Rockfishes","Shortraker rockfish","Thermal Tolerance",1
+"Rockfishes","Shortraker rockfish","Sensitivity to OA",1
+"Rockfishes","Shortraker rockfish","Foraging Strategy",2
+"Rockfishes","Shortraker rockfish","Adult Movement",1
+"Rockfishes","Shortraker rockfish","Dispersal Capability",0
+"Rockfishes","Shortraker rockfish","Parental Investment",2
+"Rockfishes","Shortraker rockfish","Reproductive Plasticity",1
+"Rockfishes","Shortraker rockfish","Spawning Duration",1
+"Rockfishes","Shortraker rockfish","Life History Strategy",2
+"Rockfishes","Shortraker rockfish","Stock Status",1
+"Rockfishes","Shortraker rockfish","Genetic Diversity",2
+"Rockfishes","Silvergray rockfish","Habitat Specificity",2
+"Rockfishes","Silvergray rockfish","Thermal Tolerance",2
+"Rockfishes","Silvergray rockfish","Sensitivity to OA",2
+"Rockfishes","Silvergray rockfish","Foraging Strategy",2
+"Rockfishes","Silvergray rockfish","Adult Movement",1
+"Rockfishes","Silvergray rockfish","Dispersal Capability",2
+"Rockfishes","Silvergray rockfish","Parental Investment",2
+"Rockfishes","Silvergray rockfish","Reproductive Plasticity",1
+"Rockfishes","Silvergray rockfish","Spawning Duration",2
+"Rockfishes","Silvergray rockfish","Life History Strategy",2
+"Rockfishes","Silvergray rockfish","Stock Status",2
+"Rockfishes","Silvergray rockfish","Genetic Diversity",1
+"Rockfishes","Yelloweye rockfish","Habitat Specificity",3
+"Rockfishes","Yelloweye rockfish","Thermal Tolerance",2
+"Rockfishes","Yelloweye rockfish","Sensitivity to OA",1
+"Rockfishes","Yelloweye rockfish","Foraging Strategy",2
+"Rockfishes","Yelloweye rockfish","Adult Movement",2
+"Rockfishes","Yelloweye rockfish","Dispersal Capability",1
+"Rockfishes","Yelloweye rockfish","Parental Investment",3
+"Rockfishes","Yelloweye rockfish","Reproductive Plasticity",2
+"Rockfishes","Yelloweye rockfish","Spawning Duration",2
+"Rockfishes","Yelloweye rockfish","Life History Strategy",3
+"Rockfishes","Yelloweye rockfish","Stock Status",1
+"Rockfishes","Yelloweye rockfish","Genetic Diversity",2
+"Rockfishes","Redbanded rockfish","Habitat Specificity",3
+"Rockfishes","Redbanded rockfish","Thermal Tolerance",3
+"Rockfishes","Redbanded rockfish","Sensitivity to OA",1
+"Rockfishes","Redbanded rockfish","Foraging Strategy",3
+"Rockfishes","Redbanded rockfish","Adult Movement",0
+"Rockfishes","Redbanded rockfish","Dispersal Capability",1
+"Rockfishes","Redbanded rockfish","Parental Investment",2
+"Rockfishes","Redbanded rockfish","Reproductive Plasticity",1
+"Rockfishes","Redbanded rockfish","Spawning Duration",3
+"Rockfishes","Redbanded rockfish","Life History Strategy",3
+"Rockfishes","Redbanded rockfish","Stock Status",1
+"Rockfishes","Redbanded rockfish","Genetic Diversity",0
+"Rockfishes","Harlequin rockfish","Habitat Specificity",3
+"Rockfishes","Harlequin rockfish","Thermal Tolerance",2
+"Rockfishes","Harlequin rockfish","Sensitivity to OA",2
+"Rockfishes","Harlequin rockfish","Foraging Strategy",3
+"Rockfishes","Harlequin rockfish","Adult Movement",2
+"Rockfishes","Harlequin rockfish","Dispersal Capability",1
+"Rockfishes","Harlequin rockfish","Parental Investment",2
+"Rockfishes","Harlequin rockfish","Reproductive Plasticity",1
+"Rockfishes","Harlequin rockfish","Spawning Duration",3
+"Rockfishes","Harlequin rockfish","Life History Strategy",3
+"Rockfishes","Harlequin rockfish","Stock Status",1
+"Rockfishes","Harlequin rockfish","Genetic Diversity",0
+"Rockfishes","Rougheye_blackspotted rockfish","Habitat Specificity",2
+"Rockfishes","Rougheye_blackspotted rockfish","Thermal Tolerance",2
+"Rockfishes","Rougheye_blackspotted rockfish","Sensitivity to OA",2
+"Rockfishes","Rougheye_blackspotted rockfish","Foraging Strategy",2
+"Rockfishes","Rougheye_blackspotted rockfish","Adult Movement",1
+"Rockfishes","Rougheye_blackspotted rockfish","Dispersal Capability",2
+"Rockfishes","Rougheye_blackspotted rockfish","Parental Investment",2
+"Rockfishes","Rougheye_blackspotted rockfish","Reproductive Plasticity",2
+"Rockfishes","Rougheye_blackspotted rockfish","Spawning Duration",2
+"Rockfishes","Rougheye_blackspotted rockfish","Life History Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Stock Status",3
+"Rockfishes","Rougheye_blackspotted rockfish","Genetic Diversity",3
+"Rockfishes","Shortraker rockfish","Habitat Specificity",3
+"Rockfishes","Shortraker rockfish","Thermal Tolerance",2
+"Rockfishes","Shortraker rockfish","Sensitivity to OA",2
+"Rockfishes","Shortraker rockfish","Foraging Strategy",3
+"Rockfishes","Shortraker rockfish","Adult Movement",2
+"Rockfishes","Shortraker rockfish","Dispersal Capability",2
+"Rockfishes","Shortraker rockfish","Parental Investment",3
+"Rockfishes","Shortraker rockfish","Reproductive Plasticity",1
+"Rockfishes","Shortraker rockfish","Spawning Duration",1
+"Rockfishes","Shortraker rockfish","Life History Strategy",3
+"Rockfishes","Shortraker rockfish","Stock Status",2
+"Rockfishes","Shortraker rockfish","Genetic Diversity",2
+"Rockfishes","Silvergray rockfish","Habitat Specificity",2
+"Rockfishes","Silvergray rockfish","Thermal Tolerance",3
+"Rockfishes","Silvergray rockfish","Sensitivity to OA",2
+"Rockfishes","Silvergray rockfish","Foraging Strategy",2
+"Rockfishes","Silvergray rockfish","Adult Movement",2
+"Rockfishes","Silvergray rockfish","Dispersal Capability",2
+"Rockfishes","Silvergray rockfish","Parental Investment",2
+"Rockfishes","Silvergray rockfish","Reproductive Plasticity",0
+"Rockfishes","Silvergray rockfish","Spawning Duration",2
+"Rockfishes","Silvergray rockfish","Life History Strategy",3
+"Rockfishes","Silvergray rockfish","Stock Status",1
+"Rockfishes","Silvergray rockfish","Genetic Diversity",0
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",0
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",2
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",2
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",1
+"Flatfishes","Arrowtooth flounder","Adult Movement",3
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",3
+"Flatfishes","Arrowtooth flounder","Parental Investment",1
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",3
+"Flatfishes","Arrowtooth flounder","Spawning Duration",0
+"Flatfishes","Arrowtooth flounder","Life History Strategy",0
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",1
+"Flatfishes","Petrale sole","Habitat Specificity",0
+"Flatfishes","Petrale sole","Thermal Tolerance",1
+"Flatfishes","Petrale sole","Sensitivity to OA",2
+"Flatfishes","Petrale sole","Foraging Strategy",0
+"Flatfishes","Petrale sole","Adult Movement",1
+"Flatfishes","Petrale sole","Dispersal Capability",3
+"Flatfishes","Petrale sole","Parental Investment",1
+"Flatfishes","Petrale sole","Reproductive Plasticity",3
+"Flatfishes","Petrale sole","Spawning Duration",3
+"Flatfishes","Petrale sole","Life History Strategy",0
+"Flatfishes","Petrale sole","Genetic Diversity",1
+"Flatfishes","Dover sole","Habitat Specificity",0
+"Flatfishes","Dover sole","Thermal Tolerance",0
+"Flatfishes","Dover sole","Sensitivity to OA",2
+"Flatfishes","Dover sole","Foraging Strategy",0
+"Flatfishes","Dover sole","Adult Movement",1
+"Flatfishes","Dover sole","Dispersal Capability",3
+"Flatfishes","Dover sole","Parental Investment",1
+"Flatfishes","Dover sole","Reproductive Plasticity",3
+"Flatfishes","Dover sole","Spawning Duration",3
+"Flatfishes","Dover sole","Life History Strategy",0
+"Flatfishes","Dover sole","Stock Status",3
+"Flatfishes","Dover sole","Genetic Diversity",1
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",0
+"Flatfishes","Flathead sole","Sensitivity to OA",2
+"Flatfishes","Flathead sole","Foraging Strategy",0
+"Flatfishes","Flathead sole","Adult Movement",1
+"Flatfishes","Flathead sole","Dispersal Capability",3
+"Flatfishes","Flathead sole","Parental Investment",1
+"Flatfishes","Flathead sole","Reproductive Plasticity",3
+"Flatfishes","Flathead sole","Spawning Duration",0
+"Flatfishes","Flathead sole","Life History Strategy",0
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",1
+"Flatfishes","Rex sole","Habitat Specificity",0
+"Flatfishes","Rex sole","Thermal Tolerance",0
+"Flatfishes","Rex sole","Sensitivity to OA",2
+"Flatfishes","Rex sole","Foraging Strategy",0
+"Flatfishes","Rex sole","Adult Movement",1
+"Flatfishes","Rex sole","Dispersal Capability",3
+"Flatfishes","Rex sole","Parental Investment",1
+"Flatfishes","Rex sole","Reproductive Plasticity",3
+"Flatfishes","Rex sole","Spawning Duration",3
+"Flatfishes","Rex sole","Life History Strategy",0
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",1
+"Flatfishes","Pacific halibut","Habitat Specificity",1
+"Flatfishes","Pacific halibut","Thermal Tolerance",1
+"Flatfishes","Pacific halibut","Sensitivity to OA",1
+"Flatfishes","Pacific halibut","Foraging Strategy",1
+"Flatfishes","Pacific halibut","Adult Movement",1
+"Flatfishes","Pacific halibut","Dispersal Capability",1
+"Flatfishes","Pacific halibut","Parental Investment",1
+"Flatfishes","Pacific halibut","Reproductive Plasticity",1
+"Flatfishes","Pacific halibut","Spawning Duration",1
+"Flatfishes","Pacific halibut","Life History Strategy",1
+"Flatfishes","Pacific halibut","Stock Status",3
+"Flatfishes","Pacific halibut","Genetic Diversity",1
+"Salmonids","Pink salmon","Habitat Specificity",3
+"Salmonids","Pink salmon","Thermal Tolerance",2
+"Salmonids","Pink salmon","Sensitivity to OA",0
+"Salmonids","Pink salmon","Foraging Strategy",3
+"Salmonids","Pink salmon","Adult Movement",3
+"Salmonids","Pink salmon","Dispersal Capability",2
+"Salmonids","Pink salmon","Parental Investment",3
+"Salmonids","Pink salmon","Reproductive Plasticity",3
+"Salmonids","Pink salmon","Spawning Duration",3
+"Salmonids","Pink salmon","Life History Strategy",3
+"Salmonids","Pink salmon","Stock Status",1
+"Salmonids","Pink salmon","Genetic Diversity",2
+"Salmonids","Sockeye salmon","Habitat Specificity",3
+"Salmonids","Sockeye salmon","Thermal Tolerance",3
+"Salmonids","Sockeye salmon","Sensitivity to OA",0
+"Salmonids","Sockeye salmon","Foraging Strategy",3
+"Salmonids","Sockeye salmon","Adult Movement",3
+"Salmonids","Sockeye salmon","Dispersal Capability",3
+"Salmonids","Sockeye salmon","Parental Investment",3
+"Salmonids","Sockeye salmon","Reproductive Plasticity",3
+"Salmonids","Sockeye salmon","Spawning Duration",3
+"Salmonids","Sockeye salmon","Life History Strategy",3
+"Salmonids","Sockeye salmon","Stock Status",3
+"Salmonids","Sockeye salmon","Genetic Diversity",3
+"Salmonids","Chum salmon","Habitat Specificity",2
+"Salmonids","Chum salmon","Thermal Tolerance",2
+"Salmonids","Chum salmon","Sensitivity to OA",0
+"Salmonids","Chum salmon","Foraging Strategy",3
+"Salmonids","Chum salmon","Adult Movement",3
+"Salmonids","Chum salmon","Dispersal Capability",2
+"Salmonids","Chum salmon","Parental Investment",3
+"Salmonids","Chum salmon","Reproductive Plasticity",2
+"Salmonids","Chum salmon","Spawning Duration",3
+"Salmonids","Chum salmon","Life History Strategy",3
+"Salmonids","Chum salmon","Stock Status",1
+"Salmonids","Chum salmon","Genetic Diversity",2
+"Salmonids","Coho salmon","Habitat Specificity",3
+"Salmonids","Coho salmon","Thermal Tolerance",3
+"Salmonids","Coho salmon","Sensitivity to OA",1
+"Salmonids","Coho salmon","Foraging Strategy",3
+"Salmonids","Coho salmon","Adult Movement",3
+"Salmonids","Coho salmon","Dispersal Capability",3
+"Salmonids","Coho salmon","Parental Investment",3
+"Salmonids","Coho salmon","Reproductive Plasticity",3
+"Salmonids","Coho salmon","Spawning Duration",3
+"Salmonids","Coho salmon","Life History Strategy",3
+"Salmonids","Coho salmon","Stock Status",2
+"Salmonids","Coho salmon","Genetic Diversity",2
+"Salmonids","Chinook salmon","Habitat Specificity",3
+"Salmonids","Chinook salmon","Thermal Tolerance",3
+"Salmonids","Chinook salmon","Sensitivity to OA",0
+"Salmonids","Chinook salmon","Foraging Strategy",3
+"Salmonids","Chinook salmon","Adult Movement",3
+"Salmonids","Chinook salmon","Dispersal Capability",3
+"Salmonids","Chinook salmon","Parental Investment",3
+"Salmonids","Chinook salmon","Reproductive Plasticity",3
+"Salmonids","Chinook salmon","Spawning Duration",3
+"Salmonids","Chinook salmon","Life History Strategy",3
+"Salmonids","Chinook salmon","Stock Status",2
+"Salmonids","Chinook salmon","Genetic Diversity",3
+"Salmonids","Steelhead trout","Habitat Specificity",1
+"Salmonids","Steelhead trout","Thermal Tolerance",2
+"Salmonids","Steelhead trout","Sensitivity to OA",0
+"Salmonids","Steelhead trout","Foraging Strategy",1
+"Salmonids","Steelhead trout","Adult Movement",3
+"Salmonids","Steelhead trout","Dispersal Capability",2
+"Salmonids","Steelhead trout","Parental Investment",2
+"Salmonids","Steelhead trout","Reproductive Plasticity",3
+"Salmonids","Steelhead trout","Spawning Duration",1
+"Salmonids","Steelhead trout","Life History Strategy",1
+"Salmonids","Steelhead trout","Stock Status",0
+"Salmonids","Steelhead trout","Genetic Diversity",1
+"Other groundfishes","Atka mackerel","Habitat Specificity",3
+"Other groundfishes","Atka mackerel","Thermal Tolerance",2
+"Other groundfishes","Atka mackerel","Sensitivity to OA",3
+"Other groundfishes","Atka mackerel","Foraging Strategy",3
+"Other groundfishes","Atka mackerel","Adult Movement",2
+"Other groundfishes","Atka mackerel","Dispersal Capability",2
+"Other groundfishes","Atka mackerel","Parental Investment",2
+"Other groundfishes","Atka mackerel","Reproductive Plasticity",2
+"Other groundfishes","Atka mackerel","Spawning Duration",2
+"Other groundfishes","Atka mackerel","Life History Strategy",3
+"Other groundfishes","Atka mackerel","Stock Status",2
+"Other groundfishes","Atka mackerel","Genetic Diversity",2
+"Other groundfishes","Walleye pollock","Habitat Specificity",3
+"Other groundfishes","Walleye pollock","Thermal Tolerance",3
+"Other groundfishes","Walleye pollock","Sensitivity to OA",3
+"Other groundfishes","Walleye pollock","Foraging Strategy",3
+"Other groundfishes","Walleye pollock","Adult Movement",3
+"Other groundfishes","Walleye pollock","Dispersal Capability",2
+"Other groundfishes","Walleye pollock","Parental Investment",3
+"Other groundfishes","Walleye pollock","Reproductive Plasticity",3
+"Other groundfishes","Walleye pollock","Spawning Duration",3
+"Other groundfishes","Walleye pollock","Life History Strategy",3
+"Other groundfishes","Walleye pollock","Stock Status",3
+"Other groundfishes","Walleye pollock","Genetic Diversity",3
+"Other groundfishes","Pacific cod","Habitat Specificity",3
+"Other groundfishes","Pacific cod","Thermal Tolerance",3
+"Other groundfishes","Pacific cod","Sensitivity to OA",3
+"Other groundfishes","Pacific cod","Foraging Strategy",3
+"Other groundfishes","Pacific cod","Adult Movement",3
+"Other groundfishes","Pacific cod","Dispersal Capability",3
+"Other groundfishes","Pacific cod","Parental Investment",3
+"Other groundfishes","Pacific cod","Reproductive Plasticity",3
+"Other groundfishes","Pacific cod","Spawning Duration",3
+"Other groundfishes","Pacific cod","Life History Strategy",3
+"Other groundfishes","Pacific cod","Stock Status",3
+"Other groundfishes","Pacific cod","Genetic Diversity",3
+"Other groundfishes","Lingcod","Habitat Specificity",3
+"Other groundfishes","Lingcod","Thermal Tolerance",2
+"Other groundfishes","Lingcod","Sensitivity to OA",2
+"Other groundfishes","Lingcod","Foraging Strategy",2
+"Other groundfishes","Lingcod","Adult Movement",3
+"Other groundfishes","Lingcod","Dispersal Capability",2
+"Other groundfishes","Lingcod","Parental Investment",2
+"Other groundfishes","Lingcod","Reproductive Plasticity",3
+"Other groundfishes","Lingcod","Spawning Duration",3
+"Other groundfishes","Lingcod","Life History Strategy",3
+"Other groundfishes","Lingcod","Stock Status",1
+"Other groundfishes","Lingcod","Genetic Diversity",2
+"Other groundfishes","Giant grenadier","Habitat Specificity",3
+"Other groundfishes","Giant grenadier","Thermal Tolerance",2
+"Other groundfishes","Giant grenadier","Sensitivity to OA",3
+"Other groundfishes","Giant grenadier","Foraging Strategy",2
+"Other groundfishes","Giant grenadier","Adult Movement",1
+"Other groundfishes","Giant grenadier","Dispersal Capability",2
+"Other groundfishes","Giant grenadier","Parental Investment",2
+"Other groundfishes","Giant grenadier","Reproductive Plasticity",2
+"Other groundfishes","Giant grenadier","Spawning Duration",2
+"Other groundfishes","Giant grenadier","Life History Strategy",3
+"Other groundfishes","Giant grenadier","Stock Status",1
+"Other groundfishes","Giant grenadier","Genetic Diversity",1
+"Other groundfishes","Sablefish","Habitat Specificity",3
+"Other groundfishes","Sablefish","Thermal Tolerance",3
+"Other groundfishes","Sablefish","Sensitivity to OA",3
+"Other groundfishes","Sablefish","Foraging Strategy",3
+"Other groundfishes","Sablefish","Adult Movement",3
+"Other groundfishes","Sablefish","Dispersal Capability",3
+"Other groundfishes","Sablefish","Parental Investment",3
+"Other groundfishes","Sablefish","Reproductive Plasticity",3
+"Other groundfishes","Sablefish","Spawning Duration",3
+"Other groundfishes","Sablefish","Life History Strategy",3
+"Other groundfishes","Sablefish","Stock Status",3
+"Other groundfishes","Sablefish","Genetic Diversity",3
+"Other groundfishes","Plain sculpin","Habitat Specificity",2
+"Other groundfishes","Plain sculpin","Thermal Tolerance",2
+"Other groundfishes","Plain sculpin","Sensitivity to OA",2
+"Other groundfishes","Plain sculpin","Foraging Strategy",2
+"Other groundfishes","Plain sculpin","Adult Movement",2
+"Other groundfishes","Plain sculpin","Dispersal Capability",1
+"Other groundfishes","Plain sculpin","Parental Investment",2
+"Other groundfishes","Plain sculpin","Reproductive Plasticity",1
+"Other groundfishes","Plain sculpin","Spawning Duration",1
+"Other groundfishes","Plain sculpin","Life History Strategy",2
+"Other groundfishes","Plain sculpin","Stock Status",1
+"Other groundfishes","Plain sculpin","Genetic Diversity",1
+"Other groundfishes","Atka mackerel","Habitat Specificity",3
+"Other groundfishes","Atka mackerel","Thermal Tolerance",2
+"Other groundfishes","Atka mackerel","Sensitivity to OA",2
+"Other groundfishes","Atka mackerel","Foraging Strategy",3
+"Other groundfishes","Atka mackerel","Adult Movement",3
+"Other groundfishes","Atka mackerel","Dispersal Capability",3
+"Other groundfishes","Atka mackerel","Parental Investment",3
+"Other groundfishes","Atka mackerel","Reproductive Plasticity",0
+"Other groundfishes","Atka mackerel","Spawning Duration",3
+"Other groundfishes","Atka mackerel","Life History Strategy",3
+"Other groundfishes","Atka mackerel","Stock Status",2
+"Other groundfishes","Atka mackerel","Genetic Diversity",3
+"Other groundfishes","Walleye pollock","Habitat Specificity",3
+"Other groundfishes","Walleye pollock","Thermal Tolerance",3
+"Other groundfishes","Walleye pollock","Sensitivity to OA",3
+"Other groundfishes","Walleye pollock","Foraging Strategy",3
+"Other groundfishes","Walleye pollock","Adult Movement",3
+"Other groundfishes","Walleye pollock","Dispersal Capability",3
+"Other groundfishes","Walleye pollock","Parental Investment",2
+"Other groundfishes","Walleye pollock","Reproductive Plasticity",3
+"Other groundfishes","Walleye pollock","Spawning Duration",3
+"Other groundfishes","Walleye pollock","Life History Strategy",3
+"Other groundfishes","Walleye pollock","Stock Status",3
+"Other groundfishes","Walleye pollock","Genetic Diversity",3
+"Other groundfishes","Pacific cod","Habitat Specificity",3
+"Other groundfishes","Pacific cod","Thermal Tolerance",3
+"Other groundfishes","Pacific cod","Sensitivity to OA",3
+"Other groundfishes","Pacific cod","Foraging Strategy",3
+"Other groundfishes","Pacific cod","Adult Movement",3
+"Other groundfishes","Pacific cod","Dispersal Capability",3
+"Other groundfishes","Pacific cod","Parental Investment",3
+"Other groundfishes","Pacific cod","Reproductive Plasticity",3
+"Other groundfishes","Pacific cod","Spawning Duration",3
+"Other groundfishes","Pacific cod","Life History Strategy",3
+"Other groundfishes","Pacific cod","Stock Status",3
+"Other groundfishes","Pacific cod","Genetic Diversity",3
+"Other groundfishes","Lingcod","Habitat Specificity",3
+"Other groundfishes","Lingcod","Thermal Tolerance",3
+"Other groundfishes","Lingcod","Sensitivity to OA",2
+"Other groundfishes","Lingcod","Foraging Strategy",2
+"Other groundfishes","Lingcod","Adult Movement",3
+"Other groundfishes","Lingcod","Dispersal Capability",2
+"Other groundfishes","Lingcod","Parental Investment",2
+"Other groundfishes","Lingcod","Reproductive Plasticity",2
+"Other groundfishes","Lingcod","Spawning Duration",2
+"Other groundfishes","Lingcod","Life History Strategy",3
+"Other groundfishes","Lingcod","Stock Status",2
+"Other groundfishes","Lingcod","Genetic Diversity",0
+"Other groundfishes","Giant grenadier","Habitat Specificity",2
+"Other groundfishes","Giant grenadier","Thermal Tolerance",2
+"Other groundfishes","Giant grenadier","Sensitivity to OA",2
+"Other groundfishes","Giant grenadier","Foraging Strategy",3
+"Other groundfishes","Giant grenadier","Adult Movement",2
+"Other groundfishes","Giant grenadier","Dispersal Capability",2
+"Other groundfishes","Giant grenadier","Parental Investment",2
+"Other groundfishes","Giant grenadier","Reproductive Plasticity",2
+"Other groundfishes","Giant grenadier","Spawning Duration",2
+"Other groundfishes","Giant grenadier","Life History Strategy",3
+"Other groundfishes","Giant grenadier","Stock Status",3
+"Other groundfishes","Giant grenadier","Genetic Diversity",0
+"Other groundfishes","Sablefish","Habitat Specificity",3
+"Other groundfishes","Sablefish","Thermal Tolerance",3
+"Other groundfishes","Sablefish","Sensitivity to OA",2
+"Other groundfishes","Sablefish","Foraging Strategy",3
+"Other groundfishes","Sablefish","Adult Movement",3
+"Other groundfishes","Sablefish","Dispersal Capability",3
+"Other groundfishes","Sablefish","Parental Investment",3
+"Other groundfishes","Sablefish","Reproductive Plasticity",3
+"Other groundfishes","Sablefish","Spawning Duration",3
+"Other groundfishes","Sablefish","Life History Strategy",3
+"Other groundfishes","Sablefish","Stock Status",3
+"Other groundfishes","Sablefish","Genetic Diversity",2
+"Other groundfishes","Plain sculpin","Habitat Specificity",2
+"Other groundfishes","Plain sculpin","Thermal Tolerance",2
+"Other groundfishes","Plain sculpin","Sensitivity to OA",2
+"Other groundfishes","Plain sculpin","Foraging Strategy",2
+"Other groundfishes","Plain sculpin","Adult Movement",2
+"Other groundfishes","Plain sculpin","Dispersal Capability",2
+"Other groundfishes","Plain sculpin","Parental Investment",2
+"Other groundfishes","Plain sculpin","Reproductive Plasticity",2
+"Other groundfishes","Plain sculpin","Spawning Duration",2
+"Other groundfishes","Plain sculpin","Life History Strategy",2
+"Other groundfishes","Plain sculpin","Stock Status",3
+"Other groundfishes","Plain sculpin","Genetic Diversity",0
+"Other groundfishes","Atka mackerel","Habitat Specificity",3
+"Other groundfishes","Atka mackerel","Thermal Tolerance",2
+"Other groundfishes","Atka mackerel","Sensitivity to OA",1
+"Other groundfishes","Atka mackerel","Foraging Strategy",3
+"Other groundfishes","Atka mackerel","Adult Movement",2
+"Other groundfishes","Atka mackerel","Dispersal Capability",3
+"Other groundfishes","Atka mackerel","Parental Investment",2
+"Other groundfishes","Atka mackerel","Reproductive Plasticity",2
+"Other groundfishes","Atka mackerel","Spawning Duration",3
+"Other groundfishes","Atka mackerel","Life History Strategy",3
+"Other groundfishes","Atka mackerel","Stock Status",2
+"Other groundfishes","Atka mackerel","Genetic Diversity",3
+"Other groundfishes","Walleye pollock","Habitat Specificity",3
+"Other groundfishes","Walleye pollock","Thermal Tolerance",3
+"Other groundfishes","Walleye pollock","Sensitivity to OA",2
+"Other groundfishes","Walleye pollock","Foraging Strategy",3
+"Other groundfishes","Walleye pollock","Adult Movement",3
+"Other groundfishes","Walleye pollock","Dispersal Capability",3
+"Other groundfishes","Walleye pollock","Parental Investment",2
+"Other groundfishes","Walleye pollock","Reproductive Plasticity",3
+"Other groundfishes","Walleye pollock","Spawning Duration",3
+"Other groundfishes","Walleye pollock","Life History Strategy",2
+"Other groundfishes","Walleye pollock","Stock Status",2
+"Other groundfishes","Walleye pollock","Genetic Diversity",3
+"Other groundfishes","Pacific cod","Habitat Specificity",3
+"Other groundfishes","Pacific cod","Thermal Tolerance",3
+"Other groundfishes","Pacific cod","Sensitivity to OA",3
+"Other groundfishes","Pacific cod","Foraging Strategy",3
+"Other groundfishes","Pacific cod","Adult Movement",3
+"Other groundfishes","Pacific cod","Dispersal Capability",3
+"Other groundfishes","Pacific cod","Parental Investment",3
+"Other groundfishes","Pacific cod","Reproductive Plasticity",3
+"Other groundfishes","Pacific cod","Spawning Duration",3
+"Other groundfishes","Pacific cod","Life History Strategy",2
+"Other groundfishes","Pacific cod","Stock Status",3
+"Other groundfishes","Pacific cod","Genetic Diversity",3
+"Other groundfishes","Lingcod","Habitat Specificity",3
+"Other groundfishes","Lingcod","Thermal Tolerance",3
+"Other groundfishes","Lingcod","Sensitivity to OA",1
+"Other groundfishes","Lingcod","Foraging Strategy",2
+"Other groundfishes","Lingcod","Adult Movement",3
+"Other groundfishes","Lingcod","Dispersal Capability",2
+"Other groundfishes","Lingcod","Parental Investment",2
+"Other groundfishes","Lingcod","Reproductive Plasticity",2
+"Other groundfishes","Lingcod","Spawning Duration",2
+"Other groundfishes","Lingcod","Life History Strategy",3
+"Other groundfishes","Lingcod","Stock Status",1
+"Other groundfishes","Lingcod","Genetic Diversity",2
+"Other groundfishes","Giant grenadier","Habitat Specificity",2
+"Other groundfishes","Giant grenadier","Thermal Tolerance",2
+"Other groundfishes","Giant grenadier","Sensitivity to OA",2
+"Other groundfishes","Giant grenadier","Foraging Strategy",3
+"Other groundfishes","Giant grenadier","Adult Movement",1
+"Other groundfishes","Giant grenadier","Dispersal Capability",2
+"Other groundfishes","Giant grenadier","Parental Investment",1
+"Other groundfishes","Giant grenadier","Reproductive Plasticity",2
+"Other groundfishes","Giant grenadier","Spawning Duration",2
+"Other groundfishes","Giant grenadier","Life History Strategy",3
+"Other groundfishes","Giant grenadier","Stock Status",2
+"Other groundfishes","Giant grenadier","Genetic Diversity",0
+"Other groundfishes","Sablefish","Habitat Specificity",3
+"Other groundfishes","Sablefish","Thermal Tolerance",3
+"Other groundfishes","Sablefish","Sensitivity to OA",2
+"Other groundfishes","Sablefish","Foraging Strategy",3
+"Other groundfishes","Sablefish","Adult Movement",3
+"Other groundfishes","Sablefish","Dispersal Capability",3
+"Other groundfishes","Sablefish","Parental Investment",3
+"Other groundfishes","Sablefish","Reproductive Plasticity",2
+"Other groundfishes","Sablefish","Spawning Duration",3
+"Other groundfishes","Sablefish","Life History Strategy",3
+"Other groundfishes","Sablefish","Stock Status",3
+"Other groundfishes","Sablefish","Genetic Diversity",2
+"Other groundfishes","Plain sculpin","Habitat Specificity",2
+"Other groundfishes","Plain sculpin","Thermal Tolerance",2
+"Other groundfishes","Plain sculpin","Sensitivity to OA",1
+"Other groundfishes","Plain sculpin","Foraging Strategy",2
+"Other groundfishes","Plain sculpin","Adult Movement",2
+"Other groundfishes","Plain sculpin","Dispersal Capability",1
+"Other groundfishes","Plain sculpin","Parental Investment",2
+"Other groundfishes","Plain sculpin","Reproductive Plasticity",1
+"Other groundfishes","Plain sculpin","Spawning Duration",1
+"Other groundfishes","Plain sculpin","Life History Strategy",1
+"Other groundfishes","Plain sculpin","Stock Status",1
+"Other groundfishes","Plain sculpin","Genetic Diversity",1
+"Rockfishes","Yelloweye rockfish","Habitat Specificity",3
+"Rockfishes","Yelloweye rockfish","Thermal Tolerance",3
+"Rockfishes","Yelloweye rockfish","Sensitivity to OA",3
+"Rockfishes","Yelloweye rockfish","Foraging Strategy",2
+"Rockfishes","Yelloweye rockfish","Adult Movement",2
+"Rockfishes","Yelloweye rockfish","Dispersal Capability",2
+"Rockfishes","Yelloweye rockfish","Parental Investment",3
+"Rockfishes","Yelloweye rockfish","Reproductive Plasticity",3
+"Rockfishes","Yelloweye rockfish","Spawning Duration",3
+"Rockfishes","Yelloweye rockfish","Life History Strategy",3
+"Rockfishes","Yelloweye rockfish","Stock Status",1
+"Rockfishes","Yelloweye rockfish","Genetic Diversity",2
+"Rockfishes","Redbanded rockfish","Habitat Specificity",3
+"Rockfishes","Redbanded rockfish","Thermal Tolerance",2
+"Rockfishes","Redbanded rockfish","Sensitivity to OA",3
+"Rockfishes","Redbanded rockfish","Foraging Strategy",2
+"Rockfishes","Redbanded rockfish","Adult Movement",1
+"Rockfishes","Redbanded rockfish","Dispersal Capability",2
+"Rockfishes","Redbanded rockfish","Parental Investment",3
+"Rockfishes","Redbanded rockfish","Reproductive Plasticity",1
+"Rockfishes","Redbanded rockfish","Spawning Duration",3
+"Rockfishes","Redbanded rockfish","Life History Strategy",3
+"Rockfishes","Redbanded rockfish","Stock Status",1
+"Rockfishes","Redbanded rockfish","Genetic Diversity",1
+"Rockfishes","Harlequin rockfish","Habitat Specificity",3
+"Rockfishes","Harlequin rockfish","Thermal Tolerance",3
+"Rockfishes","Harlequin rockfish","Sensitivity to OA",3
+"Rockfishes","Harlequin rockfish","Foraging Strategy",2
+"Rockfishes","Harlequin rockfish","Adult Movement",3
+"Rockfishes","Harlequin rockfish","Dispersal Capability",2
+"Rockfishes","Harlequin rockfish","Parental Investment",2
+"Rockfishes","Harlequin rockfish","Reproductive Plasticity",1
+"Rockfishes","Harlequin rockfish","Spawning Duration",3
+"Rockfishes","Harlequin rockfish","Life History Strategy",3
+"Rockfishes","Harlequin rockfish","Stock Status",1
+"Rockfishes","Harlequin rockfish","Genetic Diversity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Habitat Specificity",3
+"Rockfishes","Rougheye_blackspotted rockfish","Thermal Tolerance",2
+"Rockfishes","Rougheye_blackspotted rockfish","Sensitivity to OA",3
+"Rockfishes","Rougheye_blackspotted rockfish","Foraging Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Adult Movement",3
+"Rockfishes","Rougheye_blackspotted rockfish","Dispersal Capability",3
+"Rockfishes","Rougheye_blackspotted rockfish","Parental Investment",2
+"Rockfishes","Rougheye_blackspotted rockfish","Reproductive Plasticity",1
+"Rockfishes","Rougheye_blackspotted rockfish","Spawning Duration",3
+"Rockfishes","Rougheye_blackspotted rockfish","Life History Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Stock Status",3
+"Rockfishes","Rougheye_blackspotted rockfish","Genetic Diversity",3
+"Rockfishes","Shortraker rockfish","Habitat Specificity",3
+"Rockfishes","Shortraker rockfish","Thermal Tolerance",2
+"Rockfishes","Shortraker rockfish","Sensitivity to OA",3
+"Rockfishes","Shortraker rockfish","Foraging Strategy",3
+"Rockfishes","Shortraker rockfish","Adult Movement",2
+"Rockfishes","Shortraker rockfish","Dispersal Capability",2
+"Rockfishes","Shortraker rockfish","Parental Investment",3
+"Rockfishes","Shortraker rockfish","Reproductive Plasticity",1
+"Rockfishes","Shortraker rockfish","Spawning Duration",3
+"Rockfishes","Shortraker rockfish","Life History Strategy",3
+"Rockfishes","Shortraker rockfish","Stock Status",1
+"Rockfishes","Shortraker rockfish","Genetic Diversity",3
+"Rockfishes","Silvergray rockfish","Habitat Specificity",3
+"Rockfishes","Silvergray rockfish","Thermal Tolerance",3
+"Rockfishes","Silvergray rockfish","Sensitivity to OA",2
+"Rockfishes","Silvergray rockfish","Foraging Strategy",2
+"Rockfishes","Silvergray rockfish","Adult Movement",2
+"Rockfishes","Silvergray rockfish","Dispersal Capability",2
+"Rockfishes","Silvergray rockfish","Parental Investment",3
+"Rockfishes","Silvergray rockfish","Reproductive Plasticity",1
+"Rockfishes","Silvergray rockfish","Spawning Duration",2
+"Rockfishes","Silvergray rockfish","Life History Strategy",3
+"Rockfishes","Silvergray rockfish","Stock Status",1
+"Rockfishes","Silvergray rockfish","Genetic Diversity",1
+"Flatfishes","Arrowtooth flounder","Habitat Specificity",3
+"Flatfishes","Arrowtooth flounder","Thermal Tolerance",2
+"Flatfishes","Arrowtooth flounder","Sensitivity to OA",3
+"Flatfishes","Arrowtooth flounder","Foraging Strategy",3
+"Flatfishes","Arrowtooth flounder","Adult Movement",2
+"Flatfishes","Arrowtooth flounder","Dispersal Capability",3
+"Flatfishes","Arrowtooth flounder","Parental Investment",3
+"Flatfishes","Arrowtooth flounder","Reproductive Plasticity",2
+"Flatfishes","Arrowtooth flounder","Spawning Duration",3
+"Flatfishes","Arrowtooth flounder","Life History Strategy",3
+"Flatfishes","Arrowtooth flounder","Stock Status",3
+"Flatfishes","Arrowtooth flounder","Genetic Diversity",1
+"Flatfishes","Petrale sole","Habitat Specificity",2
+"Flatfishes","Petrale sole","Thermal Tolerance",2
+"Flatfishes","Petrale sole","Sensitivity to OA",1
+"Flatfishes","Petrale sole","Foraging Strategy",2
+"Flatfishes","Petrale sole","Adult Movement",2
+"Flatfishes","Petrale sole","Dispersal Capability",2
+"Flatfishes","Petrale sole","Parental Investment",3
+"Flatfishes","Petrale sole","Reproductive Plasticity",2
+"Flatfishes","Petrale sole","Spawning Duration",2
+"Flatfishes","Petrale sole","Life History Strategy",2
+"Flatfishes","Petrale sole","Stock Status",1
+"Flatfishes","Petrale sole","Genetic Diversity",2
+"Flatfishes","Dover sole","Habitat Specificity",3
+"Flatfishes","Dover sole","Thermal Tolerance",1
+"Flatfishes","Dover sole","Sensitivity to OA",1
+"Flatfishes","Dover sole","Foraging Strategy",3
+"Flatfishes","Dover sole","Adult Movement",3
+"Flatfishes","Dover sole","Dispersal Capability",3
+"Flatfishes","Dover sole","Parental Investment",3
+"Flatfishes","Dover sole","Reproductive Plasticity",3
+"Flatfishes","Dover sole","Spawning Duration",3
+"Flatfishes","Dover sole","Life History Strategy",3
+"Flatfishes","Dover sole","Stock Status",1
+"Flatfishes","Dover sole","Genetic Diversity",3
+"Flatfishes","Flathead sole","Habitat Specificity",3
+"Flatfishes","Flathead sole","Thermal Tolerance",3
+"Flatfishes","Flathead sole","Sensitivity to OA",2
+"Flatfishes","Flathead sole","Foraging Strategy",3
+"Flatfishes","Flathead sole","Adult Movement",3
+"Flatfishes","Flathead sole","Dispersal Capability",3
+"Flatfishes","Flathead sole","Parental Investment",3
+"Flatfishes","Flathead sole","Reproductive Plasticity",1
+"Flatfishes","Flathead sole","Spawning Duration",3
+"Flatfishes","Flathead sole","Life History Strategy",3
+"Flatfishes","Flathead sole","Stock Status",3
+"Flatfishes","Flathead sole","Genetic Diversity",0
+"Flatfishes","Rex sole","Habitat Specificity",3
+"Flatfishes","Rex sole","Thermal Tolerance",1
+"Flatfishes","Rex sole","Sensitivity to OA",2
+"Flatfishes","Rex sole","Foraging Strategy",3
+"Flatfishes","Rex sole","Adult Movement",3
+"Flatfishes","Rex sole","Dispersal Capability",3
+"Flatfishes","Rex sole","Parental Investment",3
+"Flatfishes","Rex sole","Reproductive Plasticity",3
+"Flatfishes","Rex sole","Spawning Duration",3
+"Flatfishes","Rex sole","Life History Strategy",3
+"Flatfishes","Rex sole","Stock Status",3
+"Flatfishes","Rex sole","Genetic Diversity",1
+"Flatfishes","Pacific halibut","Habitat Specificity",3
+"Flatfishes","Pacific halibut","Thermal Tolerance",3
+"Flatfishes","Pacific halibut","Sensitivity to OA",3
+"Flatfishes","Pacific halibut","Foraging Strategy",3
+"Flatfishes","Pacific halibut","Adult Movement",3
+"Flatfishes","Pacific halibut","Dispersal Capability",3
+"Flatfishes","Pacific halibut","Parental Investment",3
+"Flatfishes","Pacific halibut","Reproductive Plasticity",3
+"Flatfishes","Pacific halibut","Spawning Duration",3
+"Flatfishes","Pacific halibut","Life History Strategy",3
+"Flatfishes","Pacific halibut","Stock Status",2
+"Flatfishes","Pacific halibut","Genetic Diversity",3
+"Other groundfishes","Atka mackerel","Habitat Specificity",2
+"Other groundfishes","Atka mackerel","Thermal Tolerance",2
+"Other groundfishes","Atka mackerel","Sensitivity to OA",2
+"Other groundfishes","Atka mackerel","Foraging Strategy",2
+"Other groundfishes","Atka mackerel","Adult Movement",2
+"Other groundfishes","Atka mackerel","Dispersal Capability",3
+"Other groundfishes","Atka mackerel","Parental Investment",3
+"Other groundfishes","Atka mackerel","Reproductive Plasticity",2
+"Other groundfishes","Atka mackerel","Spawning Duration",2
+"Other groundfishes","Atka mackerel","Life History Strategy",2
+"Other groundfishes","Atka mackerel","Stock Status",1
+"Other groundfishes","Atka mackerel","Genetic Diversity",3
+"Other groundfishes","Walleye pollock","Habitat Specificity",3
+"Other groundfishes","Walleye pollock","Thermal Tolerance",2
+"Other groundfishes","Walleye pollock","Sensitivity to OA",3
+"Other groundfishes","Walleye pollock","Foraging Strategy",3
+"Other groundfishes","Walleye pollock","Adult Movement",3
+"Other groundfishes","Walleye pollock","Dispersal Capability",3
+"Other groundfishes","Walleye pollock","Parental Investment",3
+"Other groundfishes","Walleye pollock","Reproductive Plasticity",3
+"Other groundfishes","Walleye pollock","Spawning Duration",3
+"Other groundfishes","Walleye pollock","Life History Strategy",3
+"Other groundfishes","Walleye pollock","Stock Status",3
+"Other groundfishes","Walleye pollock","Genetic Diversity",3
+"Other groundfishes","Pacific cod","Habitat Specificity",3
+"Other groundfishes","Pacific cod","Thermal Tolerance",3
+"Other groundfishes","Pacific cod","Sensitivity to OA",3
+"Other groundfishes","Pacific cod","Foraging Strategy",3
+"Other groundfishes","Pacific cod","Adult Movement",3
+"Other groundfishes","Pacific cod","Dispersal Capability",3
+"Other groundfishes","Pacific cod","Parental Investment",3
+"Other groundfishes","Pacific cod","Reproductive Plasticity",3
+"Other groundfishes","Pacific cod","Spawning Duration",3
+"Other groundfishes","Pacific cod","Life History Strategy",3
+"Other groundfishes","Pacific cod","Stock Status",3
+"Other groundfishes","Pacific cod","Genetic Diversity",3
+"Other groundfishes","Lingcod","Habitat Specificity",3
+"Other groundfishes","Lingcod","Thermal Tolerance",2
+"Other groundfishes","Lingcod","Sensitivity to OA",2
+"Other groundfishes","Lingcod","Foraging Strategy",2
+"Other groundfishes","Lingcod","Adult Movement",2
+"Other groundfishes","Lingcod","Dispersal Capability",2
+"Other groundfishes","Lingcod","Parental Investment",2
+"Other groundfishes","Lingcod","Reproductive Plasticity",2
+"Other groundfishes","Lingcod","Spawning Duration",2
+"Other groundfishes","Lingcod","Life History Strategy",3
+"Other groundfishes","Lingcod","Stock Status",1
+"Other groundfishes","Lingcod","Genetic Diversity",2
+"Other groundfishes","Giant grenadier","Habitat Specificity",3
+"Other groundfishes","Giant grenadier","Thermal Tolerance",2
+"Other groundfishes","Giant grenadier","Sensitivity to OA",2
+"Other groundfishes","Giant grenadier","Foraging Strategy",3
+"Other groundfishes","Giant grenadier","Adult Movement",2
+"Other groundfishes","Giant grenadier","Dispersal Capability",1
+"Other groundfishes","Giant grenadier","Parental Investment",2
+"Other groundfishes","Giant grenadier","Reproductive Plasticity",1
+"Other groundfishes","Giant grenadier","Spawning Duration",2
+"Other groundfishes","Giant grenadier","Life History Strategy",3
+"Other groundfishes","Giant grenadier","Stock Status",3
+"Other groundfishes","Giant grenadier","Genetic Diversity",0
+"Other groundfishes","Sablefish","Habitat Specificity",3
+"Other groundfishes","Sablefish","Thermal Tolerance",3
+"Other groundfishes","Sablefish","Sensitivity to OA",3
+"Other groundfishes","Sablefish","Foraging Strategy",3
+"Other groundfishes","Sablefish","Adult Movement",3
+"Other groundfishes","Sablefish","Dispersal Capability",3
+"Other groundfishes","Sablefish","Parental Investment",3
+"Other groundfishes","Sablefish","Reproductive Plasticity",3
+"Other groundfishes","Sablefish","Spawning Duration",3
+"Other groundfishes","Sablefish","Life History Strategy",3
+"Other groundfishes","Sablefish","Stock Status",3
+"Other groundfishes","Sablefish","Genetic Diversity",3
+"Other groundfishes","Plain sculpin","Habitat Specificity",2
+"Other groundfishes","Plain sculpin","Thermal Tolerance",1
+"Other groundfishes","Plain sculpin","Sensitivity to OA",2
+"Other groundfishes","Plain sculpin","Foraging Strategy",2
+"Other groundfishes","Plain sculpin","Adult Movement",1
+"Other groundfishes","Plain sculpin","Dispersal Capability",1
+"Other groundfishes","Plain sculpin","Parental Investment",2
+"Other groundfishes","Plain sculpin","Reproductive Plasticity",1
+"Other groundfishes","Plain sculpin","Spawning Duration",1
+"Other groundfishes","Plain sculpin","Life History Strategy",3
+"Other groundfishes","Plain sculpin","Stock Status",1
+"Other groundfishes","Plain sculpin","Genetic Diversity",1
+"Rockfishes","Yelloweye rockfish","Habitat Specificity",2
+"Rockfishes","Yelloweye rockfish","Thermal Tolerance",2
+"Rockfishes","Yelloweye rockfish","Sensitivity to OA",2
+"Rockfishes","Yelloweye rockfish","Foraging Strategy",3
+"Rockfishes","Yelloweye rockfish","Adult Movement",2
+"Rockfishes","Yelloweye rockfish","Dispersal Capability",1
+"Rockfishes","Yelloweye rockfish","Parental Investment",2
+"Rockfishes","Yelloweye rockfish","Reproductive Plasticity",1
+"Rockfishes","Yelloweye rockfish","Spawning Duration",2
+"Rockfishes","Yelloweye rockfish","Life History Strategy",2
+"Rockfishes","Yelloweye rockfish","Stock Status",2
+"Rockfishes","Yelloweye rockfish","Genetic Diversity",1
+"Rockfishes","Redbanded rockfish","Habitat Specificity",2
+"Rockfishes","Redbanded rockfish","Thermal Tolerance",2
+"Rockfishes","Redbanded rockfish","Sensitivity to OA",1
+"Rockfishes","Redbanded rockfish","Foraging Strategy",3
+"Rockfishes","Redbanded rockfish","Adult Movement",1
+"Rockfishes","Redbanded rockfish","Dispersal Capability",1
+"Rockfishes","Redbanded rockfish","Parental Investment",1
+"Rockfishes","Redbanded rockfish","Reproductive Plasticity",1
+"Rockfishes","Redbanded rockfish","Spawning Duration",1
+"Rockfishes","Redbanded rockfish","Life History Strategy",2
+"Rockfishes","Redbanded rockfish","Stock Status",2
+"Rockfishes","Redbanded rockfish","Genetic Diversity",0
+"Rockfishes","Harlequin rockfish","Habitat Specificity",2
+"Rockfishes","Harlequin rockfish","Thermal Tolerance",1
+"Rockfishes","Harlequin rockfish","Sensitivity to OA",1
+"Rockfishes","Harlequin rockfish","Foraging Strategy",2
+"Rockfishes","Harlequin rockfish","Adult Movement",2
+"Rockfishes","Harlequin rockfish","Dispersal Capability",1
+"Rockfishes","Harlequin rockfish","Parental Investment",1
+"Rockfishes","Harlequin rockfish","Reproductive Plasticity",1
+"Rockfishes","Harlequin rockfish","Spawning Duration",1
+"Rockfishes","Harlequin rockfish","Life History Strategy",2
+"Rockfishes","Harlequin rockfish","Stock Status",1
+"Rockfishes","Harlequin rockfish","Genetic Diversity",0
+"Rockfishes","Rougheye_blackspotted rockfish","Habitat Specificity",2
+"Rockfishes","Rougheye_blackspotted rockfish","Thermal Tolerance",2
+"Rockfishes","Rougheye_blackspotted rockfish","Sensitivity to OA",1
+"Rockfishes","Rougheye_blackspotted rockfish","Foraging Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Adult Movement",1
+"Rockfishes","Rougheye_blackspotted rockfish","Dispersal Capability",1
+"Rockfishes","Rougheye_blackspotted rockfish","Parental Investment",1
+"Rockfishes","Rougheye_blackspotted rockfish","Reproductive Plasticity",2
+"Rockfishes","Rougheye_blackspotted rockfish","Spawning Duration",2
+"Rockfishes","Rougheye_blackspotted rockfish","Life History Strategy",3
+"Rockfishes","Rougheye_blackspotted rockfish","Stock Status",2
+"Rockfishes","Rougheye_blackspotted rockfish","Genetic Diversity",3
+"Rockfishes","Shortraker rockfish","Habitat Specificity",3
+"Rockfishes","Shortraker rockfish","Thermal Tolerance",2
+"Rockfishes","Shortraker rockfish","Sensitivity to OA",1
+"Rockfishes","Shortraker rockfish","Foraging Strategy",2
+"Rockfishes","Shortraker rockfish","Adult Movement",3
+"Rockfishes","Shortraker rockfish","Dispersal Capability",2
+"Rockfishes","Shortraker rockfish","Parental Investment",1
+"Rockfishes","Shortraker rockfish","Reproductive Plasticity",0
+"Rockfishes","Shortraker rockfish","Spawning Duration",2
+"Rockfishes","Shortraker rockfish","Life History Strategy",3
+"Rockfishes","Shortraker rockfish","Stock Status",2
+"Rockfishes","Shortraker rockfish","Genetic Diversity",2
+"Rockfishes","Silvergray rockfish","Habitat Specificity",2
+"Rockfishes","Silvergray rockfish","Thermal Tolerance",2
+"Rockfishes","Silvergray rockfish","Sensitivity to OA",2
+"Rockfishes","Silvergray rockfish","Foraging Strategy",2
+"Rockfishes","Silvergray rockfish","Adult Movement",0
+"Rockfishes","Silvergray rockfish","Dispersal Capability",2
+"Rockfishes","Silvergray rockfish","Parental Investment",1
+"Rockfishes","Silvergray rockfish","Reproductive Plasticity",0
+"Rockfishes","Silvergray rockfish","Spawning Duration",1
+"Rockfishes","Silvergray rockfish","Life History Strategy",3
+"Rockfishes","Silvergray rockfish","Stock Status",2
+"Rockfishes","Silvergray rockfish","Genetic Diversity",0
+"Other groundfishes","Atka mackerel","Habitat Specificity",3
+"Other groundfishes","Atka mackerel","Thermal Tolerance",3
+"Other groundfishes","Atka mackerel","Sensitivity to OA",2
+"Other groundfishes","Atka mackerel","Foraging Strategy",3
+"Other groundfishes","Atka mackerel","Adult Movement",3
+"Other groundfishes","Atka mackerel","Dispersal Capability",3
+"Other groundfishes","Atka mackerel","Parental Investment",3
+"Other groundfishes","Atka mackerel","Reproductive Plasticity",2
+"Other groundfishes","Atka mackerel","Spawning Duration",3
+"Other groundfishes","Atka mackerel","Life History Strategy",3
+"Other groundfishes","Atka mackerel","Stock Status",0
+"Other groundfishes","Atka mackerel","Genetic Diversity",3
+"Other groundfishes","Walleye pollock","Habitat Specificity",3
+"Other groundfishes","Walleye pollock","Thermal Tolerance",3
+"Other groundfishes","Walleye pollock","Sensitivity to OA",2
+"Other groundfishes","Walleye pollock","Foraging Strategy",3
+"Other groundfishes","Walleye pollock","Adult Movement",2
+"Other groundfishes","Walleye pollock","Dispersal Capability",3
+"Other groundfishes","Walleye pollock","Parental Investment",3
+"Other groundfishes","Walleye pollock","Reproductive Plasticity",3
+"Other groundfishes","Walleye pollock","Spawning Duration",3
+"Other groundfishes","Walleye pollock","Life History Strategy",3
+"Other groundfishes","Walleye pollock","Stock Status",3
+"Other groundfishes","Walleye pollock","Genetic Diversity",3
+"Other groundfishes","Pacific cod","Habitat Specificity",3
+"Other groundfishes","Pacific cod","Thermal Tolerance",3
+"Other groundfishes","Pacific cod","Sensitivity to OA",3
+"Other groundfishes","Pacific cod","Foraging Strategy",3
+"Other groundfishes","Pacific cod","Adult Movement",3
+"Other groundfishes","Pacific cod","Dispersal Capability",2
+"Other groundfishes","Pacific cod","Parental Investment",3
+"Other groundfishes","Pacific cod","Reproductive Plasticity",3
+"Other groundfishes","Pacific cod","Spawning Duration",3
+"Other groundfishes","Pacific cod","Life History Strategy",3
+"Other groundfishes","Pacific cod","Stock Status",3
+"Other groundfishes","Pacific cod","Genetic Diversity",3
+"Other groundfishes","Lingcod","Habitat Specificity",3
+"Other groundfishes","Lingcod","Thermal Tolerance",3
+"Other groundfishes","Lingcod","Sensitivity to OA",3
+"Other groundfishes","Lingcod","Foraging Strategy",3
+"Other groundfishes","Lingcod","Adult Movement",3
+"Other groundfishes","Lingcod","Dispersal Capability",3
+"Other groundfishes","Lingcod","Parental Investment",3
+"Other groundfishes","Lingcod","Reproductive Plasticity",3
+"Other groundfishes","Lingcod","Spawning Duration",3
+"Other groundfishes","Lingcod","Life History Strategy",3
+"Other groundfishes","Lingcod","Stock Status",0
+"Other groundfishes","Lingcod","Genetic Diversity",3
+"Other groundfishes","Giant grenadier","Habitat Specificity",3
+"Other groundfishes","Giant grenadier","Thermal Tolerance",2
+"Other groundfishes","Giant grenadier","Sensitivity to OA",3
+"Other groundfishes","Giant grenadier","Foraging Strategy",3
+"Other groundfishes","Giant grenadier","Adult Movement",1
+"Other groundfishes","Giant grenadier","Dispersal Capability",3
+"Other groundfishes","Giant grenadier","Parental Investment",0
+"Other groundfishes","Giant grenadier","Reproductive Plasticity",2
+"Other groundfishes","Giant grenadier","Spawning Duration",2
+"Other groundfishes","Giant grenadier","Life History Strategy",3
+"Other groundfishes","Giant grenadier","Stock Status",1
+"Other groundfishes","Giant grenadier","Genetic Diversity",0
+"Other groundfishes","Sablefish","Habitat Specificity",3
+"Other groundfishes","Sablefish","Thermal Tolerance",3
+"Other groundfishes","Sablefish","Sensitivity to OA",3
+"Other groundfishes","Sablefish","Foraging Strategy",3
+"Other groundfishes","Sablefish","Adult Movement",3
+"Other groundfishes","Sablefish","Dispersal Capability",3
+"Other groundfishes","Sablefish","Parental Investment",3
+"Other groundfishes","Sablefish","Reproductive Plasticity",3
+"Other groundfishes","Sablefish","Spawning Duration",3
+"Other groundfishes","Sablefish","Life History Strategy",3
+"Other groundfishes","Sablefish","Stock Status",3
+"Other groundfishes","Sablefish","Genetic Diversity",3
+"Other groundfishes","Plain sculpin","Habitat Specificity",3
+"Other groundfishes","Plain sculpin","Thermal Tolerance",1
+"Other groundfishes","Plain sculpin","Sensitivity to OA",3
+"Other groundfishes","Plain sculpin","Foraging Strategy",3
+"Other groundfishes","Plain sculpin","Adult Movement",3
+"Other groundfishes","Plain sculpin","Dispersal Capability",2
+"Other groundfishes","Plain sculpin","Parental Investment",2
+"Other groundfishes","Plain sculpin","Reproductive Plasticity",2
+"Other groundfishes","Plain sculpin","Spawning Duration",2
+"Other groundfishes","Plain sculpin","Life History Strategy",2
+"Other groundfishes","Plain sculpin","Stock Status",1
+"Other groundfishes","Plain sculpin","Genetic Diversity",0
