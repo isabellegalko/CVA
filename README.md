@@ -1,6 +1,6 @@
 # Gulf of Alaska Climate Vulnerability Assessment
 
-This repository contains code and analysis for the Gulf of Alaska (GOA) Climate Vulnerability Assessment (CVA).
+This repository contains data and analyses for the Gulf of Alaska (GOA) Climate Vulnerability Assessment (CVA).
 
 ## Definitions
 - **Climate vulnerability** – how a species will be impacted by climate change, composed of sensitivity and exposure
@@ -41,8 +41,6 @@ This repository contains code and analysis for the Gulf of Alaska (GOA) Climate 
 
 `01_sensitivity_analysis.R` – Processes sensitivity scoring from CVA workshops. Calculates distribution change potential, directional effect, and data quality scores for each species and functional group. Saves sensitivity results to `results`.
 
-`02_load_gfdl_outputs.R` – Pulls files from ESGF using OPeNDAP, separates into surface and bottom variables (as needed), and saves locally as parquet files.
+`02_exposure_analysis.R` – Calculates exposure scores and creates associated plots. Saves exposure results to `results`.
 
-`03_exposure_analysis.R` – Calculates exposure scores and creates associated plots. Saves exposure results to `results`.
-
-`04_vulnerability.R` – Calculates vulnerability by combining exposure and sensitivity scores. Synthesizes trends in sensitivity, exposure, and vulnerability across functional groups. Conducts leave-one-out analysis and bootstrapping of vulnerability scores. Creates plots.
+`03_vulnerability.R` – Calculates vulnerability by combining exposure and sensitivity scores. Synthesizes trends in sensitivity, exposure, and vulnerability across functional groups. Conducts leave-one-out analysis and bootstrapping of vulnerability scores. Creates plots.
