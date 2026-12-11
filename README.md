@@ -14,7 +14,7 @@ This repository contains data and analyses for the Gulf of Alaska (GOA) Climate 
 - `data/exposure_assignments.xlsx`: Full species list, distribution file paths, and exposure assignments.
 
 **Workshop scores**
-- `data/sensitivity_workshop_scores.xlsx`: scores produced during CVA workshops.
+- `data/sensitivity_workshop_scores.xlsx`: Sensitivity, data quality, and directional effect scores produced during CVA workshops.
 
 **Species distributions** 
 - Essential Fish Habitat (EFH) predictions for federally-managed species in the GOA. File geodatabases for species in the Groundfish and Scallop Fishery Management Plans (FMP) were downloaded from: https://www.fisheries.noaa.gov/resource/map/alaska-essential-fish-habitat-efh-species-shapefiles.
