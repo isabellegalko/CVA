@@ -49,4 +49,7 @@ This repository contains data and analyses for the Gulf of Alaska (GOA) Climate 
 
 `02_exposure_analysis.R` – Calculates exposure scores and creates associated plots. Saves exposure results to `results`.
 
-`03_vulnerability.R` – Calculates vulnerability by combining exposure and sensitivity scores. Synthesizes trends in sensitivity, exposure, and vulnerability across functional groups. Conducts leave-one-out analysis and bootstrapping of vulnerability scores. Creates plots.
+`03_vulnerability.R` – Calculates vulnerability by combining exposure and sensitivity scores. Synthesizes trends in sensitivity, exposure, and vulnerability across functional groups. Conducts leave-one-out analysis and bootstrapping of vulnerability scores.
+
+## Citation
+Galko, I., C. L. Barnes, P. D. Spencer, A. Rovellini, Thomas P. Hurst, M. Szymkowiak, Albert J. Hermann, Mason J. Smith, Jodi L. Pirtle, and Benjamin C. Williams. 2026. Toward comprehensive climate vulnerability assessments for high latitude systems in a marine heatwave era. Submitted.
